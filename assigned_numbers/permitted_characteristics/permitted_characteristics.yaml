@@ -98,6 +98,7 @@ permitted_characteristics:
     - org.bluetooth.characteristic.middle_name
     - org.bluetooth.characteristic.preferred_units
     - org.bluetooth.characteristic.resting_heart_rate
+    - org.bluetooth.characteristic.registered_user
     - org.bluetooth.characteristic.sedentary_interval_notification
     - org.bluetooth.characteristic.sport_type_for_aerobic_and_anaerobic_thresholds
     - org.bluetooth.characteristic.stride_length
