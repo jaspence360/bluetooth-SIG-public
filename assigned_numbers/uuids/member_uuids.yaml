@@ -1162,3 +1162,5 @@ uuids:
    name: WiFi Alliance
  - uuid: 0xFCCB
    name: TOTO LTD.
+ - uuid: 0xFCCA
+   name: Cosmed s.r.l.
