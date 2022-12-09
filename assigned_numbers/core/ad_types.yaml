@@ -64,7 +64,7 @@ ad_types:
    value: 16
  - name: Security Manager Out of Band Flags
    value: 17
- - name: Slave Connection Interval Range
+ - name: Peripheral Connection Interval Range
    value: 18
  - name: List of 16-bit Service Solicitation UUIDs
    value: 20
