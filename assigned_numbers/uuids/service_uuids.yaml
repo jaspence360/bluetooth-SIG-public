@@ -221,3 +221,6 @@ uuids:
  - uuid: 0x1855
    name: TMAS
    id: org.bluetooth.service.tmas
+ - uuid: 0x1856
+   name: Public Broadcast Announcement
+   id: org.bluetooth.service.public_broadcast_announcement
