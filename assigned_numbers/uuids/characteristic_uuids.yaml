@@ -1302,26 +1302,26 @@ uuids:
    name: Voltage Frequency
    id: org.bluetooth.characteristic.voltage_frequency
  - uuid: 0x2BE9
-   name: "Battery Critical Status (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Critical Status
    id: org.bluetooth.characteristic.battery_critical_status
  - uuid: 0x2BEA
-   name: "Battery Health Status (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Health Status
    id: org.bluetooth.characteristic.battery_health_status
  - uuid: 0x2BEB
-   name: "Battery Health Information (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Health Information
    id: org.bluetooth.characteristic.battery_health_information
  - uuid: 0x2BEC
-   name: "Battery Information (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Information
    id: org.bluetooth.characteristic.battery_information
  - uuid: 0x2BED
-   name: "Battery Level Status (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Level Status
    id: org.bluetooth.characteristic.battery_level_status
  - uuid: 0x2BEE
-   name: "Battery Time Status (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Time Status
    id: org.bluetooth.characteristic.battery_time_status
  - uuid: 0x2BEF
-   name: "Estimated Service Date (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Estimated Service Date
    id: org.bluetooth.characteristic.estimated_service_date
  - uuid: 0x2BF0
-   name: "Battery Energy Status (Note: This allocation is associated with a draft specification and is subject to change.)"
+   name: Battery Energy Status
    id: org.bluetooth.characteristic.battery_energy_status
