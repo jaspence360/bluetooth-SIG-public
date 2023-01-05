@@ -1166,3 +1166,5 @@ uuids:
    name: Cosmed s.r.l.
  - uuid: 0xFCC9
    name: SkyHawke Technologies
+ - uuid: 0xFCC8
+   name: "Allthenticate, Inc."
