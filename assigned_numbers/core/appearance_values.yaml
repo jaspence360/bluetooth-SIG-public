@@ -647,6 +647,11 @@ appearance_values:
       name: Insulin Pen
  - category: 54
    name: Medication Delivery
+ - category: 55
+   name: Spirometer
+   subcategory:
+    - value: 1
+      name: Handheld Spirometer
  - category: 81
    name: Outdoor Sports Activity
    subcategory:
