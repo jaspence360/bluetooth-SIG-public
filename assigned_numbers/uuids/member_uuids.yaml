@@ -35,7 +35,7 @@ uuids:
  - uuid: 0xFEFF
    name: GN Netcom
  - uuid: 0xFEFE
-   name: GN ReSound A/S
+   name: GN Hearing A/S
  - uuid: 0xFEFD
    name: "Gimbal, Inc."
  - uuid: 0xFEFC
@@ -453,7 +453,7 @@ uuids:
  - uuid: 0xFE2E
    name: "ERi,Inc."
  - uuid: 0xFE2D
-   name: "SMART INNOVATION Co.,Ltd"
+   name: "LAMPLIGHT Co., Ltd."
  - uuid: 0xFE2C
    name: Google LLC
  - uuid: 0xFE2B
@@ -483,7 +483,7 @@ uuids:
  - uuid: 0xFE1F
    name: "Garmin International, Inc."
  - uuid: 0xFE1E
-   name: "Smart Innovations Co., Ltd"
+   name: "LAMPLIGHT Co., Ltd."
  - uuid: 0xFE1D
    name: Illuminati Instrument Corporation
  - uuid: 0xFE1C
@@ -865,7 +865,7 @@ uuids:
  - uuid: 0xFD60
    name: Sercomm Corporation
  - uuid: 0xFD5F
-   name: "Oculus VR, LLC"
+   name: "Meta Platforms Technologies, LLC"
  - uuid: 0xFD5E
    name: Tapkey GmbH
  - uuid: 0xFD5D
@@ -977,7 +977,7 @@ uuids:
  - uuid: 0xFD28
    name: Julius Blum GmbH
  - uuid: 0xFD27
-   name: i2Systems
+   name: "Integrated Illumination Systems, Inc."
  - uuid: 0xFD26
    name: Novo Nordisk A/S
  - uuid: 0xFD25
