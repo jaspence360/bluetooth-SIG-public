@@ -1,0 +1,139 @@
+# This document, regardless of its title or content, is not a Bluetooth
+# Specification as defined in the Bluetooth Patent/Copyright License Agreement
+# (“PCLA”) and Bluetooth Trademark License Agreement. Use of this document by
+# members of Bluetooth SIG is governed by the membership and other related
+# agreements between Bluetooth SIG Inc. (“Bluetooth SIG”) and its members,
+# including the PCLA and other agreements posted on Bluetooth SIG’s website
+# located at www.bluetooth.com.
+# 
+# THIS DOCUMENT IS PROVIDED “AS IS” AND BLUETOOTH SIG, ITS MEMBERS, AND THEIR
+# AFFILIATES MAKE NO REPRESENTATIONS OR WARRANTIES AND DISCLAIM ALL WARRANTIES,
+# EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, TITLE,
+# NON-INFRINGEMENT, FITNESS FOR ANY PARTICULAR PURPOSE, THAT THE CONTENT OF THIS
+# DOCUMENT IS FREE OF ERRORS.
+# 
+# TO THE EXTENT NOT PROHIBITED BY LAW, BLUETOOTH SIG, ITS MEMBERS, AND THEIR
+# AFFILIATES DISCLAIM ALL LIABILITY ARISING OUT OF OR RELATING TO USE OF THIS
+# DOCUMENT AND ANY INFORMATION CONTAINED IN THIS DOCUMENT, INCLUDING LOST REVENUE,
+# PROFITS, DATA OR PROGRAMS, OR BUSINESS INTERRUPTION, OR FOR SPECIAL, INDIRECT,
+# CONSEQUENTIAL, INCIDENTAL OR PUNITIVE DAMAGES, HOWEVER CAUSED AND REGARDLESS OF
+# THE THEORY OF LIABILITY, AND EVEN IF BLUETOOTH SIG, ITS MEMBERS, OR THEIR
+# AFFILIATES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+# 
+# This document is proprietary to Bluetooth SIG. This document may contain or
+# cover subject matter that is intellectual property of Bluetooth SIG and its
+# members. The furnishing of this document does not grant any license to any
+# intellectual property of Bluetooth SIG or its members.
+# 
+# This document is subject to change without notice.
+# 
+# Copyright © 2020–2023 by Bluetooth SIG, Inc. The Bluetooth word mark and logos
+# are owned by Bluetooth SIG, Inc. Other third-party brands and names are the
+# property of their respective owners.
+
+formattypes:
+ - value: 1
+   short_name: boolean
+   exponent: False
+   size: 1
+ - value: 2
+   short_name: uint2
+   exponent: False
+   size: 1
+ - value: 3
+   short_name: uint4
+   exponent: False
+   size: 1
+ - value: 4
+   short_name: uint8
+   exponent: True
+   size: 1
+ - value: 5
+   short_name: uint12
+   exponent: True
+   size: 2
+ - value: 6
+   short_name: uint16
+   exponent: True
+   size: 2
+ - value: 7
+   short_name: uint24
+   exponent: True
+   size: 3
+ - value: 8
+   short_name: uint32
+   exponent: True
+   size: 4
+ - value: 9
+   short_name: uint48
+   exponent: True
+   size: 6
+ - value: 10
+   short_name: uint64
+   exponent: True
+   size: 8
+ - value: 11
+   short_name: uint128
+   exponent: True
+   size: 16
+ - value: 12
+   short_name: sint8
+   exponent: True
+   size: 1
+ - value: 13
+   short_name: sint12
+   exponent: True
+   size: 2
+ - value: 14
+   short_name: sint16
+   exponent: True
+   size: 2
+ - value: 15
+   short_name: sint24
+   exponent: True
+   size: 3
+ - value: 16
+   short_name: sint32
+   exponent: True
+   size: 4
+ - value: 17
+   short_name: sint48
+   exponent: True
+   size: 6
+ - value: 18
+   short_name: sint64
+   exponent: True
+   size: 8
+ - value: 19
+   short_name: sint128
+   exponent: True
+   size: 16
+ - value: 20
+   short_name: float32
+   exponent: False
+   size: 4
+ - value: 21
+   short_name: float64
+   exponent: False
+   size: 8
+ - value: 22
+   short_name: medfloat16
+   exponent: False
+   size: 2
+ - value: 23
+   short_name: medfloat32
+   exponent: False
+   size: 4
+ - value: 24
+   short_name: "uint16[2]"
+   exponent: False
+   size: 4
+ - value: 25
+   short_name: utf8s
+   exponent: False
+ - value: 26
+   short_name: utf16s
+   exponent: False
+ - value: 27
+   short_name: struct
+   exponent: False
