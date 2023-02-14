@@ -1174,3 +1174,5 @@ uuids:
    name: Wiliot LTD.
  - uuid: 0xFCC5
    name: OMRON (China) Co. Ltd. Shanghai branch.
+ - uuid: 0xFCC4
+   name: OMRON (China) Co. Ltd. Shanghai branch.
