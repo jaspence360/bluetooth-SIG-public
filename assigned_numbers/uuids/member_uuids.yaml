@@ -1176,3 +1176,5 @@ uuids:
    name: "OMRON(DALIAN) CO,.LTD."
  - uuid: 0xFCC4
    name: "OMRON(DALIAN) CO,.LTD."
+ - uuid: 0xFCC3
+   name: HP Inc.
