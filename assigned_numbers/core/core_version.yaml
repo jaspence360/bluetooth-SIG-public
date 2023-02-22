@@ -58,3 +58,5 @@ core_version:
    value: 11
  - name: Bluetooth® Core Specification 5.3
    value: 12
+ - name: Bluetooth® Core Specification 5.4
+   value: 13
