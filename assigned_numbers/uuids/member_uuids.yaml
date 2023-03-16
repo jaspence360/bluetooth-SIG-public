@@ -1180,3 +1180,5 @@ uuids:
    name: HP Inc.
  - uuid: 0xFCC2
    name: "Qualcomm Technologies, Inc."
+ - uuid: 0xFCC1
+   name: TIMECODE SYSTEMS LIMITED
