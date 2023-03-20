@@ -1182,3 +1182,5 @@ uuids:
    name: "Qualcomm Technologies, Inc."
  - uuid: 0xFCC1
    name: TIMECODE SYSTEMS LIMITED
+ - uuid: 0xFCC0
+   name: Xiaomi Inc.
