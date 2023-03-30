@@ -1186,3 +1186,5 @@ uuids:
    name: Xiaomi Inc.
  - uuid: 0xFCBF
    name: ASSA ABLOY Opening Solutions Sweden AB
+ - uuid: 0xFCBE
+   name: "Musen Connect, Inc."
