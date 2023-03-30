@@ -1331,3 +1331,30 @@ uuids:
  - uuid: 0x2BF5
    name: LE GATT Security Levels
    id: org.bluetooth.characteristic.le_gatt_security_levels
+ - uuid: 0x2BF6
+   name: ESL Address
+   id: org.bluetooth.characteristic.esl_address
+ - uuid: 0x2BF7
+   name: AP Sync Key Material
+   id: org.bluetooth.characteristic.ap_sync_key_material
+ - uuid: 0x2BF8
+   name: ESL Response Key Material
+   id: org.bluetooth.characteristic.esl_response_key_material
+ - uuid: 0x2BF9
+   name: ESL Current Absolute Time
+   id: org.bluetooth.characteristic.esl_current_absolute_time
+ - uuid: 0x2BFA
+   name: ESL Display Information
+   id: org.bluetooth.characteristic.esl_display_information
+ - uuid: 0x2BFB
+   name: ESL Image Information
+   id: org.bluetooth.characteristic.esl_image_information
+ - uuid: 0x2BFC
+   name: ESL Sensor Information
+   id: org.bluetooth.characteristic.esl_sensor_information
+ - uuid: 0x2BFD
+   name: ESL LED Information
+   id: org.bluetooth.characteristic.esl_led_information
+ - uuid: 0x2BFE
+   name: ESL Control Point
+   id: org.bluetooth.characteristic.esl_control_point

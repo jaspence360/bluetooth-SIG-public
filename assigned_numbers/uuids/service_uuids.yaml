@@ -224,3 +224,6 @@ uuids:
  - uuid: 0x1856
    name: Public Broadcast Announcement
    id: org.bluetooth.service.public_broadcast_announcement
+ - uuid: 0x1857
+   name: Electronic Shelf Label
+   id: org.bluetooth.service.electronic_shelf_label

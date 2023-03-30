@@ -128,6 +128,8 @@ ad_types:
    value: 49
  - name: Periodic Advertising Response Timing Information
    value: 50
+ - name: Electronic Shelf Label
+   value: 52
  - name: 3D Information Data
    value: 61
  - name: Manufacturer Specific Data
