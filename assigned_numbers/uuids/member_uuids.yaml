@@ -1188,3 +1188,5 @@ uuids:
    name: ASSA ABLOY Opening Solutions Sweden AB
  - uuid: 0xFCBE
    name: "Musen Connect, Inc."
+ - uuid: 0xFCBD
+   name: Toshiba Corporation
