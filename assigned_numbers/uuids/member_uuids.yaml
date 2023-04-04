@@ -1190,3 +1190,5 @@ uuids:
    name: "Musen Connect, Inc."
  - uuid: 0xFCBD
    name: Toshiba Corporation
+ - uuid: 0xFCBC
+   name: "Drowsy Digital, Inc."
