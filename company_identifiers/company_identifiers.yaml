@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C7B
+    name: 'PT SADAMAYA GRAHA TEKNOLOGI'
+
   - value: 0x0C7A
     name: 'Triductor Technology (Suzhou), Inc.'
 
