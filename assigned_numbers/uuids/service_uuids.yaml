@@ -216,8 +216,8 @@ uuids:
    name: Common Audio
    id: org.bluetooth.service.common_audio
  - uuid: 0x1854
-   name: Hearing Aid
-   id: org.bluetooth.service.hearing_aid
+   name: Hearing Access
+   id: org.bluetooth.service.hearing_access
  - uuid: 0x1855
    name: Telephony and Media Audio
    id: org.bluetooth.service.telephony_and_media_audio
