@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C7F
+    name: 'Rochester Sensors, LLC'
+
   - value: 0x0C7E
     name: 'BOOMING OF THINGS'
 
