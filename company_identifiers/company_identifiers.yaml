@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C81
+    name: 'Carrier Corporation'
+
   - value: 0x0C80
     name: 'CARDIOID - TECHNOLOGIES, LDA'
 
