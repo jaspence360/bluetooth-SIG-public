@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0C84
+    name: 'MAXON INDUSTRIES, INC.'
+
+  - value: 0x0C83
+    name: 'Watchdog Systems LLC'
+
   - value: 0x0C82
     name: 'Nacon (HK) Limited'
 
