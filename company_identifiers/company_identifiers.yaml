@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C85
+    name: 'Amlogic, Inc.'
+
   - value: 0x0C84
     name: 'MAXON INDUSTRIES, INC.'
 
