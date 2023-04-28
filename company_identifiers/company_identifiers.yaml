@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C8B
+    name: 'Heavys Inc'
+
   - value: 0x0C8A
     name: 'ARTISTIC&CO.GLOBAL Ltd.'
 
