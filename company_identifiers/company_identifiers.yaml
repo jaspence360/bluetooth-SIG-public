@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C8E
+    name: 'Technocon Engineering Ltd.'
+
   - value: 0x0C8D
     name: 'tonies GmbH'
 
