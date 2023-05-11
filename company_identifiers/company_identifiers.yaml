@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C90
+    name: 'WESCO AG'
+
   - value: 0x0C8F
     name: 'Radar Automobile Sales(Shandong)Co.,Ltd.'
 
