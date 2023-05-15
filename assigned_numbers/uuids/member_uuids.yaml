@@ -1194,3 +1194,5 @@ uuids:
    name: "Drowsy Digital, Inc."
  - uuid: 0xFCBB
    name: SharkNinja Operating LLC
+ - uuid: 0xFCBA
+   name: BlueID GmbH
