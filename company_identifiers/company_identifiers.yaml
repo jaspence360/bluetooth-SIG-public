@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0C92
+    name: 'Kesseböhmer Ergonomietechnik GmbH'
+
+  - value: 0x0C91
+    name: 'Yashu Systems'
+
   - value: 0x0C90
     name: 'WESCO AG'
 
