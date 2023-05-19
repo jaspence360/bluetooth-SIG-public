@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C96
+    name: 'H+B Hightech GmbH'
+
   - value: 0x0C95
     name: 'Gemstone Lights Canada Ltd.'
 
