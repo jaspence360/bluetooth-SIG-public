@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C98
+    name: 'MiX Telematics International (PTY) LTD'
+
   - value: 0x0C97
     name: 'Deako'
 
