@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C9C
+    name: 'Sunstone-RTLS Ipari Szolgaltato Korlatolt Felelossegu Tarsasag'
+
   - value: 0x0C9B
     name: 'NTT sonority, Inc.'
 
