@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C9B
+    name: 'NTT sonority, Inc.'
+
   - value: 0x0C9A
     name: 'ALF Inc.'
 
