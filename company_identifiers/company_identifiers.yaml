@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0C9D
+    name: 'Ribbiot, INC.'
+
   - value: 0x0C9C
     name: 'Sunstone-RTLS Ipari Szolgaltato Korlatolt Felelossegu Tarsasag'
 
