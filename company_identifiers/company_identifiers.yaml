@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CA1
+    name: 'YAMAHA MOTOR CO.,LTD.'
+
   - value: 0x0CA0
     name: 'BIGBEN'
 
