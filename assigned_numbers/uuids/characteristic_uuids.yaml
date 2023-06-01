@@ -712,22 +712,22 @@ uuids:
    id: org.bluetooth.characteristic.illuminance
  - uuid: 0x2AFC
    name: Luminous Efficacy
-   id: org.bluetooth.characteristic.liminous_efficacy
+   id: org.bluetooth.characteristic.luminous_efficacy
  - uuid: 0x2AFD
    name: Luminous Energy
-   id: org.bluetooth.characteristic.liminous_energy
+   id: org.bluetooth.characteristic.luminous_energy
  - uuid: 0x2AFE
    name: Luminous Exposure
-   id: org.bluetooth.characteristic.liminous_exposure
+   id: org.bluetooth.characteristic.luminous_exposure
  - uuid: 0x2AFF
    name: Luminous Flux
-   id: org.bluetooth.characteristic.liminous_flux
+   id: org.bluetooth.characteristic.luminous_flux
  - uuid: 0x2B00
    name: Luminous Flux Range
-   id: org.bluetooth.characteristic.liminous_flux_range
+   id: org.bluetooth.characteristic.luminous_flux_range
  - uuid: 0x2B01
    name: Luminous Intensity
-   id: org.bluetooth.characteristic.liminous_intensity
+   id: org.bluetooth.characteristic.luminous_intensity
  - uuid: 0x2B02
    name: Mass Flow
    id: org.bluetooth.characteristic.mass_flow
@@ -736,7 +736,7 @@ uuids:
    id: org.bluetooth.characteristic.perceived_lightness
  - uuid: 0x2B04
    name: Percentage 8
-   id: org.bluetooth.characteristic.percent_8
+   id: org.bluetooth.characteristic.percentage_8
  - uuid: 0x2B05
    name: Power
    id: org.bluetooth.characteristic.power
