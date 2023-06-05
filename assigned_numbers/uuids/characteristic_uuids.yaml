@@ -640,7 +640,7 @@ uuids:
    id: org.bluetooth.characteristic.chromatic_distance_from_planckian
  - uuid: 0x2AE4
    name: Chromaticity Coordinates
-   id: org.bluetooth.characteristic.chromatic_coordinates
+   id: org.bluetooth.characteristic.chromaticity_coordinates
  - uuid: 0x2AE5
    name: Chromaticity in CCT and Duv Values
    id: org.bluetooth.characteristic.chromaticity_in_cct_and_duv_values
@@ -1264,10 +1264,10 @@ uuids:
    id: org.bluetooth.characteristic.sulfur_hexafluoride_concentration
  - uuid: 0x2BDA
    name: Hearing Aid Features
-   id: org.bluetooth.characteristic.heading_aid_features
+   id: org.bluetooth.characteristic.hearing_aid_features
  - uuid: 0x2BDB
    name: Hearing Aid Preset Control Point
-   id: org.bluetooth.characteristic.heading_aid_preset_control_point
+   id: org.bluetooth.characteristic.hearing_aid_preset_control_point
  - uuid: 0x2BDC
    name: Active Preset Index
    id: org.bluetooth.characteristic.active_preset_index
