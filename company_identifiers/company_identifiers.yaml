@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CA4
+    name: 'MITSUBISHI ELECTRIC LIGHTING CO, LTD'
+
   - value: 0x0CA3
     name: 'MAQUET GmbH'
 
