@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CA6
+    name: 'Megger Ltd'
+
   - value: 0x0CA5
     name: 'Princess Cruise Lines, Ltd.'
 
@@ -1525,7 +1528,7 @@ company_identifiers:
     name: 'Computime International Ltd'
 
   - value: 0x0AA9
-    name: 'Mrinq Technologies LLC'
+    name: 'Spintly, Inc.'
 
   - value: 0x0AA8
     name: 'Zencontrol Pty Ltd'
