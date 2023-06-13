@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CA8
+    name: 'Sonas, Inc.'
+
+  - value: 0x0CA7
+    name: 'Verve InfoTec Pty Ltd'
+
   - value: 0x0CA6
     name: 'Megger Ltd'
 
