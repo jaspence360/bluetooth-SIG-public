@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0CAB
+    name: 'HERUTU ELECTRONICS CORPORATION'
+
+  - value: 0x0CAA
+    name: 'Shenzhen Poseidon Network Technology Co., Ltd'
+
+  - value: 0x0CA9
+    name: 'Mievo Technologies Private Limited'
+
   - value: 0x0CA8
     name: 'Sonas, Inc.'
 
