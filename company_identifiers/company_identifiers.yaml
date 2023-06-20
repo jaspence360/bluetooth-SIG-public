@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0CAF
+    name: 'NEURINNOV'
+
+  - value: 0x0CAE
+    name: 'Evident Corporation'
+
+  - value: 0x0CAD
+    name: 'Shenzhen Openhearing Tech CO., LTD .'
+
+  - value: 0x0CAC
+    name: 'Shenzhen Shokz Co.,Ltd.'
+
   - value: 0x0CAB
     name: 'HERUTU ELECTRONICS CORPORATION'
 
