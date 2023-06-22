@@ -1202,3 +1202,5 @@ uuids:
    name: "Ribbiot, INC."
  - uuid: 0xFCB7
    name: T-Mobile USA
+ - uuid: 0xFCB6
+   name: "OMRON HEALTHCARE Co., Ltd."
