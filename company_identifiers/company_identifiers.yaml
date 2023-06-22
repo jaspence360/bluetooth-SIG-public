@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CB1
+    name: 'RF Creations'
+
   - value: 0x0CB0
     name: 'SwipeSense, Inc.'
 
