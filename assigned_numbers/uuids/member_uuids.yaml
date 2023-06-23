@@ -1204,3 +1204,7 @@ uuids:
    name: T-Mobile USA
  - uuid: 0xFCB6
    name: "OMRON HEALTHCARE Co., Ltd."
+ - uuid: 0xFCB5
+   name: "OMRON HEALTHCARE Co., Ltd."
+ - uuid: 0xFCB4
+   name: "OMRON HEALTHCARE Co., Ltd."
