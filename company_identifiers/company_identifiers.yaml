@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CB4
+    name: 'Eberspaecher Climate Control Systems GmbH'
+
   - value: 0x0CB3
     name: 'janova GmbH'
 
