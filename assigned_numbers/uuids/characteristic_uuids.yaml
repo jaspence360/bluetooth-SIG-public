@@ -1028,6 +1028,9 @@ uuids:
  - uuid: 0x2B8A
    name: Apparent Power
    id: org.bluetooth.characteristic.apparent_power
+ - uuid: 0x2B8B
+   name: Live Health Observations
+   id: org.bluetooth.characteristic.live_health_observations
  - uuid: 0x2B8C
    name: CO2 Concentration
    id: org.bluetooth.characteristic.co2_concentration
@@ -1271,6 +1274,9 @@ uuids:
  - uuid: 0x2BDC
    name: Active Preset Index
    id: org.bluetooth.characteristic.active_preset_index
+ - uuid: 0x2BDD
+   name: Stored Health Observations
+   id: org.bluetooth.characteristic.stored_health_observations
  - uuid: 0x2BDE
    name: Fixed String 64
    id: org.bluetooth.characteristic.fixed_string_64
@@ -1328,6 +1334,18 @@ uuids:
  - uuid: 0x2BF0
    name: Battery Energy Status
    id: org.bluetooth.characteristic.battery_energy_status
+ - uuid: 0x2BF1
+   name: Observation Schedule Changed
+   id: org.bluetooth.characteristic.observation_schedule_changed
+ - uuid: 0x2BF2
+   name: Current Elapsed Time
+   id: org.bluetooth.characteristic.current_elapsed_time
+ - uuid: 0x2BF3
+   name: Health Sensor Features
+   id: org.bluetooth.characteristic.health_sensor_features
+ - uuid: 0x2BF4
+   name: GHS Control Point
+   id: org.bluetooth.characteristic.ghs_control_point
  - uuid: 0x2BF5
    name: LE GATT Security Levels
    id: org.bluetooth.characteristic.le_gatt_security_levels
@@ -1358,3 +1376,6 @@ uuids:
  - uuid: 0x2BFE
    name: ESL Control Point
    id: org.bluetooth.characteristic.esl_control_point
+ - uuid: 0x2BFF
+   name: UDI for Medical Devices
+   id: org.bluetooth.characteristic.medical_devices

@@ -80,3 +80,9 @@ uuids:
  - uuid: 0x290F
    name: Complete BR-EDR Transport Block Data
    id: org.bluetooth.descriptor.complete_br_edr_transport_block_data
+ - uuid: 0x2910
+   name: Observation Schedule
+   id: org.bluetooth.descriptor.observation_schedule
+ - uuid: 0x2911
+   name: Valid Range and Accuracy
+   id: org.bluetooth.descriptor.valid_range_accuracy

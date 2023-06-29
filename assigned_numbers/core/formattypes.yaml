@@ -137,3 +137,6 @@ formattypes:
  - value: 27
    short_name: struct
    exponent: False
+ - value: 28
+   short_name: medASN1
+   exponent: False

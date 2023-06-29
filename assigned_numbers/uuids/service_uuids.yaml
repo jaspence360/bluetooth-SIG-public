@@ -164,6 +164,12 @@ uuids:
  - uuid: 0x183E
    name: Physical Activity Monitor
    id: org.bluetooth.service.physical_activity_monitor
+ - uuid: 0x183F
+   name: Elapsed Time
+   id: org.bluetooth.service.elapsed_time
+ - uuid: 0x1840
+   name: Generic Health Sensor
+   id: org.bluetooth.service.generic_health_sensor
  - uuid: 0x1843
    name: Audio Input Control
    id: org.bluetooth.service.audio_input_control
