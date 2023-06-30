@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CB5
+    name: 'Racketry, d. o. o.'
+
   - value: 0x0CB4
     name: 'Eberspaecher Climate Control Systems GmbH'
 
