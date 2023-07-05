@@ -1210,3 +1210,5 @@ uuids:
    name: "OMRON HEALTHCARE Co., Ltd."
  - uuid: 0xFCB3
    name: SWEEN
+ - uuid: 0xFCB2
+   name: Apple Inc.
