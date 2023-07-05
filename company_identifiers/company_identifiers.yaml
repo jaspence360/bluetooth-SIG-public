@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0CB8
+    name: 'Shanghai Proxy Network Technology Co., Ltd.'
+
+  - value: 0x0CB7
+    name: 'Cucumber Lighting Controls Limited'
+
+  - value: 0x0CB6
+    name: 'THE EELECTRIC MACARON LLC'
+
   - value: 0x0CB5
     name: 'Racketry, d. o. o.'
 
