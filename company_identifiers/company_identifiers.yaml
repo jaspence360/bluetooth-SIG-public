@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CBA
+    name: 'Ameso Tech (OPC) Private Limited'
+
   - value: 0x0CB9
     name: 'seca GmbH & Co. KG'
 
