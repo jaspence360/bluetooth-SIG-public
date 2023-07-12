@@ -1212,3 +1212,5 @@ uuids:
    name: SWEEN
  - uuid: 0xFCB2
    name: Apple Inc.
+ - uuid: 0xFCB1
+   name: Google LLC
