@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CBD
+    name: 'Pricer AB'
+
   - value: 0x0CBC
     name: 'TROX GmbH'
 
