@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0CC3
+    name: 'HMD Global Oy'
+
+  - value: 0x0CC2
+    name: 'Anker Innovations Limited'
+
+  - value: 0x0CC1
+    name: 'CLEIO Inc.'
+
+  - value: 0x0CC0
+    name: 'Garnet Instruments Ltd.'
+
   - value: 0x0CBF
     name: 'Forward Thinking Systems LLC.'
 
