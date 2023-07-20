@@ -1214,3 +1214,5 @@ uuids:
    name: Apple Inc.
  - uuid: 0xFCB1
    name: Google LLC
+ - uuid: 0xFCB0
+   name: Ford Motor Company
