@@ -1216,3 +1216,5 @@ uuids:
    name: Google LLC
  - uuid: 0xFCB0
    name: Ford Motor Company
+ - uuid: 0xFCAF
+   name: AltoBeam Inc.
