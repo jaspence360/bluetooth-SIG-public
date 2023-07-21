@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CC5
+    name: 'Open Road Solutions, Inc.'
+
+  - value: 0x0CC4
+    name: 'ABUS August Bremicker Soehne Kommanditgesellschaft'
+
   - value: 0x0CC3
     name: 'HMD Global Oy'
 
