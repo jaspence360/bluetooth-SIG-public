@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CC7
+    name: 'SB C&S Corp.'
+
+  - value: 0x0CC6
+    name: 'Serial Technology Corporation'
+
   - value: 0x0CC5
     name: 'Open Road Solutions, Inc.'
 
