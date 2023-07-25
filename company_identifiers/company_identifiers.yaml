@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CC9
+    name: 'Innocent Technology Co., Ltd.'
+
+  - value: 0x0CC8
+    name: 'TrikThom'
+
   - value: 0x0CC7
     name: 'SB C&S Corp.'
 
