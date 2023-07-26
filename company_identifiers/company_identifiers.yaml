@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CCA
+    name: 'Cyclops Marine Ltd'
+
   - value: 0x0CC9
     name: 'Innocent Technology Co., Ltd.'
 
