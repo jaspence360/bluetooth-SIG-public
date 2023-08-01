@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CCD
+    name: 'YanFeng Visteon(Chongqing) Automotive Electronic Co.,Ltd'
+
+  - value: 0x0CCC
+    name: 'Kord Defence Pty Ltd'
+
   - value: 0x0CCB
     name: 'NOTHING TECHNOLOGY LIMITED'
 
