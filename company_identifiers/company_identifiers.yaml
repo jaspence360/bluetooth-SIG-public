@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CCE
+    name: 'SENOSPACE LLC'
+
   - value: 0x0CCD
     name: 'YanFeng Visteon(Chongqing) Automotive Electronic Co.,Ltd'
 
