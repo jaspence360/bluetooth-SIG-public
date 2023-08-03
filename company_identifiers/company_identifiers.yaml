@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CCF
+    name: 'Shenzhen CESI Information Technology Co., Ltd.'
+
   - value: 0x0CCE
     name: 'SENOSPACE LLC'
 
