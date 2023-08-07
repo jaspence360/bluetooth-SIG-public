@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CD1
+    name: 'Imagine Marketing Limited'
+
+  - value: 0x0CD0
+    name: 'MooreSilicon Semiconductor Technology (Shanghai) Co., LTD.'
+
   - value: 0x0CCF
     name: 'Shenzhen CESI Information Technology Co., Ltd.'
 
