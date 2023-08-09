@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CD3
+    name: 'TechSwipe'
+
+  - value: 0x0CD2
+    name: 'EQOM SSC B.V.'
+
   - value: 0x0CD1
     name: 'Imagine Marketing Limited'
 
