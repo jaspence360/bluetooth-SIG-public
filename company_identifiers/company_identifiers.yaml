@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CD4
+    name: 'Shenzhen Zhiduotun IoT Technology Co., Ltd'
+
   - value: 0x0CD3
     name: 'TechSwipe'
 
