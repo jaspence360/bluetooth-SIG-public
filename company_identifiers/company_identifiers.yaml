@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CD7
+    name: 'Maztech Industries, LLC'
+
   - value: 0x0CD6
     name: 'HHO (Hangzhou) Digital Technology Co., Ltd.'
 
