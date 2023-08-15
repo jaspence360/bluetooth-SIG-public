@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CD8
+    name: 'SIA "Mesh Group"'
+
   - value: 0x0CD7
     name: 'Maztech Industries, LLC'
 
