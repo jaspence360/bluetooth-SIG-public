@@ -37,7 +37,7 @@ controller_types:
  - name: 802.11 AMP Controller
    value: 1
 security_keyIDs:
- - key: '802b'
+ - key: "'802b'"
    name: 802.11 PAL keyID
 security_keyLengths:
  - name: 802.11 PAL keyLength
