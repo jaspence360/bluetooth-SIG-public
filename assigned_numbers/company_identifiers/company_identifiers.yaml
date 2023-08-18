@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CD9
+    name: 'Minami acoustics Limited'
+
   - value: 0x0CD8
     name: 'SIA Mesh Group'
 
