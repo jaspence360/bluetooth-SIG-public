@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CDA
+    name: 'Wolf Steel ltd'
+
   - value: 0x0CD9
     name: 'Minami acoustics Limited'
 
