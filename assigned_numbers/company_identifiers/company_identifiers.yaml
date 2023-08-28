@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CE0
+    name: 'VODALOGIC PTY LTD'
+
   - value: 0x0CDF
     name: 'SHENZHEN CHENYUN ELECTRONICS  CO., LTD'
 
