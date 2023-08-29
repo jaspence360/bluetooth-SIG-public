@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CE1
+    name: 'Regal Beloit America, Inc.'
+
   - value: 0x0CE0
     name: 'VODALOGIC PTY LTD'
 
