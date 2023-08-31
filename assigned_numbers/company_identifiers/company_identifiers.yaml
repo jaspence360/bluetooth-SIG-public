@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CE3
+    name: 'Taiwan Fuhsing'
+
+  - value: 0x0CE2
+    name: 'CORVENT MEDICAL, INC.'
+
   - value: 0x0CE1
     name: 'Regal Beloit America, Inc.'
 
