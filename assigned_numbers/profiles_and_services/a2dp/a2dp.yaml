@@ -53,6 +53,6 @@ audio_codec_id:
    specified_in: A2DP
    used_in: A2DP
  - value: 0xFF
-   codec: Vendor Specific (formerly Non-A2DP)
+   codec: Non-A2DP
    specified_in: A2DP
    used_in: A2DP
