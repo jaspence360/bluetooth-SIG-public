@@ -203,19 +203,6 @@ cod_device_class:
    subminor:
     - value: 0
       name: "Uncategorized, default"
- - major: 7
-   name: Wearable
-   minor:
-    - value: 1
-      name: Wristwatch
-    - value: 2
-      name: Pager
-    - value: 3
-      name: Jacket
-    - value: 4
-      name: Helmet
-    - value: 5
-      name: Glasses
  - major: 8
    name: Toy
    minor:
