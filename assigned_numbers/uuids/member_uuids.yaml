@@ -1226,3 +1226,5 @@ uuids:
    name: IRISS INC.
  - uuid: 0xFCAB
    name: IRISS INC.
+ - uuid: 0xFCAA
+   name: "Spintly, Inc."
