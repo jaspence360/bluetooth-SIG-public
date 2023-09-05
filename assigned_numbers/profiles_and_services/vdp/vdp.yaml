@@ -49,6 +49,6 @@ video_codec_id:
    specified_in: VDP
    used_in: VDP
  - value: 0xFF
-   codec: Non-VDP
+   codec: Vendor Specific (formerly Non-VDP)
    specified_in: N/A
    used_in: VDP
