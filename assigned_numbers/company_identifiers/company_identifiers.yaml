@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CE5
+    name: 'Amina Distribution AS'
+
+  - value: 0x0CE4
+    name: 'Off-Highway Powertrain Services Germany GmbH'
+
   - value: 0x0CE3
     name: 'Taiwan Fuhsing'
 
