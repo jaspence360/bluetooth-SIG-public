@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0CE8
+    name: 'Dongguan Yougo Electronics Co.,Ltd.'
+
+  - value: 0x0CE7
+    name: 'TAG HEUER SA'
+
+  - value: 0x0CE6
+    name: 'McWong International, Inc.'
+
   - value: 0x0CE5
     name: 'Amina Distribution AS'
 
