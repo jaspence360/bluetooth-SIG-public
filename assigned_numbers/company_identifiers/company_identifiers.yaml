@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CEC
+    name: 'Pacific Coast Fishery Services (2003) Inc.'
+
   - value: 0x0CEB
     name: 'Shenzhen Tingting Technology Co. LTD'
 
