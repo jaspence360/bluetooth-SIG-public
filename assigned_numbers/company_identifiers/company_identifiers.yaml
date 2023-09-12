@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CEB
+    name: 'Shenzhen Tingting Technology Co. LTD'
+
   - value: 0x0CEA
     name: 'HAYWARD INDUSTRIES, INC.'
 
