@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CEE
+    name: 'MadgeTech, Inc'
+
+  - value: 0x0CED
+    name: 'CV. NURI TEKNIK'
+
   - value: 0x0CEC
     name: 'Pacific Coast Fishery Services (2003) Inc.'
 
