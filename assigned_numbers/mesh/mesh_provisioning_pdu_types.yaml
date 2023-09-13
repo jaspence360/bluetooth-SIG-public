@@ -62,3 +62,15 @@ mesh_provisioning_pdu_types:
  - name: Provisioning Failed
    value: 0x09
    description: Indicates that provisioning was unsuccessful
+ - name: Provisioning Record Request
+   value: 0x0A
+   description: Indicates a request to retrieve a provisioning record fragment from the Provisionee
+ - name: Provisioning Record Response
+   value: 0x0B
+   description: "Contains a provisioning record fragment or an error status, sent in response to a Provisioning Record Request"
+ - name: Provisioning Records Get
+   value: 0x0C
+   description: Indicates a request to retrieve the list of IDs of the provisioning records that the Provisionee supports.
+ - name: Provisioning Records List
+   value: 0x0D
+   description: Contains the list of IDs of the provisioning records that the Provisionee supports.

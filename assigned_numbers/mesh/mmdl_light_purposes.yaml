@@ -32,3 +32,55 @@
 # property of their respective owners.
 
 mmdl_light_purposes:
+ - name: Uplight
+   value: 0x0000
+ - name: Uplight Left
+   value: 0x0001
+ - name: Uplight Center
+   value: 0x0002
+ - name: Uplight Right
+   value: 0x0003
+ - name: Downlight
+   value: 0x0004
+ - name: Downlight Left
+   value: 0x0005
+ - name: Downlight Center
+   value: 0x0006
+ - name: Downlight Right
+   value: 0x0007
+ - name: Inside
+   value: 0x0008
+ - name: Outside
+   value: 0x0009
+ - name: Backlight
+   value: 0x000A
+ - name: Floodlight
+   value: 0x000B
+ - name: Tasklight
+   value: 0x000C
+ - name: Tasklight Left
+   value: 0x000D
+ - name: Tasklight Center
+   value: 0x000E
+ - name: Tasklight Right
+   value: 0x000F
+ - name: Warming Light
+   value: 0x0010
+ - name: Emergency Light
+   value: 0x0011
+ - name: Night Light
+   value: 0x0012
+ - name: Indicator Light
+   value: 0x0013
+ - name: Undercabinet Light
+   value: 0x0014
+ - name: Accent Light
+   value: 0x0015
+ - name: Strip Light
+   value: 0x0016
+ - name: Troffer Light
+   value: 0x0017
+ - name: High Bay Light
+   value: 0x0018
+ - name: Wall Pack Light
+   value: 0x0019

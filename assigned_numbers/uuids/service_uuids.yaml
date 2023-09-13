@@ -233,3 +233,6 @@ uuids:
  - uuid: 0x1857
    name: Electronic Shelf Label
    id: org.bluetooth.service.electronic_shelf_label
+ - uuid: 0x1859
+   name: Mesh Proxy Solicitation
+   id: org.bluetooth.service.mesh_proxy_solicitation

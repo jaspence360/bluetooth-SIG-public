@@ -32,3 +32,129 @@
 # property of their respective owners.
 
 mesh_model_opcodes:
+ - name: BLOB Partial Block Report
+   opcode: 0x68
+   type: mbt
+ - name: BLOB Chunk Transfer
+   opcode: 0x66
+   type: mbt
+ - name: BLOB Block Status
+   opcode: 0x67
+   type: mbt
+ - name: BLOB Transfer Get
+   opcode: 0x8300
+   type: mbt
+ - name: BLOB Transfer Start
+   opcode: 0x8301
+   type: mbt
+ - name: BLOB Transfer Cancel
+   opcode: 0x8302
+   type: mbt
+ - name: BLOB Transfer Status
+   opcode: 0x8303
+   type: mbt
+ - name: BLOB Block Start
+   opcode: 0x8304
+   type: mbt
+ - name: BLOB Block Get
+   opcode: 0x8305
+   type: mbt
+ - name: BLOB Information Get
+   opcode: 0x8306
+   type: mbt
+ - name: BLOB Information Status
+   opcode: 0x8307
+   type: mbt
+ - name: Firmware Update Information Get
+   opcode: 0x8308
+   type: dfu
+ - name: Firmware Update Information Status
+   opcode: 0x8309
+   type: dfu
+ - name: Firmware Update Firmware Metadata Check
+   opcode: 0x830A
+   type: dfu
+ - name: Firmware Update Firmware Metadata Status
+   opcode: 0x830B
+   type: dfu
+ - name: Firmware Update Get
+   opcode: 0x830C
+   type: dfu
+ - name: Firmware Update Start
+   opcode: 0x830D
+   type: dfu
+ - name: Firmware Update Cancel
+   opcode: 0x830E
+   type: dfu
+ - name: Firmware Update Apply
+   opcode: 0x830F
+   type: dfu
+ - name: Firmware Update Status
+   opcode: 0x8310
+   type: dfu
+ - name: Firmware Distribution Receivers Add
+   opcode: 0x8311
+   type: dfu
+ - name: Firmware Distribution Receivers Delete All
+   opcode: 0x8312
+   type: dfu
+ - name: Firmware Distribution Receivers Status
+   opcode: 0x8313
+   type: dfu
+ - name: Firmware Distribution Receivers Get
+   opcode: 0x8314
+   type: dfu
+ - name: Firmware Distribution Receivers List
+   opcode: 0x8315
+   type: dfu
+ - name: Firmware Distribution Capabilities Get
+   opcode: 0x8316
+   type: dfu
+ - name: Firmware Distribution Capabilities Status
+   opcode: 0x8317
+   type: dfu
+ - name: Firmware Distribution Get
+   opcode: 0x8318
+   type: dfu
+ - name: Firmware Distribution Start
+   opcode: 0x8319
+   type: dfu
+ - name: Firmware Distribution Suspend
+   opcode: 0x831A
+   type: dfu
+ - name: Firmware Distribution Cancel
+   opcode: 0x831B
+   type: dfu
+ - name: Firmware Distribution Apply
+   opcode: 0x831C
+   type: dfu
+ - name: Firmware Distribution Upload Get
+   opcode: 0x831E
+   type: dfu
+ - name: Firmware Distribution Upload Start
+   opcode: 0x831F
+   type: dfu
+ - name: Firmware Distribution Upload OOB Start
+   opcode: 0x8320
+   type: dfu
+ - name: Firmware Distribution Upload Cancel
+   opcode: 0x8321
+   type: dfu
+ - name: Firmware Distribution Upload Status
+   opcode: 0x8322
+   type: dfu
+ - name: Firmware Distribution Firmware Get
+   opcode: 0x8323
+   type: dfu
+ - name: Firmware Distribution Firmware Get By Index
+   opcode: 0x8324
+   type: dfu
+ - name: Firmware Distribution Firmware Delete
+   opcode: 0x8325
+   type: dfu
+ - name: Firmware Distribution Firmware Delete All
+   opcode: 0x8326
+   type: dfu
+ - name: Firmware Distribution Firmware Status
+   opcode: 0x8327
+   type: dfu

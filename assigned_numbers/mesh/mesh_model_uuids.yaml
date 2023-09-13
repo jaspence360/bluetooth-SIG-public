@@ -44,3 +44,57 @@ mesh_model_uuids:
  - name: Health Client
    uuid: 0x0003
    type: <class 'type'>
+ - name: Directed Forwarding Configuration Server
+   uuid: 0x0006
+   type: <class 'type'>
+ - name: Directed Forwarding Configuration Client
+   uuid: 0x0007
+   type: <class 'type'>
+ - name: Remote Provisioning Server
+   uuid: 0x0004
+   type: <class 'type'>
+ - name: Remote Provisioning Client
+   uuid: 0x0005
+   type: <class 'type'>
+ - name: Bridge Configuration Server
+   uuid: 0x0008
+   type: <class 'type'>
+ - name: Bridge Configuration Client
+   uuid: 0x0009
+   type: <class 'type'>
+ - name: Mesh Private Beacon Server
+   uuid: 0x000A
+   type: <class 'type'>
+ - name: Mesh Private Beacon Client
+   uuid: 0x000B
+   type: <class 'type'>
+ - name: On-Demand Private Proxy Server
+   uuid: 0x000C
+   type: <class 'type'>
+ - name: On-Demand Private Proxy Client
+   uuid: 0x000D
+   type: <class 'type'>
+ - name: SAR Configuration Server
+   uuid: 0x000E
+   type: <class 'type'>
+ - name: SAR Configuration Client
+   uuid: 0x000F
+   type: <class 'type'>
+ - name: Opcodes Aggregator Server
+   uuid: 0x0010
+   type: <class 'type'>
+ - name: Opcodes Aggregator Client
+   uuid: 0x0011
+   type: <class 'type'>
+ - name: Large Composition Data Server
+   uuid: 0x0012
+   type: <class 'type'>
+ - name: Large Composition Data Client
+   uuid: 0x0013
+   type: <class 'type'>
+ - name: Solicitation PDU RPL Configuration Server
+   uuid: 0x0014
+   type: <class 'type'>
+ - name: Solicitation PDU RPL Configuration Client
+   uuid: 0x0015
+   type: <class 'type'>

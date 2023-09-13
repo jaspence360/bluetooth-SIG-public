@@ -65,3 +65,24 @@ mesh_transport_control_opcodes:
  - name: Heartbeat
    opcode: 0x0A
    description: Sent by a node to let other nodes determine topology of a subnet.
+ - name: PATH_REQUEST
+   opcode: 0x0B
+   description: Sent by a Path Origin or by a Directed Relay node to discover a path to a destination.
+ - name: PATH_REPLY
+   opcode: 0x0C
+   description: Sent by a Path Target or by a Directed Relay node to establish a path from a Path Origin to a Path Target.
+ - name: PATH_CONFIRMATION
+   opcode: 0x0D
+   description: Sent by a Path Origin or by a Directed Relay node to confirm that a two-way path has been established from the Path Origin to a Path Target.
+ - name: PATH_ECHO_REQUEST
+   opcode: 0x0E
+   description: Sent by a Path Origin to validate a path from the Path Origin to a destination.
+ - name: PATH_ECHO_REPLY
+   opcode: 0x0F
+   description: Sent by a Path Target in order to confirm that a path exists from a Path Origin to the destination.
+ - name: DEPENDENT_NODE_UPDATE
+   opcode: 0x10
+   description: Sent by a path endpoint or a Directed Relay node to notify nodes in a subnet that element addresses of a dependent node are to be added to or removed from the Forwarding Table.
+ - name: PATH_REQUEST_SOLICITATION
+   opcode: 0x11
+   description: "Sent by a Directed Forwarding node or a Configuration Manager to solicit the discovery of paths toward unicast addresses, group addresses, or virtual addresses."
