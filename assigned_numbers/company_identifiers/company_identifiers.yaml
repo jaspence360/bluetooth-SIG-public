@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CEF
+    name: 'POGS B.V.'
+
   - value: 0x0CEE
     name: 'MadgeTech, Inc'
 
