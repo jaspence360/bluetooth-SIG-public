@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CF0
+    name: 'THOTAKA TEKHNOLOGIES INDIA PRIVATE LIMITED'
+
   - value: 0x0CEF
     name: 'POGS B.V.'
 
