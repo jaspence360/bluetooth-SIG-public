@@ -1228,3 +1228,7 @@ uuids:
    name: IRISS INC.
  - uuid: 0xFCAA
    name: "Spintly, Inc."
+ - uuid: 0xFCA9
+   name: Medtronic Inc.
+ - uuid: 0xFCA8
+   name: Medtronic Inc.
