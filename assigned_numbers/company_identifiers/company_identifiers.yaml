@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CF5
+    name: 'BOS Balance of Storage Systems AG'
+
+  - value: 0x0CF4
+    name: 'SOLUX PTY LTD'
+
   - value: 0x0CF3
     name: 'Radio Sound'
 
