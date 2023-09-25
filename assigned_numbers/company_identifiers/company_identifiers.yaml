@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CF6
+    name: 'OJ Electronics A/S'
+
   - value: 0x0CF5
     name: 'BOS Balance of Storage Systems AG'
 
