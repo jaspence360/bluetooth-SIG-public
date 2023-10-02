@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CFA
+    name: 'Protect Animals With Satellites LLC'
+
   - value: 0x0CF9
     name: 'Tamblue Oy'
 
