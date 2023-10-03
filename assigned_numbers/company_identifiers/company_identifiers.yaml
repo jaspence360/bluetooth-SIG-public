@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0CFC
+    name: 'ElectronX design'
+
+  - value: 0x0CFB
+    name: 'Tyromotion GmbH'
+
   - value: 0x0CFA
     name: 'Protect Animals With Satellites LLC'
 
