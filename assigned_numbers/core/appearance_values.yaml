@@ -32,634 +32,634 @@
 # property of their respective owners.
 
 appearance_values:
- - category: 0
+ - category: 0x000
    name: Unknown
- - category: 1
+ - category: 0x001
    name: Phone
- - category: 2
+ - category: 0x002
    name: Computer
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Desktop Workstation
-    - value: 2
+    - value: 0x02
       name: Server-class Computer
-    - value: 3
+    - value: 0x03
       name: Laptop
-    - value: 4
+    - value: 0x04
       name: Handheld PC/PDA (clamshell)
-    - value: 5
+    - value: 0x05
       name: Palm-size PC/PDA
-    - value: 6
+    - value: 0x06
       name: Wearable computer (watch size)
-    - value: 7
+    - value: 0x07
       name: Tablet
-    - value: 8
+    - value: 0x08
       name: Docking Station
-    - value: 9
+    - value: 0x09
       name: All in One
-    - value: 10
+    - value: 0x0A
       name: Blade Server
-    - value: 11
+    - value: 0x0B
       name: Convertible
-    - value: 12
+    - value: 0x0C
       name: Detachable
-    - value: 13
+    - value: 0x0D
       name: IoT Gateway
-    - value: 14
+    - value: 0x0E
       name: Mini PC
-    - value: 15
+    - value: 0x0F
       name: Stick PC
- - category: 3
+ - category: 0x003
    name: Watch
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Sports Watch
-    - value: 2
+    - value: 0x02
       name: Smartwatch
- - category: 4
+ - category: 0x004
    name: Clock
- - category: 5
+ - category: 0x005
    name: Display
- - category: 6
+ - category: 0x006
    name: Remote Control
- - category: 7
+ - category: 0x007
    name: Eye-glasses
- - category: 8
+ - category: 0x008
    name: Tag
- - category: 9
+ - category: 0x009
    name: Keyring
- - category: 10
+ - category: 0x00A
    name: Media Player
- - category: 11
+ - category: 0x00B
    name: Barcode Scanner
- - category: 12
+ - category: 0x00C
    name: Thermometer
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Ear Thermometer
- - category: 13
+ - category: 0x00D
    name: Heart Rate Sensor
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Heart Rate Belt
- - category: 14
+ - category: 0x00E
    name: Blood Pressure
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Arm Blood Pressure
-    - value: 2
+    - value: 0x02
       name: Wrist Blood Pressure
- - category: 15
+ - category: 0x00F
    name: Human Interface Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Keyboard
-    - value: 2
+    - value: 0x02
       name: Mouse
-    - value: 3
+    - value: 0x03
       name: Joystick
-    - value: 4
+    - value: 0x04
       name: Gamepad
-    - value: 5
+    - value: 0x05
       name: Digitizer Tablet
-    - value: 6
+    - value: 0x06
       name: Card Reader
-    - value: 7
+    - value: 0x07
       name: Digital Pen
-    - value: 8
+    - value: 0x08
       name: Barcode Scanner
-    - value: 9
+    - value: 0x09
       name: Touchpad
-    - value: 10
+    - value: 0x0A
       name: Presentation Remote
- - category: 16
+ - category: 0x010
    name: Glucose Meter
- - category: 17
+ - category: 0x011
    name: Running Walking Sensor
    subcategory:
-    - value: 1
+    - value: 0x01
       name: In-Shoe Running Walking Sensor
-    - value: 2
+    - value: 0x02
       name: On-Shoe Running Walking Sensor
-    - value: 3
+    - value: 0x03
       name: On-Hip Running Walking Sensor
- - category: 18
+ - category: 0x012
    name: Cycling
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Cycling Computer
-    - value: 2
+    - value: 0x02
       name: Speed Sensor
-    - value: 3
+    - value: 0x03
       name: Cadence Sensor
-    - value: 4
+    - value: 0x04
       name: Power Sensor
-    - value: 5
+    - value: 0x05
       name: Speed and Cadence Sensor
- - category: 19
+ - category: 0x013
    name: Control Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Switch
-    - value: 2
+    - value: 0x02
       name: Multi-switch
-    - value: 3
+    - value: 0x03
       name: Button
-    - value: 4
+    - value: 0x04
       name: Slider
-    - value: 5
+    - value: 0x05
       name: Rotary Switch
-    - value: 6
+    - value: 0x06
       name: Touch Panel
-    - value: 7
+    - value: 0x07
       name: Single Switch
-    - value: 8
+    - value: 0x08
       name: Double Switch
-    - value: 9
+    - value: 0x09
       name: Triple Switch
-    - value: 10
+    - value: 0x0A
       name: Battery Switch
-    - value: 11
+    - value: 0x0B
       name: Energy Harvesting Switch
-    - value: 12
+    - value: 0x0C
       name: Push Button
- - category: 20
+ - category: 0x014
    name: Network Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Access Point
-    - value: 2
+    - value: 0x02
       name: Mesh Device
-    - value: 3
+    - value: 0x03
       name: Mesh Network Proxy
- - category: 21
+ - category: 0x015
    name: Sensor
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Motion Sensor
-    - value: 2
+    - value: 0x02
       name: Air quality Sensor
-    - value: 3
+    - value: 0x03
       name: Temperature Sensor
-    - value: 4
+    - value: 0x04
       name: Humidity Sensor
-    - value: 5
+    - value: 0x05
       name: Leak Sensor
-    - value: 6
+    - value: 0x06
       name: Smoke Sensor
-    - value: 7
+    - value: 0x07
       name: Occupancy Sensor
-    - value: 8
+    - value: 0x08
       name: Contact Sensor
-    - value: 9
+    - value: 0x09
       name: Carbon Monoxide Sensor
-    - value: 10
+    - value: 0x0A
       name: Carbon Dioxide Sensor
-    - value: 11
+    - value: 0x0B
       name: Ambient Light Sensor
-    - value: 12
+    - value: 0x0C
       name: Energy Sensor
-    - value: 13
+    - value: 0x0D
       name: Color Light Sensor
-    - value: 14
+    - value: 0x0E
       name: Rain Sensor
-    - value: 15
+    - value: 0x0F
       name: Fire Sensor
-    - value: 16
+    - value: 0x10
       name: Wind Sensor
-    - value: 17
+    - value: 0x11
       name: Proximity Sensor
-    - value: 18
+    - value: 0x12
       name: Multi-Sensor
-    - value: 19
+    - value: 0x13
       name: Flush Mounted Sensor
-    - value: 20
+    - value: 0x14
       name: Ceiling Mounted Sensor
-    - value: 21
+    - value: 0x15
       name: Wall Mounted Sensor
-    - value: 22
+    - value: 0x16
       name: Multisensor
-    - value: 23
+    - value: 0x17
       name: Energy Meter
-    - value: 24
+    - value: 0x18
       name: Flame Detector
-    - value: 25
+    - value: 0x19
       name: Vehicle Tire Pressure Sensor
- - category: 22
+ - category: 0x016
    name: Light Fixtures
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Wall Light
-    - value: 2
+    - value: 0x02
       name: Ceiling Light
-    - value: 3
+    - value: 0x03
       name: Floor Light
-    - value: 4
+    - value: 0x04
       name: Cabinet Light
-    - value: 5
+    - value: 0x05
       name: Desk Light
-    - value: 6
+    - value: 0x06
       name: Troffer Light
-    - value: 7
+    - value: 0x07
       name: Pendant Light
-    - value: 8
+    - value: 0x08
       name: In-ground Light
-    - value: 9
+    - value: 0x09
       name: Flood Light
-    - value: 10
+    - value: 0x0A
       name: Underwater Light
-    - value: 11
+    - value: 0x0B
       name: Bollard with Light
-    - value: 12
+    - value: 0x0C
       name: Pathway Light
-    - value: 13
+    - value: 0x0D
       name: Garden Light
-    - value: 14
+    - value: 0x0E
       name: Pole-top Light
-    - value: 15
+    - value: 0x0F
       name: Spotlight
-    - value: 16
+    - value: 0x10
       name: Linear Light
-    - value: 17
+    - value: 0x11
       name: Street Light
-    - value: 18
+    - value: 0x12
       name: Shelves Light
-    - value: 19
+    - value: 0x13
       name: Bay Light
-    - value: 20
+    - value: 0x14
       name: Emergency Exit Light
-    - value: 21
+    - value: 0x15
       name: Light Controller
-    - value: 22
+    - value: 0x16
       name: Light Driver
-    - value: 23
+    - value: 0x17
       name: Bulb
-    - value: 24
+    - value: 0x18
       name: Low-bay Light
-    - value: 25
+    - value: 0x19
       name: High-bay Light
- - category: 23
+ - category: 0x017
    name: Fan
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Ceiling Fan
-    - value: 2
+    - value: 0x02
       name: Axial Fan
-    - value: 3
+    - value: 0x03
       name: Exhaust Fan
-    - value: 4
+    - value: 0x04
       name: Pedestal Fan
-    - value: 5
+    - value: 0x05
       name: Desk Fan
-    - value: 6
+    - value: 0x06
       name: Wall Fan
- - category: 24
+ - category: 0x018
    name: HVAC
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Thermostat
-    - value: 2
+    - value: 0x02
       name: Humidifier
-    - value: 3
+    - value: 0x03
       name: De-humidifier
-    - value: 4
+    - value: 0x04
       name: Heater
-    - value: 5
+    - value: 0x05
       name: Radiator
-    - value: 6
+    - value: 0x06
       name: Boiler
-    - value: 7
+    - value: 0x07
       name: Heat Pump
-    - value: 8
+    - value: 0x08
       name: Infrared Heater
-    - value: 9
+    - value: 0x09
       name: Radiant Panel Heater
-    - value: 10
+    - value: 0x0A
       name: Fan Heater
-    - value: 11
+    - value: 0x0B
       name: Air Curtain
- - category: 25
+ - category: 0x019
    name: Air Conditioning
- - category: 26
+ - category: 0x01A
    name: Humidifier
- - category: 27
+ - category: 0x01B
    name: Heating
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Radiator
-    - value: 2
+    - value: 0x02
       name: Boiler
-    - value: 3
+    - value: 0x03
       name: Heat Pump
-    - value: 4
+    - value: 0x04
       name: Infrared Heater
-    - value: 5
+    - value: 0x05
       name: Radiant Panel Heater
-    - value: 6
+    - value: 0x06
       name: Fan Heater
-    - value: 7
+    - value: 0x07
       name: Air Curtain
- - category: 28
+ - category: 0x01C
    name: Access Control
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Access Door
-    - value: 2
+    - value: 0x02
       name: Garage Door
-    - value: 3
+    - value: 0x03
       name: Emergency Exit Door
-    - value: 4
+    - value: 0x04
       name: Access Lock
-    - value: 5
+    - value: 0x05
       name: Elevator
-    - value: 6
+    - value: 0x06
       name: Window
-    - value: 7
+    - value: 0x07
       name: Entrance Gate
-    - value: 8
+    - value: 0x08
       name: Door Lock
-    - value: 9
+    - value: 0x09
       name: Locker
- - category: 29
+ - category: 0x01D
    name: Motorized Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Motorized Gate
-    - value: 2
+    - value: 0x02
       name: Awning
-    - value: 3
+    - value: 0x03
       name: Blinds or Shades
-    - value: 4
+    - value: 0x04
       name: Curtains
-    - value: 5
+    - value: 0x05
       name: Screen
- - category: 30
+ - category: 0x01E
    name: Power Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Power Outlet
-    - value: 2
+    - value: 0x02
       name: Power Strip
-    - value: 3
+    - value: 0x03
       name: Plug
-    - value: 4
+    - value: 0x04
       name: Power Supply
-    - value: 5
+    - value: 0x05
       name: LED Driver
-    - value: 6
+    - value: 0x06
       name: Fluorescent Lamp Gear
-    - value: 7
+    - value: 0x07
       name: HID Lamp Gear
-    - value: 8
+    - value: 0x08
       name: Charge Case
-    - value: 9
+    - value: 0x09
       name: Power Bank
- - category: 31
+ - category: 0x01F
    name: Light Source
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Incandescent Light Bulb
-    - value: 2
+    - value: 0x02
       name: LED Lamp
-    - value: 3
+    - value: 0x03
       name: HID Lamp
-    - value: 4
+    - value: 0x04
       name: Fluorescent Lamp
-    - value: 5
+    - value: 0x05
       name: LED Array
-    - value: 6
+    - value: 0x06
       name: Multi-Color LED Array
-    - value: 7
+    - value: 0x07
       name: Low voltage halogen
-    - value: 8
+    - value: 0x08
       name: Organic light emitting diode (OLED)
- - category: 32
+ - category: 0x020
    name: Window Covering
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Window Shades
-    - value: 2
+    - value: 0x02
       name: Window Blinds
-    - value: 3
+    - value: 0x03
       name: Window Awning
-    - value: 4
+    - value: 0x04
       name: Window Curtain
-    - value: 5
+    - value: 0x05
       name: Exterior Shutter
-    - value: 6
+    - value: 0x06
       name: Exterior Screen
- - category: 33
+ - category: 0x021
    name: Audio Sink
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Standalone Speaker
-    - value: 2
+    - value: 0x02
       name: Soundbar
-    - value: 3
+    - value: 0x03
       name: Bookshelf Speaker
-    - value: 4
+    - value: 0x04
       name: Standmounted Speaker
-    - value: 5
+    - value: 0x05
       name: Speakerphone
- - category: 34
+ - category: 0x022
    name: Audio Source
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Microphone
-    - value: 2
+    - value: 0x02
       name: Alarm
-    - value: 3
+    - value: 0x03
       name: Bell
-    - value: 4
+    - value: 0x04
       name: Horn
-    - value: 5
+    - value: 0x05
       name: Broadcasting Device
-    - value: 6
+    - value: 0x06
       name: Service Desk
-    - value: 7
+    - value: 0x07
       name: Kiosk
-    - value: 8
+    - value: 0x08
       name: Broadcasting Room
-    - value: 9
+    - value: 0x09
       name: Auditorium
- - category: 35
+ - category: 0x023
    name: Motorized Vehicle
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Car
-    - value: 2
+    - value: 0x02
       name: Large Goods Vehicle
-    - value: 3
+    - value: 0x03
       name: 2-Wheeled Vehicle
-    - value: 4
+    - value: 0x04
       name: Motorbike
-    - value: 5
+    - value: 0x05
       name: Scooter
-    - value: 6
+    - value: 0x06
       name: Moped
-    - value: 7
+    - value: 0x07
       name: 3-Wheeled Vehicle
-    - value: 8
+    - value: 0x08
       name: Light Vehicle
-    - value: 9
+    - value: 0x09
       name: Quad Bike
-    - value: 10
+    - value: 0x0A
       name: Minibus
-    - value: 11
+    - value: 0x0B
       name: Bus
-    - value: 12
+    - value: 0x0C
       name: Trolley
-    - value: 13
+    - value: 0x0D
       name: Agricultural Vehicle
-    - value: 14
+    - value: 0x0E
       name: Camper / Caravan
-    - value: 15
+    - value: 0x0F
       name: Recreational Vehicle / Motor Home
- - category: 36
+ - category: 0x024
    name: Domestic Appliance
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Refrigerator
-    - value: 2
+    - value: 0x02
       name: Freezer
-    - value: 3
+    - value: 0x03
       name: Oven
-    - value: 4
+    - value: 0x04
       name: Microwave
-    - value: 5
+    - value: 0x05
       name: Toaster
-    - value: 6
+    - value: 0x06
       name: Washing Machine
-    - value: 7
+    - value: 0x07
       name: Dryer
-    - value: 8
+    - value: 0x08
       name: Coffee maker
-    - value: 9
+    - value: 0x09
       name: Clothes iron
-    - value: 10
+    - value: 0x0A
       name: Curling iron
-    - value: 11
+    - value: 0x0B
       name: Hair dryer
-    - value: 12
+    - value: 0x0C
       name: Vacuum cleaner
-    - value: 13
+    - value: 0x0D
       name: Robotic vacuum cleaner
-    - value: 14
+    - value: 0x0E
       name: Rice cooker
-    - value: 15
+    - value: 0x0F
       name: Clothes steamer
- - category: 37
+ - category: 0x025
    name: Wearable Audio Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Earbud
-    - value: 2
+    - value: 0x02
       name: Headset
-    - value: 3
+    - value: 0x03
       name: Headphones
-    - value: 4
+    - value: 0x04
       name: Neck Band
- - category: 38
+ - category: 0x026
    name: Aircraft
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Light Aircraft
-    - value: 2
+    - value: 0x02
       name: Microlight
-    - value: 3
+    - value: 0x03
       name: Paraglider
-    - value: 4
+    - value: 0x04
       name: Large Passenger Aircraft
- - category: 39
+ - category: 0x027
    name: AV Equipment
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Amplifier
-    - value: 2
+    - value: 0x02
       name: Receiver
-    - value: 3
+    - value: 0x03
       name: Radio
-    - value: 4
+    - value: 0x04
       name: Tuner
-    - value: 5
+    - value: 0x05
       name: Turntable
-    - value: 6
+    - value: 0x06
       name: CD Player
-    - value: 7
+    - value: 0x07
       name: DVD Player
-    - value: 8
+    - value: 0x08
       name: Bluray Player
-    - value: 9
+    - value: 0x09
       name: Optical Disc Player
-    - value: 10
+    - value: 0x0A
       name: Set-Top Box
- - category: 40
+ - category: 0x028
    name: Display Equipment
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Television
-    - value: 2
+    - value: 0x02
       name: Monitor
-    - value: 3
+    - value: 0x03
       name: Projector
- - category: 41
+ - category: 0x029
    name: Hearing aid
    subcategory:
-    - value: 1
+    - value: 0x01
       name: In-ear hearing aid
-    - value: 2
+    - value: 0x02
       name: Behind-ear hearing aid
-    - value: 3
+    - value: 0x03
       name: Cochlear Implant
- - category: 42
+ - category: 0x02A
    name: Gaming
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Home Video Game Console
-    - value: 2
+    - value: 0x02
       name: Portable handheld console
- - category: 49
+ - category: 0x031
    name: Pulse Oximeter
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Fingertip Pulse Oximeter
-    - value: 2
+    - value: 0x02
       name: Wrist Worn Pulse Oximeter
- - category: 50
+ - category: 0x032
    name: Weight Scale
- - category: 51
+ - category: 0x033
    name: Personal Mobility Device
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Powered Wheelchair
-    - value: 2
+    - value: 0x02
       name: Mobility Scooter
- - category: 52
+ - category: 0x034
    name: Continuous Glucose Monitor
- - category: 53
+ - category: 0x035
    name: Insulin Pump
    subcategory:
-    - value: 1
+    - value: 0x01
       name: "Insulin Pump, durable pump"
-    - value: 4
+    - value: 0x04
       name: "Insulin Pump, patch pump"
-    - value: 8
+    - value: 0x08
       name: Insulin Pen
- - category: 54
+ - category: 0x036
    name: Medication Delivery
- - category: 55
+ - category: 0x037
    name: Spirometer
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Handheld Spirometer
- - category: 81
+ - category: 0x051
    name: Outdoor Sports Activity
    subcategory:
-    - value: 1
+    - value: 0x01
       name: Location Display
-    - value: 2
+    - value: 0x02
       name: Location and Navigation Display
-    - value: 3
+    - value: 0x03
       name: Location Pod
-    - value: 4
+    - value: 0x04
       name: Location and Navigation Pod

@@ -33,9 +33,9 @@
 
 controller_types:
  - name: Primary BR/EDR Controller
-   value: 0
+   value: 0x00
  - name: 802.11 AMP Controller
-   value: 1
+   value: 0x01
 security_keyIDs:
  - key: "'802b'"
    name: 802.11 PAL keyID
@@ -44,4 +44,4 @@ security_keyLengths:
    value: 32
 pal_versions:
  - name: Bluetooth Core Specification 3.0 + HS and later
-   value: 1
+   value: 0x01

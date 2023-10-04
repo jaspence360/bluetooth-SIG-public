@@ -33,6 +33,6 @@
 
 diacs:
  - name: General Inquiry Access Code (GIAC)
-   value: 10390323
+   value: 0x9E8B33
  - name: Limited Inquiry Access Code (LIAC)
-   value: 10390272
+   value: 0x9E8B00

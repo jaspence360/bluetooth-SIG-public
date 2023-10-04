@@ -33,4 +33,4 @@
 
 namespaces:
  - name: Bluetooth SIG
-   value: 1
+   value: 0x01

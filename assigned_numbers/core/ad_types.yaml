@@ -33,104 +33,104 @@
 
 ad_types:
  - name: Flags
-   value: 1
+   value: 0x01
  - name: Incomplete List of 16-bit Service Class UUIDs
-   value: 2
+   value: 0x02
  - name: Complete List of 16-bit Service Class UUIDs
-   value: 3
+   value: 0x03
  - name: Incomplete List of 32-bit Service Class UUIDs
-   value: 4
+   value: 0x04
  - name: Complete List of 32-bit Service Class UUIDs
-   value: 5
+   value: 0x05
  - name: Incomplete List of 128-bit Service Class UUIDs
-   value: 6
+   value: 0x06
  - name: Complete List of 128-bit Service Class UUIDs
-   value: 7
+   value: 0x07
  - name: Shortened Local Name
-   value: 8
+   value: 0x08
  - name: Complete Local Name
-   value: 9
+   value: 0x09
  - name: Tx Power Level
-   value: 10
+   value: 0x0A
  - name: Class of Device
-   value: 13
+   value: 0x0D
  - name: Simple Pairing Hash C-192
-   value: 14
+   value: 0x0E
  - name: Simple Pairing Randomizer R-192
-   value: 15
+   value: 0x0F
  - name: Device ID
-   value: 16
+   value: 0x10
  - name: Security Manager TK Value
-   value: 16
+   value: 0x10
  - name: Security Manager Out of Band Flags
-   value: 17
+   value: 0x11
  - name: Peripheral Connection Interval Range
-   value: 18
+   value: 0x12
  - name: List of 16-bit Service Solicitation UUIDs
-   value: 20
+   value: 0x14
  - name: List of 128-bit Service Solicitation UUIDs
-   value: 21
+   value: 0x15
  - name: Service Data - 16-bit UUID
-   value: 22
+   value: 0x16
  - name: Public Target Address
-   value: 23
+   value: 0x17
  - name: Random Target Address
-   value: 24
+   value: 0x18
  - name: Appearance
-   value: 25
+   value: 0x19
  - name: Advertising Interval
-   value: 26
+   value: 0x1A
  - name: LE Bluetooth Device Address
-   value: 27
+   value: 0x1B
  - name: LE Role
-   value: 28
+   value: 0x1C
  - name: Simple Pairing Hash C-256
-   value: 29
+   value: 0x1D
  - name: Simple Pairing Randomizer R-256
-   value: 30
+   value: 0x1E
  - name: List of 32-bit Service Solicitation UUIDs
-   value: 31
+   value: 0x1F
  - name: Service Data - 32-bit UUID
-   value: 32
+   value: 0x20
  - name: Service Data - 128-bit UUID
-   value: 33
+   value: 0x21
  - name: LE Secure Connections Confirmation Value
-   value: 34
+   value: 0x22
  - name: LE Secure Connections Random Value
-   value: 35
+   value: 0x23
  - name: URI
-   value: 36
+   value: 0x24
  - name: Indoor Positioning
-   value: 37
+   value: 0x25
  - name: Transport Discovery Data
-   value: 38
+   value: 0x26
  - name: LE Supported Features
-   value: 39
+   value: 0x27
  - name: Channel Map Update Indication
-   value: 40
+   value: 0x28
  - name: PB-ADV
-   value: 41
+   value: 0x29
  - name: Mesh Message
-   value: 42
+   value: 0x2A
  - name: Mesh Beacon
-   value: 43
+   value: 0x2B
  - name: BIGInfo
-   value: 44
+   value: 0x2C
  - name: Broadcast_Code
-   value: 45
+   value: 0x2D
  - name: Resolvable Set Identifier
-   value: 46
+   value: 0x2E
  - name: Advertising Interval - long
-   value: 47
+   value: 0x2F
  - name: Broadcast_Name
-   value: 48
+   value: 0x30
  - name: Encrypted Advertising Data
-   value: 49
+   value: 0x31
  - name: Periodic Advertising Response Timing Information
-   value: 50
+   value: 0x32
  - name: Electronic Shelf Label
-   value: 52
+   value: 0x34
  - name: 3D Information Data
-   value: 61
+   value: 0x3D
  - name: Manufacturer Specific Data
-   value: 255
+   value: 0xFF
