@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CFE
+    name: 'Thule Group AB'
+
   - value: 0x0CFD
     name: 'Wuhan Woncan Construction Technologies Co., Ltd.'
 
