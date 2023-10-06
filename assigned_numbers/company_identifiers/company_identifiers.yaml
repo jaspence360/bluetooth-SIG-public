@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0CFF
+    name: 'Ergodriven Inc'
+
   - value: 0x0CFE
     name: 'Thule Group AB'
 
