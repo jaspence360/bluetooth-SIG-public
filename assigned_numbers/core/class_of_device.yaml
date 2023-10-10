@@ -37,7 +37,7 @@ cod_services:
  - bit: 14
    name: LE audio
  - bit: 15
-   name: Reserved for future use
+   name: Reserved for Future Use
  - bit: 16
    name: Positioning (Location identification)
  - bit: 17
@@ -124,7 +124,7 @@ cod_device_class:
     - value: 2
       name: Hands-free Device
     - value: 3
-      name: (Reserved)
+      name: Reserved for Future Use
     - value: 4
       name: Microphone
     - value: 5
@@ -152,7 +152,7 @@ cod_device_class:
     - value: 16
       name: Video Conferencing
     - value: 17
-      name: (Reserved)
+      name: Reserved for Future Use
     - value: 18
       name: Gaming/Toy
  - major: 5
