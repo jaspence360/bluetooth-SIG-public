@@ -2871,9 +2871,6 @@ company_identifiers:
   - value: 0x0944
     name: 'Agitron d.o.o.'
 
-  - value: 0x0943
-    name: 'Reserved'
-
   - value: 0x0942
     name: 'TRANSSION HOLDINGS LIMITED'
 
@@ -6839,9 +6836,6 @@ company_identifiers:
 
   - value: 0x0419
     name: 'Novalogy LTD'
-
-  - value: 0x0418
-    name: 'Reserved'
 
   - value: 0x0417
     name: 'Fatigue Science'
