@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D03
+    name: 'MakuSafe Corp'
+
   - value: 0x0D02
     name: 'Rocky Mountain ATV/MC Jake Wilson'
 
