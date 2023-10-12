@@ -1232,3 +1232,7 @@ uuids:
    name: Medtronic Inc.
  - uuid: 0xFCA8
    name: Medtronic Inc.
+ - uuid: 0xFCA7
+   name: Hubble Network Inc.
+ - uuid: 0xFCA6
+   name: Hubble Network Inc.
