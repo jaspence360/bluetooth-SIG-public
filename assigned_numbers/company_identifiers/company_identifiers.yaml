@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0D06
+    name: 'doubleO Co., Ltd.'
+
+  - value: 0x0D05
+    name: 'Energy Technology and Control Limited'
+
+  - value: 0x0D04
+    name: 'Bartec Auto Id Ltd'
+
   - value: 0x0D03
     name: 'MakuSafe Corp'
 
