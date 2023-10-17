@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D0A
+    name: 'CATEYE Co., Ltd.'
+
+  - value: 0x0D09
+    name: 'Leica Geosystems AG'
+
   - value: 0x0D08
     name: 'Datalogic USA, Inc.'
 
