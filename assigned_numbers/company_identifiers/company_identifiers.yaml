@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D08
+    name: 'Datalogic USA, Inc.'
+
+  - value: 0x0D07
+    name: 'Datalogic S.r.l.'
+
   - value: 0x0D06
     name: 'doubleO Co., Ltd.'
 
