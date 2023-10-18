@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D0C
+    name: 'Planmeca Oy'
+
+  - value: 0x0D0B
+    name: 'Research Products Corporation'
+
   - value: 0x0D0A
     name: 'CATEYE Co., Ltd.'
 
