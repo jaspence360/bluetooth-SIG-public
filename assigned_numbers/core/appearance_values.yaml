@@ -183,6 +183,8 @@ appearance_values:
       name: Energy Harvesting Switch
     - value: 0x0C
       name: Push Button
+    - value: 0x0D
+      name: Dial
  - category: 0x014
    name: Network Device
    subcategory:
