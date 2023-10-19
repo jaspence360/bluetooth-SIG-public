@@ -620,6 +620,13 @@ appearance_values:
       name: Home Video Game Console
     - value: 0x02
       name: Portable handheld console
+ - category: 0x02B
+   name: Signage
+   subcategory:
+    - value: 0x01
+      name: Digital Signage
+    - value: 0x02
+      name: Electronic Label
  - category: 0x031
    name: Pulse Oximeter
    subcategory:

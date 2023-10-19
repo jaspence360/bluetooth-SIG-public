@@ -61,11 +61,11 @@ cod_device_class:
    name: "Computer (desktop, notebook, PDA, organizer, ...)"
    minor:
     - value: 0
-      name: "Uncategorized, code for device not assigned"
+      name: Uncategorized (code for device not assigned)
     - value: 1
-      name: Desktop workstation
+      name: Desktop Workstation
     - value: 2
-      name: Server-class computer
+      name: Server-class Computer
     - value: 3
       name: Laptop
     - value: 4
@@ -73,14 +73,14 @@ cod_device_class:
     - value: 5
       name: Palm-size PC/PDA
     - value: 6
-      name: Wearable computer (watch size)
+      name: Wearable Computer (watch size)
     - value: 7
       name: Tablet
  - major: 2
    name: "Phone (cellular, cordless, pay phone, modem, ...)"
    minor:
     - value: 0
-      name: "Uncategorized, code for device not assigned"
+      name: Uncategorized (code for device not assigned)
     - value: 1
       name: Cellular
     - value: 2
@@ -88,11 +88,11 @@ cod_device_class:
     - value: 3
       name: Smartphone
     - value: 4
-      name: Wired modem or voice gateway
+      name: Wired Modem or Voice Gateway
     - value: 5
-      name: Common ISDN access
+      name: Common ISDN Access
  - major: 3
-   name: LAN/Network Access point
+   name: LAN/Network Access Point
    subsplit: 3
    minor:
     - value: 0
@@ -118,7 +118,7 @@ cod_device_class:
    name: "Audio/Video (headset, speaker, stereo, video display, VCR, ...)"
    minor:
     - value: 0
-      name: "Uncategorized, code not assigned"
+      name: Uncategorized (code not assigned)
     - value: 1
       name: Wearable Headset Device
     - value: 2
@@ -160,34 +160,34 @@ cod_device_class:
    subsplit: 2
    minor:
     - value: 0
-      name: "Uncategorized, code not assigned"
+      name: Uncategorized (code not assigned)
     - value: 1
       name: Keyboard
     - value: 2
-      name: Pointing device
+      name: Pointing Device
     - value: 3
-      name: Combo Keyboard/Pointing device
+      name: Combo Keyboard/Pointing Device
    subminor:
     - value: 0
-      name: "Uncategorized, code not assigned"
+      name: Uncategorized (code not assigned)
     - value: 1
       name: Joystick
     - value: 2
       name: Gamepad
     - value: 3
-      name: Remote control
+      name: Remote Control
     - value: 4
-      name: Sensing device
+      name: Sensing Device
     - value: 5
-      name: Digitizer tablet
+      name: Digitizer Tablet
     - value: 6
-      name: Card Reader (e.g. SIM Card Reader)
+      name: "Card Reader (e.g., SIM Card Reader)"
     - value: 7
       name: Digital Pen
     - value: 8
-      name: "Handheld scanner for barcodes, RFID, etc."
+      name: "Handheld Scanner (e.g., barcodes, RFID)"
     - value: 9
-      name: "Handheld gestural input device (e.g., “wand” form factor)"
+      name: "Handheld Gestural Input Device (e.g., “wand” form factor)"
  - major: 6
    name: "Imaging (printer, scanner, camera, display, ...)"
    subsplit: 4
@@ -202,7 +202,22 @@ cod_device_class:
       name: Printer
    subminor:
     - value: 0
-      name: "Uncategorized, default"
+      name: Uncategorized (default)
+ - major: 7
+   name: Wearable
+   minor:
+    - value: 1
+      name: Wristwatch
+    - value: 2
+      name: Pager
+    - value: 3
+      name: Jacket
+    - value: 4
+      name: Helmet
+    - value: 5
+      name: Glasses
+    - value: 6
+      name: "Pin (e.g., lapel pin, broach, badge)"
  - major: 8
    name: Toy
    minor:
@@ -211,7 +226,7 @@ cod_device_class:
     - value: 2
       name: Vehicle
     - value: 3
-      name: Doll/Action figure
+      name: Doll/Action Figure
     - value: 4
       name: Controller
     - value: 5
@@ -252,4 +267,4 @@ cod_device_class:
     - value: 15
       name: Personal Mobility Device
  - major: 31
-   name: "Uncategorized: device code not specified\n"
+   name: "Uncategorized (device code not specified)\n"
