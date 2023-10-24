@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D0E
+    name: 'PetVoice Co., Ltd.'
+
   - value: 0x0D0D
     name: 'C.Ed. Schulte GmbH Zylinderschlossfabrik'
 
