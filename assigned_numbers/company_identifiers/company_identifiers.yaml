@@ -1,5 +1,26 @@
 company_identifiers:
 
+  - value: 0x0D16
+    name: 'Nations Technologies Inc.'
+
+  - value: 0x0D15
+    name: 'Rural Spark B.V.'
+
+  - value: 0x0D14
+    name: 'Merry Electronics (S) Pte Ltd'
+
+  - value: 0x0D13
+    name: 'MERRY ELECTRONICS CO., LTD.'
+
+  - value: 0x0D12
+    name: 'Spartek Systems Inc.'
+
+  - value: 0x0D11
+    name: 'Great Dane LLC'
+
+  - value: 0x0D10
+    name: 'JVC KENWOOD Corporation'
+
   - value: 0x0D0F
     name: 'Timebirds Australia Pty Ltd'
 
