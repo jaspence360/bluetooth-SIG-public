@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D19
+    name: 'C.G. Air Systemes Inc.'
+
   - value: 0x0D18
     name: 'Bioliberty Ltd'
 
