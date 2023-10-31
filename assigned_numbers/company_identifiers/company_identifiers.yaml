@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D18
+    name: 'Bioliberty Ltd'
+
+  - value: 0x0D17
+    name: 'Akix S.r.l.'
+
   - value: 0x0D16
     name: 'Nations Technologies Inc.'
 
