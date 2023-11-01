@@ -1240,3 +1240,5 @@ uuids:
    name: "HAYWARD INDUSTRIES, INC."
  - uuid: 0xFCA4
    name: HP Inc.
+ - uuid: 0xFCA3
+   name: Gunnebo Aktiebolag
