@@ -53,3 +53,6 @@ audio_input_type_definitions:
  - label: Streaming
    description: Streaming Audio Source
    value: 0x06
+ - label: Ambient
+   description: Transparency/Pass-through
+   value: 0x07
