@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D1A
+    name: 'Maturix ApS'
+
   - value: 0x0D19
     name: 'C.G. Air Systemes Inc.'
 
