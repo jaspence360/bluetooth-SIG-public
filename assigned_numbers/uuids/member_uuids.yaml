@@ -1242,3 +1242,5 @@ uuids:
    name: HP Inc.
  - uuid: 0xFCA3
    name: Gunnebo Aktiebolag
+ - uuid: 0xFCA2
+   name: "Meizu Technology Co., Ltd."
