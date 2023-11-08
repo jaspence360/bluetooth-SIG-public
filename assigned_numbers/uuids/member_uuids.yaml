@@ -1244,3 +1244,5 @@ uuids:
    name: Gunnebo Aktiebolag
  - uuid: 0xFCA2
    name: "Meizu Technology Co., Ltd."
+ - uuid: 0xFCA1
+   name: PF SCHWEISSTECHNOLOGIE GMBH
