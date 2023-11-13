@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D20
+    name: 'SCIENTERRA LIMITED'
+
   - value: 0x0D1F
     name: 'Synkopi, Inc.'
 
