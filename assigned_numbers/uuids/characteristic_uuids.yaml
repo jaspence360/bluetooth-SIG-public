@@ -1379,3 +1379,18 @@ uuids:
  - uuid: 0x2BFF
    name: UDI for Medical Devices
    id: org.bluetooth.characteristic.medical_devices
+ - uuid: 0x2C00
+   name: GMAP Role
+   id: org.bluetooth.characteristic.gmap_role
+ - uuid: 0x2C01
+   name: UGG Features
+   id: org.bluetooth.characteristic.ugg_features
+ - uuid: 0x2C02
+   name: UGT Features
+   id: org.bluetooth.characteristic.ugt_features
+ - uuid: 0x2C03
+   name: BGS Features
+   id: org.bluetooth.characteristic.bgs_features
+ - uuid: 0x2C04
+   name: BGR Features
+   id: org.bluetooth.characteristic.bgr_features
