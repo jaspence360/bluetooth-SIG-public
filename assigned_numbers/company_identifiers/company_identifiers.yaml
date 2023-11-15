@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D21
+    name: 'Cennox Group Limited'
+
   - value: 0x0D20
     name: 'SCIENTERRA LIMITED'
 
