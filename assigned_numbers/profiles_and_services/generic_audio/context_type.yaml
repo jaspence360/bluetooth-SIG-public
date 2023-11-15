@@ -35,9 +35,6 @@ context_type:
  - label: Prohibited
    description: Prohibited
    value: 0x0000
- - label: Unspecified
-   description: Unspecified
-   value: 0x0001
  - label: Conversational
    description: "Conversation between humans, for example, in telephony or video calls, including traditional cellular as well as VoIP and Push-to-Talk"
    value: 0x0002
