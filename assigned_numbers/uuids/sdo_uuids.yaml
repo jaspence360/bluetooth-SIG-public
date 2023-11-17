@@ -33,11 +33,11 @@
 
 uuids:
  - uuid: 0xFFFE
-   name: Wireless Power Transfer Service
+   name: Wireless Power Transfer
  - uuid: 0xFFFD
-   name: Universal Second Factor Authenticator Service
+   name: Universal Second Factor Authenticator
  - uuid: 0xFFFC
-   name: Wireless Power Transfer (WPT) Service
+   name: Wireless Power Transfer (WPT)
  - uuid: 0xFFFB
    name: Direct Thread Commissioning
  - uuid: 0xFFFA
@@ -45,7 +45,7 @@ uuids:
  - uuid: 0xFFF9
    name: FIDO2 secure client-to-authenticator transport
  - uuid: 0xFFF8
-   name: Mopria Alliance BLE Service
+   name: Mopria Alliance BLE
  - uuid: 0xFFF7
    name: ZigBee Alliance
  - uuid: 0xFFF6
