@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D22
+    name: 'Cedarware, Corp.'
+
   - value: 0x0D21
     name: 'Cennox Group Limited'
 
