@@ -32,26 +32,24 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: 2
-- parameter: Type
-  size: 1
-  value: 2
-- parameter: Value
-  size: 1
-  value:
-  - definition: 7.5 ms frame duration
-    description: 0b1 = supported, 0b0 = not supported
-    key: Bit 0
-  - definition: 10 ms frame duration
-    description: 0b1 = supported, 0b0 = not supported
-    key: Bit 1
-  - definition: 7.5 ms preferred
-    description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not
-      be set to 0b1 if bit 5 is set to 0b1.
-    key: Bit 4
-  - definition: 10 ms preferred
-    description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not
-      be set to 0b1 if bit 4 is set to 0b1.
-    key: Bit 5
+  - parameter: Length
+    size: 1
+    value: 0x02
+  - parameter: Type
+    size: 1
+    value: 0x02
+  - parameter: Value
+    size: 1
+    value:
+    - key: Bit 0
+      definition: 7.5 ms frame duration
+      description: 0b1 = supported, 0b0 = not supported
+    - key: Bit 1
+      definition: 10 ms frame duration
+      description: 0b1 = supported, 0b0 = not supported
+    - key: Bit 4
+      definition: 7.5 ms preferred
+      description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not be set to 0b1 if bit 5 is set to 0b1.
+    - key: Bit 5
+      definition: 10 ms preferred
+      description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not be set to 0b1 if bit 4 is set to 0b1.

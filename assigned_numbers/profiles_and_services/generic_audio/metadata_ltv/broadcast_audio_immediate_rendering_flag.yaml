@@ -32,9 +32,9 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: 1
-- parameter: Type
-  size: 1
-  value: 9
+  - parameter: Length
+    size: 1
+    value: 0x01
+  - parameter: Type
+    size: 1
+    value: 0x09

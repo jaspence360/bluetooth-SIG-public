@@ -32,18 +32,18 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: 3
-- parameter: Type
-  size: 1
-  value: 1
-- description:
-  - 'Bitfield of Context Type values. '
-  - ' '
-  - 'See Context Type values defined in \autoref{sec:context_type}. '
-  - ' '
-  - '0b0 = Context Type is not a preferred use case for this codec configuration. '
-  - 0b1 = Context Type is a preferred use case for this codec configuration.
-  parameter: Value
-  size: 2
+  - parameter: Length
+    size: 1
+    value: 0x03
+  - parameter: Type
+    size: 1
+    value: 0x01
+  - parameter: Value
+    size: 2
+    description:
+    - "Bitfield of Context Type values. "
+    - " "
+    - "See Context Type values defined in \\autoref{sec:context_type}. "
+    - " "
+    - "0b0 = Context Type is not a preferred use case for this codec configuration. "
+    - "0b1 = Context Type is a preferred use case for this codec configuration."

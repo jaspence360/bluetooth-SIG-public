@@ -32,7 +32,7 @@
 # property of their respective owners.
 
 diacs:
- - name: General Inquiry Access Code (GIAC)
-   value: 0x9E8B33
- - name: Limited Inquiry Access Code (LIAC)
-   value: 0x9E8B00
+ - value: 0x9E8B33
+   name: General Inquiry Access Code (GIAC)
+ - value: 0x9E8B00
+   name: Limited Inquiry Access Code (LIAC)

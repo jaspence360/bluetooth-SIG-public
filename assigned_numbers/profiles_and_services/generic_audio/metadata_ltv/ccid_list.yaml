@@ -32,12 +32,12 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: Varies
-- parameter: Type
-  size: 1
-  value: 5
-- description: Array of CCID values
-  parameter: Value
-  size: Varies
+  - parameter: Length
+    size: 1
+    value: Varies
+  - parameter: Type
+    size: 1
+    value: 0x05
+  - parameter: Value
+    size: Varies
+    description: Array of CCID values

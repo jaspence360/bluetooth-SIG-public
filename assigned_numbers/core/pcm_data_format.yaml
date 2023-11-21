@@ -32,13 +32,13 @@
 # property of their respective owners.
 
 pcm_data_formats:
- - name: N/A
-   value: 0x00
- - name: "1's complement"
-   value: 0x01
- - name: "2's complement"
-   value: 0x02
- - name: Sign-magnitude
-   value: 0x03
- - name: Unsigned
-   value: 0x04
+ - value: 0x00
+   name: N/A
+ - value: 0x01
+   name: "1's complement"
+ - value: 0x02
+   name: "2's complement"
+ - value: 0x03
+   name: Sign-magnitude
+ - value: 0x04
+   name: Unsigned

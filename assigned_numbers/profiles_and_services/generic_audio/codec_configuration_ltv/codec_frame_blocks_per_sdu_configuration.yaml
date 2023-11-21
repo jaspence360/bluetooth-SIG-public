@@ -32,12 +32,12 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: 2
-- parameter: Type
-  size: 1
-  value: 5
-- description: Number of blocks of codec frames per SDU
-  parameter: Value
-  size: 1
+  - parameter: Length
+    size: 1
+    value: 0x02
+  - parameter: Type
+    size: 1
+    value: 0x05
+  - parameter: Value
+    size: 1
+    description: Number of blocks of codec frames per SDU

@@ -32,16 +32,16 @@
 # property of their respective owners.
 
 supported_ltv_structure:
-- parameter: Length
-  size: 1
-  value: 2
-- parameter: Type
-  size: 1
-  value: 8
-- parameter: Value
-  size: 1
-  value:
-  - definition: No audio data is being transmitted
-    key: 0
-  - definition: Audio data is being transmitted
-    key: 1
+  - parameter: Length
+    size: 1
+    value: 0x02
+  - parameter: Type
+    size: 1
+    value: 0x08
+  - parameter: Value
+    size: 1
+    value:
+    - key: 0x00
+      definition: No audio data is being transmitted
+    - key: 0x01
+      definition: Audio data is being transmitted

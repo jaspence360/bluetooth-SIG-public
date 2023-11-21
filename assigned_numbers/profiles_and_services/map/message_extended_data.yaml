@@ -32,15 +32,15 @@
 # property of their respective owners.
 
 message_extended_data:
-- format: Integer
-  name: Number of Facebook Likes
-  value: 0
-- format: Integer
-  name: Number of Twitter Followers
-  value: 1
-- format: Integer
-  name: Number of Twitter Retweets
-  value: 2
-- format: Integer
-  name: Number of Google +1s
-  value: 3
+ - format: Integer
+   name: Number of Facebook Likes
+   value: 0x00
+ - format: Integer
+   name: Number of Twitter Followers
+   value: 0x01
+ - format: Integer
+   name: Number of Twitter Retweets
+   value: 0x02
+ - format: Integer
+   name: Number of Google +1s
+   value: 0x03

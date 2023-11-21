@@ -32,16 +32,16 @@
 # property of their respective owners.
 
 controller_types:
- - name: Primary BR/EDR Controller
-   value: 0x00
- - name: 802.11 AMP Controller
-   value: 0x01
+ - value: 0x00
+   name: Primary BR/EDR Controller
+ - value: 0x01
+   name: 802.11 AMP Controller
 security_keyIDs:
  - key: "'802b'"
    name: 802.11 PAL keyID
 security_keyLengths:
- - name: 802.11 PAL keyLength
-   value: 32
+ - value: 32
+   name: 802.11 PAL keyLength
 pal_versions:
- - name: Bluetooth Core Specification 3.0 + HS and later
-   value: 0x01
+ - value: 0x01
+   name: Bluetooth Core Specification 3.0 + HS and later

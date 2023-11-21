@@ -34,4 +34,4 @@
 mesh_model_uuids:
  - name: IEC 62386-104 Model
    uuid: 0x1312
-   type: <class 'type'>
+   type: model

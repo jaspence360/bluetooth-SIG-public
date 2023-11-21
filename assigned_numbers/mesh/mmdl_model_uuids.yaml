@@ -34,157 +34,157 @@
 mesh_model_uuids:
  - name: Generic OnOff Server
    uuid: 0x1000
-   type: <class 'type'>
+   type: model
  - name: Generic OnOff Client
    uuid: 0x1001
-   type: <class 'type'>
+   type: model
  - name: Generic Level Server
    uuid: 0x1002
-   type: <class 'type'>
+   type: model
  - name: Generic Level Client
    uuid: 0x1003
-   type: <class 'type'>
+   type: model
  - name: Generic Default Transition Time Server
    uuid: 0x1004
-   type: <class 'type'>
+   type: model
  - name: Generic Default Transition Time Client
    uuid: 0x1005
-   type: <class 'type'>
+   type: model
  - name: Generic Power OnOff Server
    uuid: 0x1006
-   type: <class 'type'>
+   type: model
  - name: Generic Power OnOff Setup Server
    uuid: 0x1007
-   type: <class 'type'>
+   type: model
  - name: Generic Power OnOff Client
    uuid: 0x1008
-   type: <class 'type'>
+   type: model
  - name: Generic Power Level Server
    uuid: 0x1009
-   type: <class 'type'>
+   type: model
  - name: Generic Power Level Setup Server
    uuid: 0x100A
-   type: <class 'type'>
+   type: model
  - name: Generic Power Level Client
    uuid: 0x100B
-   type: <class 'type'>
+   type: model
  - name: Generic Battery Server
    uuid: 0x100C
-   type: <class 'type'>
+   type: model
  - name: Generic Battery Client
    uuid: 0x100D
-   type: <class 'type'>
+   type: model
  - name: Generic Location Server
    uuid: 0x100E
-   type: <class 'type'>
+   type: model
  - name: Generic Location Setup Server
    uuid: 0x100F
-   type: <class 'type'>
+   type: model
  - name: Generic Location Client
    uuid: 0x1010
-   type: <class 'type'>
+   type: model
  - name: Generic Admin Property Server
    uuid: 0x1011
-   type: <class 'type'>
+   type: model
  - name: Generic Manufacturer Property Server
    uuid: 0x1012
-   type: <class 'type'>
+   type: model
  - name: Generic User Property Server
    uuid: 0x1013
-   type: <class 'type'>
+   type: model
  - name: Generic Client Property Server
    uuid: 0x1014
-   type: <class 'type'>
+   type: model
  - name: Generic Property Client
    uuid: 0x1015
-   type: <class 'type'>
+   type: model
  - name: Sensor Server
    uuid: 0x1100
-   type: <class 'type'>
+   type: model
  - name: Sensor Setup Server
    uuid: 0x1101
-   type: <class 'type'>
+   type: model
  - name: Sensor Client
    uuid: 0x1102
-   type: <class 'type'>
+   type: model
  - name: Time Server
    uuid: 0x1200
-   type: <class 'type'>
+   type: model
  - name: Time Setup Server
    uuid: 0x1201
-   type: <class 'type'>
+   type: model
  - name: Time Client
    uuid: 0x1202
-   type: <class 'type'>
+   type: model
  - name: Scene Server
    uuid: 0x1203
-   type: <class 'type'>
+   type: model
  - name: Scene Setup Server
    uuid: 0x1204
-   type: <class 'type'>
+   type: model
  - name: Scene Client
    uuid: 0x1205
-   type: <class 'type'>
+   type: model
  - name: Scheduler Server
    uuid: 0x1206
-   type: <class 'type'>
+   type: model
  - name: Scheduler Setup Server
    uuid: 0x1207
-   type: <class 'type'>
+   type: model
  - name: Scheduler Client
    uuid: 0x1208
-   type: <class 'type'>
+   type: model
  - name: Light Lightness Server
    uuid: 0x1300
-   type: <class 'type'>
+   type: model
  - name: Light Lightness Setup Server
    uuid: 0x1301
-   type: <class 'type'>
+   type: model
  - name: Light Lightness Client
    uuid: 0x1302
-   type: <class 'type'>
+   type: model
  - name: Light CTL Server
    uuid: 0x1303
-   type: <class 'type'>
+   type: model
  - name: Light CTL Setup Server
    uuid: 0x1304
-   type: <class 'type'>
+   type: model
  - name: Light CTL Client
    uuid: 0x1305
-   type: <class 'type'>
+   type: model
  - name: Light CTL Temperature Server
    uuid: 0x1306
-   type: <class 'type'>
+   type: model
  - name: Light HSL Server
    uuid: 0x1307
-   type: <class 'type'>
+   type: model
  - name: Light HSL Setup Server
    uuid: 0x1308
-   type: <class 'type'>
+   type: model
  - name: Light HSL Client
    uuid: 0x1309
-   type: <class 'type'>
+   type: model
  - name: Light HSL Hue Server
    uuid: 0x130A
-   type: <class 'type'>
+   type: model
  - name: Light HSL Saturation Server
    uuid: 0x130B
-   type: <class 'type'>
+   type: model
  - name: Light xyL Server
    uuid: 0x130C
-   type: <class 'type'>
+   type: model
  - name: Light xyL Setup Server
    uuid: 0x130D
-   type: <class 'type'>
+   type: model
  - name: Light xyL Client
    uuid: 0x130E
-   type: <class 'type'>
+   type: model
  - name: Light LC Server
    uuid: 0x130F
-   type: <class 'type'>
+   type: model
  - name: Light LC Setup Server
    uuid: 0x1310
-   type: <class 'type'>
+   type: model
  - name: Light LC Client
    uuid: 0x1311
-   type: <class 'type'>
+   type: model

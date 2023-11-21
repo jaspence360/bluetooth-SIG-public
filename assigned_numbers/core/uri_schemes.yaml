@@ -32,375 +32,375 @@
 # property of their respective owners.
 
 uri_schemes:
- - name: empty scheme name
-   value: 0x0001
- - name: "aaa:"
-   value: 0x0002
- - name: "aaas:"
-   value: 0x0003
- - name: "about:"
-   value: 0x0004
- - name: "acap:"
-   value: 0x0005
- - name: "acct:"
-   value: 0x0006
- - name: "cap:"
-   value: 0x0007
- - name: "cid:"
-   value: 0x0008
- - name: "coap:"
-   value: 0x0009
- - name: "coaps:"
-   value: 0x000A
- - name: "crid:"
-   value: 0x000B
- - name: "data:"
-   value: 0x000C
- - name: "dav:"
-   value: 0x000D
- - name: "dict:"
-   value: 0x000E
- - name: "dns:"
-   value: 0x000F
- - name: "file:"
-   value: 0x0010
- - name: "ftp:"
-   value: 0x0011
- - name: "geo:"
-   value: 0x0012
- - name: "go:"
-   value: 0x0013
- - name: "gopher:"
-   value: 0x0014
- - name: "h323:"
-   value: 0x0015
- - name: "http:"
-   value: 0x0016
- - name: "https:"
-   value: 0x0017
- - name: "iax:"
-   value: 0x0018
- - name: "icap:"
-   value: 0x0019
- - name: "im:"
-   value: 0x001A
- - name: "imap:"
-   value: 0x001B
- - name: "info:"
-   value: 0x001C
- - name: "ipp:"
-   value: 0x001D
- - name: "ipps:"
-   value: 0x001E
- - name: "iris:"
-   value: 0x001F
- - name: "iris.beep:"
-   value: 0x0020
- - name: "iris.xpc:"
-   value: 0x0021
- - name: "iris.xpcs:"
-   value: 0x0022
- - name: "iris.lwz:"
-   value: 0x0023
- - name: "jabber:"
-   value: 0x0024
- - name: "ldap:"
-   value: 0x0025
- - name: "mailto:"
-   value: 0x0026
- - name: "mid:"
-   value: 0x0027
- - name: "msrp:"
-   value: 0x0028
- - name: "msrps:"
-   value: 0x0029
- - name: "mtqp:"
-   value: 0x002A
- - name: "mupdate:"
-   value: 0x002B
- - name: "news:"
-   value: 0x002C
- - name: "nfs:"
-   value: 0x002D
- - name: "ni:"
-   value: 0x002E
- - name: "nih:"
-   value: 0x002F
- - name: "nntp:"
-   value: 0x0030
- - name: "opaquelocktoken:"
-   value: 0x0031
- - name: "pop:"
-   value: 0x0032
- - name: "pres:"
-   value: 0x0033
- - name: "reload:"
-   value: 0x0034
- - name: "rtsp:"
-   value: 0x0035
- - name: "rtsps:"
-   value: 0x0036
- - name: "rtspu:"
-   value: 0x0037
- - name: "service:"
-   value: 0x0038
- - name: "session:"
-   value: 0x0039
- - name: "shttp:"
-   value: 0x003A
- - name: "sieve:"
-   value: 0x003B
- - name: "sip:"
-   value: 0x003C
- - name: "sips:"
-   value: 0x003D
- - name: "sms:"
-   value: 0x003E
- - name: "snmp:"
-   value: 0x003F
- - name: "soap.beep:"
-   value: 0x0040
- - name: "soap.beeps:"
-   value: 0x0041
- - name: "stun:"
-   value: 0x0042
- - name: "stuns:"
-   value: 0x0043
- - name: "tag:"
-   value: 0x0044
- - name: "tel:"
-   value: 0x0045
- - name: "telnet:"
-   value: 0x0046
- - name: "tftp:"
-   value: 0x0047
- - name: "thismessage:"
-   value: 0x0048
- - name: "tn3270:"
-   value: 0x0049
- - name: "tip:"
-   value: 0x004A
- - name: "turn:"
-   value: 0x004B
- - name: "turns:"
-   value: 0x004C
- - name: "tv:"
-   value: 0x004D
- - name: "urn:"
-   value: 0x004E
- - name: "vemmi:"
-   value: 0x004F
- - name: "ws:"
-   value: 0x0050
- - name: "wss:"
-   value: 0x0051
- - name: "xcon:"
-   value: 0x0052
- - name: "xcon-userid:"
-   value: 0x0053
- - name: "xmlrpc.beep:"
-   value: 0x0054
- - name: "xmlrpc.beeps:"
-   value: 0x0055
- - name: "xmpp:"
-   value: 0x0056
- - name: "z39.50r:"
-   value: 0x0057
- - name: "z39.50s:"
-   value: 0x0058
- - name: "acr:"
-   value: 0x0059
- - name: "adiumxtra:"
-   value: 0x005A
- - name: "afp:"
-   value: 0x005B
- - name: "afs:"
-   value: 0x005C
- - name: "aim:"
-   value: 0x005D
- - name: "apt:"
-   value: 0x005E
- - name: "attachment:"
-   value: 0x005F
- - name: "aw:"
-   value: 0x0060
- - name: "barion:"
-   value: 0x0061
- - name: "beshare:"
-   value: 0x0062
- - name: "bitcoin:"
-   value: 0x0063
- - name: "bolo:"
-   value: 0x0064
- - name: "callto:"
-   value: 0x0065
- - name: "chrome:"
-   value: 0x0066
- - name: "chrome-extension:"
-   value: 0x0067
- - name: "com-eventbrite-attendee:"
-   value: 0x0068
- - name: "content:"
-   value: 0x0069
- - name: "cvs:"
-   value: 0x006A
- - name: "dlna-playsingle:"
-   value: 0x006B
- - name: "dlna-playcontainer:"
-   value: 0x006C
- - name: "dtn:"
-   value: 0x006D
- - name: "dvb:"
-   value: 0x006E
- - name: "ed2k:"
-   value: 0x006F
- - name: "facetime:"
-   value: 0x0070
- - name: "feed:"
-   value: 0x0071
- - name: "feedready:"
-   value: 0x0072
- - name: "finger:"
-   value: 0x0073
- - name: "fish:"
-   value: 0x0074
- - name: "gg:"
-   value: 0x0075
- - name: "git:"
-   value: 0x0076
- - name: "gizmoproject:"
-   value: 0x0077
- - name: "gtalk:"
-   value: 0x0078
- - name: "ham:"
-   value: 0x0079
- - name: "hcp:"
-   value: 0x007A
- - name: "icon:"
-   value: 0x007B
- - name: "ipn:"
-   value: 0x007C
- - name: "irc:"
-   value: 0x007D
- - name: "irc6:"
-   value: 0x007E
- - name: "ircs:"
-   value: 0x007F
- - name: "itms:"
-   value: 0x0080
- - name: "jar:"
-   value: 0x0081
- - name: "jms:"
-   value: 0x0082
- - name: "keyparc:"
-   value: 0x0083
- - name: "lastfm:"
-   value: 0x0084
- - name: "ldaps:"
-   value: 0x0085
- - name: "magnet:"
-   value: 0x0086
- - name: "maps:"
-   value: 0x0087
- - name: "market:"
-   value: 0x0088
- - name: "message:"
-   value: 0x0089
- - name: "mms:"
-   value: 0x008A
- - name: "ms-help:"
-   value: 0x008B
- - name: "ms-settings-power:"
-   value: 0x008C
- - name: "msnim:"
-   value: 0x008D
- - name: "mumble:"
-   value: 0x008E
- - name: "mvn:"
-   value: 0x008F
- - name: "notes:"
-   value: 0x0090
- - name: "oid:"
-   value: 0x0091
- - name: "palm:"
-   value: 0x0092
- - name: "paparazzi:"
-   value: 0x0093
- - name: "pkcs11:"
-   value: 0x0094
- - name: "platform:"
-   value: 0x0095
- - name: "proxy:"
-   value: 0x0096
- - name: "psyc:"
-   value: 0x0097
- - name: "query:"
-   value: 0x0098
- - name: "res:"
-   value: 0x0099
- - name: "resource:"
-   value: 0x009A
- - name: "rmi:"
-   value: 0x009B
- - name: "rsync:"
-   value: 0x009C
- - name: "rtmfp:"
-   value: 0x009D
- - name: "rtmp:"
-   value: 0x009E
- - name: "secondlife:"
-   value: 0x009F
- - name: "sftp:"
-   value: 0x00A0
- - name: "sgn:"
-   value: 0x00A1
- - name: "skype:"
-   value: 0x00A2
- - name: "smb:"
-   value: 0x00A3
- - name: "smtp:"
-   value: 0x00A4
- - name: "soldat:"
-   value: 0x00A5
- - name: "spotify:"
-   value: 0x00A6
- - name: "ssh:"
-   value: 0x00A7
- - name: "steam:"
-   value: 0x00A8
- - name: "submit:"
-   value: 0x00A9
- - name: "svn:"
-   value: 0x00AA
- - name: "teamspeak:"
-   value: 0x00AB
- - name: "teliaeid:"
-   value: 0x00AC
- - name: "things:"
-   value: 0x00AD
- - name: "udp:"
-   value: 0x00AE
- - name: "unreal:"
-   value: 0x00AF
- - name: "ut2004:"
-   value: 0x00B0
- - name: "ventrilo:"
-   value: 0x00B1
- - name: "view-source:"
-   value: 0x00B2
- - name: "webcal:"
-   value: 0x00B3
- - name: "wtai:"
-   value: 0x00B4
- - name: "wyciwyg:"
-   value: 0x00B5
- - name: "xfire:"
-   value: 0x00B6
- - name: "xri:"
-   value: 0x00B7
- - name: "ymsgr:"
-   value: 0x00B8
- - name: "example:"
-   value: 0x00B9
- - name: "ms-settings-cloudstorage:"
-   value: 0x00BA
+ - value: 0x0001
+   name: empty scheme name
+ - value: 0x0002
+   name: "aaa:"
+ - value: 0x0003
+   name: "aaas:"
+ - value: 0x0004
+   name: "about:"
+ - value: 0x0005
+   name: "acap:"
+ - value: 0x0006
+   name: "acct:"
+ - value: 0x0007
+   name: "cap:"
+ - value: 0x0008
+   name: "cid:"
+ - value: 0x0009
+   name: "coap:"
+ - value: 0x000A
+   name: "coaps:"
+ - value: 0x000B
+   name: "crid:"
+ - value: 0x000C
+   name: "data:"
+ - value: 0x000D
+   name: "dav:"
+ - value: 0x000E
+   name: "dict:"
+ - value: 0x000F
+   name: "dns:"
+ - value: 0x0010
+   name: "file:"
+ - value: 0x0011
+   name: "ftp:"
+ - value: 0x0012
+   name: "geo:"
+ - value: 0x0013
+   name: "go:"
+ - value: 0x0014
+   name: "gopher:"
+ - value: 0x0015
+   name: "h323:"
+ - value: 0x0016
+   name: "http:"
+ - value: 0x0017
+   name: "https:"
+ - value: 0x0018
+   name: "iax:"
+ - value: 0x0019
+   name: "icap:"
+ - value: 0x001A
+   name: "im:"
+ - value: 0x001B
+   name: "imap:"
+ - value: 0x001C
+   name: "info:"
+ - value: 0x001D
+   name: "ipp:"
+ - value: 0x001E
+   name: "ipps:"
+ - value: 0x001F
+   name: "iris:"
+ - value: 0x0020
+   name: "iris.beep:"
+ - value: 0x0021
+   name: "iris.xpc:"
+ - value: 0x0022
+   name: "iris.xpcs:"
+ - value: 0x0023
+   name: "iris.lwz:"
+ - value: 0x0024
+   name: "jabber:"
+ - value: 0x0025
+   name: "ldap:"
+ - value: 0x0026
+   name: "mailto:"
+ - value: 0x0027
+   name: "mid:"
+ - value: 0x0028
+   name: "msrp:"
+ - value: 0x0029
+   name: "msrps:"
+ - value: 0x002A
+   name: "mtqp:"
+ - value: 0x002B
+   name: "mupdate:"
+ - value: 0x002C
+   name: "news:"
+ - value: 0x002D
+   name: "nfs:"
+ - value: 0x002E
+   name: "ni:"
+ - value: 0x002F
+   name: "nih:"
+ - value: 0x0030
+   name: "nntp:"
+ - value: 0x0031
+   name: "opaquelocktoken:"
+ - value: 0x0032
+   name: "pop:"
+ - value: 0x0033
+   name: "pres:"
+ - value: 0x0034
+   name: "reload:"
+ - value: 0x0035
+   name: "rtsp:"
+ - value: 0x0036
+   name: "rtsps:"
+ - value: 0x0037
+   name: "rtspu:"
+ - value: 0x0038
+   name: "service:"
+ - value: 0x0039
+   name: "session:"
+ - value: 0x003A
+   name: "shttp:"
+ - value: 0x003B
+   name: "sieve:"
+ - value: 0x003C
+   name: "sip:"
+ - value: 0x003D
+   name: "sips:"
+ - value: 0x003E
+   name: "sms:"
+ - value: 0x003F
+   name: "snmp:"
+ - value: 0x0040
+   name: "soap.beep:"
+ - value: 0x0041
+   name: "soap.beeps:"
+ - value: 0x0042
+   name: "stun:"
+ - value: 0x0043
+   name: "stuns:"
+ - value: 0x0044
+   name: "tag:"
+ - value: 0x0045
+   name: "tel:"
+ - value: 0x0046
+   name: "telnet:"
+ - value: 0x0047
+   name: "tftp:"
+ - value: 0x0048
+   name: "thismessage:"
+ - value: 0x0049
+   name: "tn3270:"
+ - value: 0x004A
+   name: "tip:"
+ - value: 0x004B
+   name: "turn:"
+ - value: 0x004C
+   name: "turns:"
+ - value: 0x004D
+   name: "tv:"
+ - value: 0x004E
+   name: "urn:"
+ - value: 0x004F
+   name: "vemmi:"
+ - value: 0x0050
+   name: "ws:"
+ - value: 0x0051
+   name: "wss:"
+ - value: 0x0052
+   name: "xcon:"
+ - value: 0x0053
+   name: "xcon-userid:"
+ - value: 0x0054
+   name: "xmlrpc.beep:"
+ - value: 0x0055
+   name: "xmlrpc.beeps:"
+ - value: 0x0056
+   name: "xmpp:"
+ - value: 0x0057
+   name: "z39.50r:"
+ - value: 0x0058
+   name: "z39.50s:"
+ - value: 0x0059
+   name: "acr:"
+ - value: 0x005A
+   name: "adiumxtra:"
+ - value: 0x005B
+   name: "afp:"
+ - value: 0x005C
+   name: "afs:"
+ - value: 0x005D
+   name: "aim:"
+ - value: 0x005E
+   name: "apt:"
+ - value: 0x005F
+   name: "attachment:"
+ - value: 0x0060
+   name: "aw:"
+ - value: 0x0061
+   name: "barion:"
+ - value: 0x0062
+   name: "beshare:"
+ - value: 0x0063
+   name: "bitcoin:"
+ - value: 0x0064
+   name: "bolo:"
+ - value: 0x0065
+   name: "callto:"
+ - value: 0x0066
+   name: "chrome:"
+ - value: 0x0067
+   name: "chrome-extension:"
+ - value: 0x0068
+   name: "com-eventbrite-attendee:"
+ - value: 0x0069
+   name: "content:"
+ - value: 0x006A
+   name: "cvs:"
+ - value: 0x006B
+   name: "dlna-playsingle:"
+ - value: 0x006C
+   name: "dlna-playcontainer:"
+ - value: 0x006D
+   name: "dtn:"
+ - value: 0x006E
+   name: "dvb:"
+ - value: 0x006F
+   name: "ed2k:"
+ - value: 0x0070
+   name: "facetime:"
+ - value: 0x0071
+   name: "feed:"
+ - value: 0x0072
+   name: "feedready:"
+ - value: 0x0073
+   name: "finger:"
+ - value: 0x0074
+   name: "fish:"
+ - value: 0x0075
+   name: "gg:"
+ - value: 0x0076
+   name: "git:"
+ - value: 0x0077
+   name: "gizmoproject:"
+ - value: 0x0078
+   name: "gtalk:"
+ - value: 0x0079
+   name: "ham:"
+ - value: 0x007A
+   name: "hcp:"
+ - value: 0x007B
+   name: "icon:"
+ - value: 0x007C
+   name: "ipn:"
+ - value: 0x007D
+   name: "irc:"
+ - value: 0x007E
+   name: "irc6:"
+ - value: 0x007F
+   name: "ircs:"
+ - value: 0x0080
+   name: "itms:"
+ - value: 0x0081
+   name: "jar:"
+ - value: 0x0082
+   name: "jms:"
+ - value: 0x0083
+   name: "keyparc:"
+ - value: 0x0084
+   name: "lastfm:"
+ - value: 0x0085
+   name: "ldaps:"
+ - value: 0x0086
+   name: "magnet:"
+ - value: 0x0087
+   name: "maps:"
+ - value: 0x0088
+   name: "market:"
+ - value: 0x0089
+   name: "message:"
+ - value: 0x008A
+   name: "mms:"
+ - value: 0x008B
+   name: "ms-help:"
+ - value: 0x008C
+   name: "ms-settings-power:"
+ - value: 0x008D
+   name: "msnim:"
+ - value: 0x008E
+   name: "mumble:"
+ - value: 0x008F
+   name: "mvn:"
+ - value: 0x0090
+   name: "notes:"
+ - value: 0x0091
+   name: "oid:"
+ - value: 0x0092
+   name: "palm:"
+ - value: 0x0093
+   name: "paparazzi:"
+ - value: 0x0094
+   name: "pkcs11:"
+ - value: 0x0095
+   name: "platform:"
+ - value: 0x0096
+   name: "proxy:"
+ - value: 0x0097
+   name: "psyc:"
+ - value: 0x0098
+   name: "query:"
+ - value: 0x0099
+   name: "res:"
+ - value: 0x009A
+   name: "resource:"
+ - value: 0x009B
+   name: "rmi:"
+ - value: 0x009C
+   name: "rsync:"
+ - value: 0x009D
+   name: "rtmfp:"
+ - value: 0x009E
+   name: "rtmp:"
+ - value: 0x009F
+   name: "secondlife:"
+ - value: 0x00A0
+   name: "sftp:"
+ - value: 0x00A1
+   name: "sgn:"
+ - value: 0x00A2
+   name: "skype:"
+ - value: 0x00A3
+   name: "smb:"
+ - value: 0x00A4
+   name: "smtp:"
+ - value: 0x00A5
+   name: "soldat:"
+ - value: 0x00A6
+   name: "spotify:"
+ - value: 0x00A7
+   name: "ssh:"
+ - value: 0x00A8
+   name: "steam:"
+ - value: 0x00A9
+   name: "submit:"
+ - value: 0x00AA
+   name: "svn:"
+ - value: 0x00AB
+   name: "teamspeak:"
+ - value: 0x00AC
+   name: "teliaeid:"
+ - value: 0x00AD
+   name: "things:"
+ - value: 0x00AE
+   name: "udp:"
+ - value: 0x00AF
+   name: "unreal:"
+ - value: 0x00B0
+   name: "ut2004:"
+ - value: 0x00B1
+   name: "ventrilo:"
+ - value: 0x00B2
+   name: "view-source:"
+ - value: 0x00B3
+   name: "webcal:"
+ - value: 0x00B4
+   name: "wtai:"
+ - value: 0x00B5
+   name: "wyciwyg:"
+ - value: 0x00B6
+   name: "xfire:"
+ - value: 0x00B7
+   name: "xri:"
+ - value: 0x00B8
+   name: "ymsgr:"
+ - value: 0x00B9
+   name: "example:"
+ - value: 0x00BA
+   name: "ms-settings-cloudstorage:"

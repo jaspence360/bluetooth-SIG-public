@@ -32,9 +32,9 @@
 # property of their respective owners.
 
 transport_layers:
- - name: Disabled
-   value: 0x00
- - name: WCI-1 Transport
-   value: 0x01
- - name: WCI-2 Transport
-   value: 0x02
+ - value: 0x00
+   name: Disabled
+ - value: 0x01
+   name: WCI-1 Transport
+ - value: 0x02
+   name: WCI-2 Transport

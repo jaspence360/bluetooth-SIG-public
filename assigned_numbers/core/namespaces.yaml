@@ -32,5 +32,5 @@
 # property of their respective owners.
 
 namespaces:
- - name: Bluetooth SIG
-   value: 0x01
+ - value: 0x01
+   name: Bluetooth SIG

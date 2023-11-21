@@ -37,8 +37,8 @@ hf_indicators:
     value: 0
   - description: Enhanced Safety is Enabled
     value: 1
-  value: 1
+  value: 0x01
 - description:
   - description: Remaining level of Battery
     value: 0 - 100
-  value: 2
+  value: 0x02

@@ -32,7 +32,7 @@
 # property of their respective owners.
 
 mws_channel_types:
- - name: TDD
-   value: 0x00
- - name: FDD
-   value: 0x01
+ - value: 0x00
+   name: TDD
+ - value: 0x01
+   name: FDD

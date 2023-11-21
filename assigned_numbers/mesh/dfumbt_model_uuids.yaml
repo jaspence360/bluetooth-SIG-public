@@ -34,19 +34,19 @@
 mesh_model_uuids:
  - name: BLOB Transfer Server
    uuid: 0x1400
-   type: <class 'type'>
+   type: mbt
  - name: BLOB Transfer Client
    uuid: 0x1401
-   type: <class 'type'>
+   type: mbt
  - name: Firmware Update Server
    uuid: 0x1402
-   type: <class 'type'>
+   type: dfu
  - name: Firmware Update Client
    uuid: 0x1403
-   type: <class 'type'>
+   type: dfu
  - name: Firmware Distribution Server
    uuid: 0x1404
-   type: <class 'type'>
+   type: dfu
  - name: Firmware Distribution Client
    uuid: 0x1405
-   type: <class 'type'>
+   type: dfu

@@ -32,105 +32,156 @@
 # property of their respective owners.
 
 ad_types:
- - name: Flags
-   value: 0x01
- - name: Incomplete List of 16-bit Service Class UUIDs
-   value: 0x02
- - name: Complete List of 16-bit Service Class UUIDs
-   value: 0x03
- - name: Incomplete List of 32-bit Service Class UUIDs
-   value: 0x04
- - name: Complete List of 32-bit Service Class UUIDs
-   value: 0x05
- - name: Incomplete List of 128-bit Service Class UUIDs
-   value: 0x06
- - name: Complete List of 128-bit Service Class UUIDs
-   value: 0x07
- - name: Shortened Local Name
-   value: 0x08
- - name: Complete Local Name
-   value: 0x09
- - name: Tx Power Level
-   value: 0x0A
- - name: Class of Device
-   value: 0x0D
- - name: Simple Pairing Hash C-192
-   value: 0x0E
- - name: Simple Pairing Randomizer R-192
-   value: 0x0F
- - name: Device ID
-   value: 0x10
- - name: Security Manager TK Value
-   value: 0x10
- - name: Security Manager Out of Band Flags
-   value: 0x11
- - name: Peripheral Connection Interval Range
-   value: 0x12
- - name: List of 16-bit Service Solicitation UUIDs
-   value: 0x14
- - name: List of 128-bit Service Solicitation UUIDs
-   value: 0x15
- - name: Service Data - 16-bit UUID
-   value: 0x16
- - name: Public Target Address
-   value: 0x17
- - name: Random Target Address
-   value: 0x18
- - name: Appearance
-   value: 0x19
- - name: Advertising Interval
-   value: 0x1A
- - name: LE Bluetooth Device Address
-   value: 0x1B
- - name: LE Role
-   value: 0x1C
- - name: Simple Pairing Hash C-256
-   value: 0x1D
- - name: Simple Pairing Randomizer R-256
-   value: 0x1E
- - name: List of 32-bit Service Solicitation UUIDs
-   value: 0x1F
- - name: Service Data - 32-bit UUID
-   value: 0x20
- - name: Service Data - 128-bit UUID
-   value: 0x21
- - name: LE Secure Connections Confirmation Value
-   value: 0x22
- - name: LE Secure Connections Random Value
-   value: 0x23
- - name: URI
-   value: 0x24
- - name: Indoor Positioning
-   value: 0x25
- - name: Transport Discovery Data
-   value: 0x26
- - name: LE Supported Features
-   value: 0x27
- - name: Channel Map Update Indication
-   value: 0x28
- - name: PB-ADV
-   value: 0x29
- - name: Mesh Message
-   value: 0x2A
- - name: Mesh Beacon
-   value: 0x2B
- - name: BIGInfo
-   value: 0x2C
- - name: Broadcast_Code
-   value: 0x2D
- - name: Resolvable Set Identifier
-   value: 0x2E
- - name: Advertising Interval - long
-   value: 0x2F
- - name: Broadcast_Name
-   value: 0x30
- - name: Encrypted Advertising Data
-   value: 0x31
- - name: Periodic Advertising Response Timing Information
-   value: 0x32
- - name: Electronic Shelf Label
-   value: 0x34
- - name: 3D Information Data
-   value: 0x3D
- - name: Manufacturer Specific Data
-   value: 0xFF
+ - value: 0x01
+   name: Flags
+   reference: Core Specification Supplement, Part A, Section 1.3
+ - value: 0x02
+   name: Incomplete List of 16-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x03
+   name: Complete List of 16-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x04
+   name: Incomplete List of 32-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x05
+   name: Complete List of 32-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x06
+   name: Incomplete List of 128-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x07
+   name: Complete List of 128-bit Service Class UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.1
+ - value: 0x08
+   name: Shortened Local Name
+   reference: Core Specification Supplement, Part A, Section 1.2
+ - value: 0x09
+   name: Complete Local Name
+   reference: Core Specification Supplement, Part A, Section 1.2
+ - value: 0x0A
+   name: Tx Power Level
+   reference: Core Specification Supplement, Part A, Section 1.5
+ - value: 0x0D
+   name: Class of Device
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x0E
+   name: Simple Pairing Hash C-192
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x0F
+   name: Simple Pairing Randomizer R-192
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x10
+   name: Device ID
+   reference: Device ID Profile
+ - value: 0x10
+   name: Security Manager TK Value
+   reference: Core Specification Supplement, Part A, Section 1.8
+ - value: 0x11
+   name: Security Manager Out of Band Flags
+   reference: Core Specification Supplement, Part A, Section 1.7
+ - value: 0x12
+   name: Peripheral Connection Interval Range
+   reference: Core Specification Supplement, Part A, Section 1.9
+ - value: 0x14
+   name: List of 16-bit Service Solicitation UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.10
+ - value: 0x15
+   name: List of 128-bit Service Solicitation UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.10
+ - value: 0x16
+   name: Service Data - 16-bit UUID
+   reference: Core Specification Supplement, Part A, Section 1.11
+ - value: 0x17
+   name: Public Target Address
+   reference: Core Specification Supplement, Part A, Section 1.13
+ - value: 0x18
+   name: Random Target Address
+   reference: Core Specification Supplement, Part A, Section 1.14
+ - value: 0x19
+   name: Appearance
+   reference: Core Specification Supplement, Part A, Section 1.12
+ - value: 0x1A
+   name: Advertising Interval
+   reference: Core Specification Supplement, Part A, Section 1.15
+ - value: 0x1B
+   name: LE Bluetooth Device Address
+   reference: Core Specification Supplement, Part A, Section 1.16
+ - value: 0x1C
+   name: LE Role
+   reference: Core Specification Supplement, Part A, Section 1.17
+ - value: 0x1D
+   name: Simple Pairing Hash C-256
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x1E
+   name: Simple Pairing Randomizer R-256
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x1F
+   name: List of 32-bit Service Solicitation UUIDs
+   reference: Core Specification Supplement, Part A, Section 1.10
+ - value: 0x20
+   name: Service Data - 32-bit UUID
+   reference: Core Specification Supplement, Part A, Section 1.11
+ - value: 0x21
+   name: Service Data - 128-bit UUID
+   reference: Core Specification Supplement, Part A, Section 1.11
+ - value: 0x22
+   name: LE Secure Connections Confirmation Value
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x23
+   name: LE Secure Connections Random Value
+   reference: Core Specification Supplement, Part A, Section 1.6
+ - value: 0x24
+   name: URI
+   reference: Core Specification Supplement, Part A, Section 1.18
+ - value: 0x25
+   name: Indoor Positioning
+   reference: Indoor Positioning Service
+ - value: 0x26
+   name: Transport Discovery Data
+   reference: Transport Discovery Service
+ - value: 0x27
+   name: LE Supported Features
+   reference: Core Specification Supplement, Part A, Section 1.19
+ - value: 0x28
+   name: Channel Map Update Indication
+   reference: Core Specification Supplement, Part A, Section 1.20
+ - value: 0x29
+   name: PB-ADV
+   reference: Mesh Profile Specification, Section 5.2.1
+ - value: 0x2A
+   name: Mesh Message
+   reference: Mesh Profile Specification, Section 3.3.1
+ - value: 0x2B
+   name: Mesh Beacon
+   reference: Mesh Profile Specification, Section 3.9
+ - value: 0x2C
+   name: BIGInfo
+   reference: Core Specification Supplement, Part A, Section 1.21
+ - value: 0x2D
+   name: Broadcast_Code
+   reference: Core Specification Supplement, Part A, Section 1.22
+ - value: 0x2E
+   name: Resolvable Set Identifier
+   reference: Coordinated Set Identification Profile v1.0 or later
+ - value: 0x2F
+   name: Advertising Interval - long
+   reference: Core Specification Supplement, Part A, Section 1.15
+ - value: 0x30
+   name: Broadcast_Name
+   reference: Public Broadcast Profile v1.0 or later
+ - value: 0x31
+   name: Encrypted Advertising Data
+   reference: Core Specification Supplement, Part A, Section 1.23
+ - value: 0x32
+   name: Periodic Advertising Response Timing Information
+   reference: Core Specification Supplement, Part A, Section 1.24
+ - value: 0x34
+   name: Electronic Shelf Label
+   reference: ESL Profile
+ - value: 0x3D
+   name: 3D Information Data
+   reference: 3D Synchronization Profile
+ - value: 0xFF
+   name: Manufacturer Specific Data
+   reference: Core Specification Supplement, Part A, Section 1.4
