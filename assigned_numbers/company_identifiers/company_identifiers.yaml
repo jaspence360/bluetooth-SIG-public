@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0D27
+    name: 'velocitux'
+
+  - value: 0x0D26
+    name: 'Burkert Werke GmbH & Co. KG'
+
+  - value: 0x0D25
+    name: 'System Elite Holdings Group Limited'
+
+  - value: 0x0D24
+    name: 'Japan Display Inc.'
+
+  - value: 0x0D23
+    name: 'GREE Electric Appliances, Inc. of Zhuhai'
+
   - value: 0x0D22
     name: 'Cedarware, Corp.'
 
