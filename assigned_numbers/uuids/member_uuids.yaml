@@ -1246,3 +1246,5 @@ uuids:
    name: "Meizu Technology Co., Ltd."
  - uuid: 0xFCA1
    name: PF SCHWEISSTECHNOLOGIE GMBH
+ - uuid: 0xFCA0
+   name: Apple Inc.
