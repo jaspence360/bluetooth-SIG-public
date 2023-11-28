@@ -1248,3 +1248,5 @@ uuids:
    name: PF SCHWEISSTECHNOLOGIE GMBH
  - uuid: 0xFCA0
    name: Apple Inc.
+ - uuid: 0xFC9F
+   name: "Delta Development Team, Inc"
