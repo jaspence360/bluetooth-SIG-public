@@ -33,7 +33,7 @@
 
 audio_location_definitions:
  - value: 0x00000000
-   audio_location: Not Allowed
+   audio_location: Mono Audio (no specified Audio Location)
  - value: 0x00000001
    audio_location: Front Left
  - value: 0x00000002
