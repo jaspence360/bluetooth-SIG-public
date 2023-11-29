@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x0D2E
+    name: 'Advanced Electronic Applications, Inc'
+
+  - value: 0x0D2D
+    name: 'Cooler Pro, LLC'
+
+  - value: 0x0D2C
+    name: 'SIL System Integration Laboratory GmbH'
+
+  - value: 0x0D2B
+    name: 'Sensoryx AG'
+
+  - value: 0x0D2A
+    name: 'PhysioLogic Devices, Inc.'
+
+  - value: 0x0D29
+    name: 'MIYAKAWA ELECTRIC WORKS LTD.'
+
   - value: 0x0D28
     name: 'FUJITSU COMPONENT LIMITED'
 
