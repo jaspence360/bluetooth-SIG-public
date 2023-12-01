@@ -1250,3 +1250,5 @@ uuids:
    name: Apple Inc.
  - uuid: 0xFC9F
    name: "Delta Development Team, Inc"
+ - uuid: 0xFC9E
+   name: Dell Computer Corporation
