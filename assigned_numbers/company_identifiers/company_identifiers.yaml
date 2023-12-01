@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0D34
+    name: 'ZILLIOT TECHNOLOGIES PRIVATE LIMITED'
+
+  - value: 0x0D33
+    name: 'Micropower Group AB'
+
+  - value: 0x0D32
+    name: 'Badger Meter'
+
   - value: 0x0D31
     name: 'SYNCHRON, INC.'
 
