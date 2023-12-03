@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D35
+    name: 'Universidad Politecnica de Madrid'
+
   - value: 0x0D34
     name: 'ZILLIOT TECHNOLOGIES PRIVATE LIMITED'
 
