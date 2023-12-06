@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0D3A
+    name: 'Frost Solutions, LLC'
+
+  - value: 0x0D39
+    name: 'Systemic Games, LLC'
+
+  - value: 0x0D38
+    name: 'CycLock'
+
+  - value: 0x0D37
+    name: 'Zerene Inc.'
+
+  - value: 0x0D36
+    name: 'XIHAO INTELLIGENGT TECHNOLOGY CO., LTD'
+
   - value: 0x0D35
     name: 'Universidad Politecnica de Madrid'
 
