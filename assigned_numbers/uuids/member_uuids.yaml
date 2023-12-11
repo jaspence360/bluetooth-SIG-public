@@ -1252,3 +1252,7 @@ uuids:
    name: "Delta Development Team, Inc"
  - uuid: 0xFC9E
    name: Dell Computer Corporation
+ - uuid: 0xFC9D
+   name: Lenovo (Singapore) Pte Ltd.
+ - uuid: 0xFC9C
+   name: "Binary Power, Inc."
