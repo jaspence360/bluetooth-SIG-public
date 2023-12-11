@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0D3F
+    name: 'Vogels Products B.V.'
+
+  - value: 0x0D3E
+    name: 'LUMINOAH, INC.'
+
+  - value: 0x0D3D
+    name: 'bHaptics Inc.'
+
+  - value: 0x0D3C
+    name: 'SIRONA Dental Systems GmbH'
+
   - value: 0x0D3B
     name: 'Lone Star Marine Pty Ltd'
 
