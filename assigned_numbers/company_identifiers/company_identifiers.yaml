@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D40
+    name: 'SignalFire Telemetry, Inc.'
+
   - value: 0x0D3F
     name: 'Vogels Products B.V.'
 
