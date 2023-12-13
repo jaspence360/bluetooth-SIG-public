@@ -927,8 +927,8 @@ uuids:
    name: Physical Activity Monitor Control Point
    id: org.bluetooth.characteristic.physical_activity_monitor_control_point
  - uuid: 0x2B44
-   name: Activity Current Session
-   id: org.bluetooth.characteristic.activity_current_session
+   name: Physical Activity Current Session
+   id: org.bluetooth.characteristic.physical_activity_current_session
  - uuid: 0x2B45
    name: Physical Activity Session Descriptor
    id: org.bluetooth.characteristic.physical_activity_session_descriptor
