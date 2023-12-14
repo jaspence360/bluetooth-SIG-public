@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D42
+    name: 'TEKTRO TECHNOLOGY CORPORATION'
+
   - value: 0x0D41
     name: 'CPAC Systems AB'
 
