@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0D46
+    name: 'Thales Simulation & Training AG'
+
+  - value: 0x0D45
+    name: 'Odeon, Inc.'
+
+  - value: 0x0D44
+    name: 'Ex Makhina Inc.'
+
+  - value: 0x0D43
+    name: 'Gosuncn Technology Group Co., Ltd.'
+
   - value: 0x0D42
     name: 'TEKTRO TECHNOLOGY CORPORATION'
 
