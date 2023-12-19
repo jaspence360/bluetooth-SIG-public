@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0D4A
+    name: 'Rockpile Solutions, LLC'
+
+  - value: 0x0D49
+    name: 'Refrigerated Transport Electronics, Inc.'
+
+  - value: 0x0D48
+    name: 'Vemcon GmbH'
+
+  - value: 0x0D47
+    name: 'Shenzhen DOKE Electronic Co., Ltd'
+
   - value: 0x0D46
     name: 'Thales Simulation & Training AG'
 
