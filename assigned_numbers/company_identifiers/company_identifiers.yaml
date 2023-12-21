@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D4C
+    name: 'IotGizmo Corporation'
+
   - value: 0x0D4B
     name: 'Soundwave Hearing, LLC'
 
