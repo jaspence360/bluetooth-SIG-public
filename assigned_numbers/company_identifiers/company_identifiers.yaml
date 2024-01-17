@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0D57
+    name: 'Nanjing Xinxiangyuan Microelectronics Co., Ltd.'
+
+  - value: 0x0D56
+    name: 'Wellang.Co,.Ltd'
+
+  - value: 0x0D55
+    name: 'NO CLIMB PRODUCTS LTD'
+
   - value: 0x0D54
     name: 'ISEKI FRANCE S.A.S'
 
