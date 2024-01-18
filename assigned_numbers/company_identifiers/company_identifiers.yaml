@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D58
+    name: 'ifm electronic gmbh'
+
   - value: 0x0D57
     name: 'Nanjing Xinxiangyuan Microelectronics Co., Ltd.'
 
