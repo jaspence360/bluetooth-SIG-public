@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D5A
+    name: 'Gunnebo Aktiebolag'
+
+  - value: 0x0D59
+    name: 'HYUPSUNG MACHINERY ELECTRIC CO., LTD.'
+
   - value: 0x0D58
     name: 'ifm electronic gmbh'
 
