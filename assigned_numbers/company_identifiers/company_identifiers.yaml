@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D5D
+    name: 'Stogger B.V.'
+
   - value: 0x0D5C
     name: 'Pison Technology, Inc.'
 
