@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D5F
+    name: 'SiChuan Homme Intelligent Technology co.,Ltd.'
+
+  - value: 0x0D5E
+    name: 'Pella Corp'
+
   - value: 0x0D5D
     name: 'Stogger B.V.'
 
