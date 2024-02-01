@@ -32,3 +32,12 @@
 # property of their respective owners.
 
 supported_ltv_structure:
+  - parameter: Length
+    size: 1
+    value: Varies
+  - parameter: Type
+    size: 1
+    value: 0x0B
+  - parameter: Value
+    size: Varies (4 – 128)
+    description: The UTF-8 string of the Broadcast_Name AD Type
