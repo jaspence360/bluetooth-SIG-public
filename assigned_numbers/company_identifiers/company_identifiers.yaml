@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D62
+    name: 'MEBSTER s.r.o.'
+
+  - value: 0x0D61
+    name: 'F.I.P. FORMATURA INIEZIONE POLIMERI - S.P.A.'
+
   - value: 0x0D60
     name: 'Smart Products Connection, S.A.'
 
