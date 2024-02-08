@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D65
+    name: 'Molnlycke Health Care AB'
+
   - value: 0x0D64
     name: 'Southco'
 
