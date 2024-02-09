@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D66
+    name: 'Hendrickson USA , L.L.C'
+
   - value: 0x0D65
     name: 'Molnlycke Health Care AB'
 
