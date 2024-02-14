@@ -39,8 +39,8 @@ characteristic:
     The structure of this characteristic is defined below.
   structure:
     - field: Flags
-      type: boolean[16]
-      size: "2"
+      type: boolean[8]
+      size: "1"
       description: See \autoref{sec:org.bluetooth.characteristic.cycling_power_vector/field/flags}
     - field: Crank Revolution Data
       type: struct
