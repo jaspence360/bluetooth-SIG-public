@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D67
+    name: 'BLACK BOX NETWORK SERVICES INDIA PRIVATE LIMITED'
+
   - value: 0x0D66
     name: 'Hendrickson USA , L.L.C'
 
