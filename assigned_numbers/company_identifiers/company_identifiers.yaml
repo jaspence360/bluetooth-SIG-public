@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D69
+    name: 'AIR AROMA INTERNATIONAL PTY LTD'
+
+  - value: 0x0D68
+    name: 'Kid Thursday LLC'
+
   - value: 0x0D67
     name: 'BLACK BOX NETWORK SERVICES INDIA PRIVATE LIMITED'
 
