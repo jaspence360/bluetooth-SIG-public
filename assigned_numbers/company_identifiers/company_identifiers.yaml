@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D6B
+    name: 'Crane Payment Innovations, Inc.'
+
   - value: 0x0D6A
     name: 'Helge Kaiser GmbH'
 
