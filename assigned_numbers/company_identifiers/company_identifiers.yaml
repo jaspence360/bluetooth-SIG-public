@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D6C
+    name: 'Ambient IoT Pty Ltd'
+
   - value: 0x0D6B
     name: 'Crane Payment Innovations, Inc.'
 
