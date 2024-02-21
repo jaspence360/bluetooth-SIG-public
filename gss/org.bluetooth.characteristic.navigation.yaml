@@ -39,7 +39,7 @@ characteristic:
     The structure of this characteristic is defined below.
   structure:
     - field: Flags
-      type: boolean[8]
+      type: boolean[16]
       size: "2"
       description: See \autoref{sec:org.bluetooth.characteristic.navigation/field/flags}
     - field: Bearing
