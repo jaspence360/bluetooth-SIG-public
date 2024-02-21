@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D6E
+    name: 'Look Cycle International'
+
+  - value: 0x0D6D
+    name: 'DYNAMOX S/A'
+
   - value: 0x0D6C
     name: 'Ambient IoT Pty Ltd'
 
