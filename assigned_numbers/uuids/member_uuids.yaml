@@ -1272,3 +1272,7 @@ uuids:
    name: Hippo Camp Software Ltd.
  - uuid: 0xFC94
    name: Apple Inc.
+ - uuid: 0xFC93
+   name: Komatsu Ltd.
+ - uuid: 0xFC92
+   name: "Furuno Electric Co., Ltd."
