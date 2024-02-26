@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D70
+    name: 'Kindhome'
+
   - value: 0x0D6F
     name: 'Closed Joint Stock Company NVP BOLID'
 
