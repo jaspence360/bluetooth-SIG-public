@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D71
+    name: 'Kiteras Inc.'
+
   - value: 0x0D70
     name: 'Kindhome'
 
