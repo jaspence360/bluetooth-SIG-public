@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0D76
+    name: 'i-focus Co.,Ltd'
+
+  - value: 0x0D75
+    name: 'Indistinguishable From Magic, Inc.'
+
+  - value: 0x0D74
+    name: 'ANUME s.r.o.'
+
+  - value: 0x0D73
+    name: 'iota Biosciences, Inc.'
+
+  - value: 0x0D72
+    name: 'Earfun Technology (HK) Limited'
+
   - value: 0x0D71
     name: 'Kiteras Inc.'
 
