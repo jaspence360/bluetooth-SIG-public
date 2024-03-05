@@ -1276,3 +1276,5 @@ uuids:
    name: Komatsu Ltd.
  - uuid: 0xFC92
    name: "Furuno Electric Co., Ltd."
+ - uuid: 0xFC91
+   name: "Samsung Electronics Co., Ltd."
