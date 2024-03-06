@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D78
+    name: 'MITACHI CO.,LTD.'
+
+  - value: 0x0D77
+    name: 'DualNetworks SA'
+
   - value: 0x0D76
     name: 'i-focus Co.,Ltd'
 
