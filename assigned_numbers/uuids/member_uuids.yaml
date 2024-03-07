@@ -1278,3 +1278,5 @@ uuids:
    name: "Furuno Electric Co., Ltd."
  - uuid: 0xFC91
    name: "Samsung Electronics Co., Ltd."
+ - uuid: 0xFC90
+   name: Wiliot LTD.
