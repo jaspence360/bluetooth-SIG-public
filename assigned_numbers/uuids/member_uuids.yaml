@@ -1280,3 +1280,5 @@ uuids:
    name: "Samsung Electronics Co., Ltd."
  - uuid: 0xFC90
    name: Wiliot LTD.
+ - uuid: 0xFC8F
+   name: Bose Corporation
