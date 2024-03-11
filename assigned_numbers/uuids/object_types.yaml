@@ -38,3 +38,15 @@ uuids:
  - uuid: 0x2ACB
    name: Directory Listing
    id: org.bluetooth.object.directory_listing
+ - uuid: 0x2BA9
+   name: Media Player Icon
+   id: org.bluetooth.object.media_player_icon
+ - uuid: 0x2BAA
+   name: Track Segment
+   id: org.bluetooth.object.track_segments
+ - uuid: 0x2BAB
+   name: Track
+   id: org.bluetooth.object.track
+ - uuid: 0x2BAC
+   name: Group
+   id: org.bluetooth.object.group

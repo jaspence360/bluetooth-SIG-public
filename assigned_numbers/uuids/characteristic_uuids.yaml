@@ -1118,18 +1118,6 @@ uuids:
  - uuid: 0x2BA8
    name: Energy 32
    id: org.bluetooth.characteristic.energy_32
- - uuid: 0x2BA9
-   name: Media Player Icon Object Type
-   id: org.bluetooth.characteristic.media_player_icon_object_type
- - uuid: 0x2BAA
-   name: Track Segments Object Type
-   id: org.bluetooth.characteristic.track_segments_object_type
- - uuid: 0x2BAB
-   name: Track Object Type
-   id: org.bluetooth.characteristic.track_object_type
- - uuid: 0x2BAC
-   name: Group Object Type
-   id: org.bluetooth.characteristic.group_object_type
  - uuid: 0x2BAD
    name: Constant Tone Extension Enable
    id: org.bluetooth.characteristic.constant_tone_extension_enable
