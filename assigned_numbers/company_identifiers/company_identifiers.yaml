@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D7D
+    name: 'Taiko Audio B.V.'
+
+  - value: 0x0D7C
+    name: 'BeiJing SmartChip Microelectronics Technology Co.,Ltd'
+
   - value: 0x0D7B
     name: 'MindMaze SA'
 
