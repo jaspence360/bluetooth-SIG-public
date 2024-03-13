@@ -33,11 +33,11 @@
 
 uuids:
  - uuid: 0x1800
-   name: Generic Access
-   id: org.bluetooth.service.generic_access
+   name: GAP
+   id: org.bluetooth.service.gap
  - uuid: 0x1801
-   name: Generic Attribute
-   id: org.bluetooth.service.generic_attribute
+   name: GATT
+   id: org.bluetooth.service.gatt
  - uuid: 0x1802
    name: Immediate Alert
    id: org.bluetooth.service.immediate_alert
