@@ -1282,3 +1282,5 @@ uuids:
    name: Wiliot LTD.
  - uuid: 0xFC8F
    name: Bose Corporation
+ - uuid: 0xFC8E
+   name: "Blue Iris Labs, Inc."
