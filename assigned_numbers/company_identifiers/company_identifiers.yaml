@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D81
+    name: 'Beyerdynamic GmbH & Co. KG'
+
+  - value: 0x0D80
+    name: 'Gravaa B.V.'
+
   - value: 0x0D7F
     name: 'Konova'
 
