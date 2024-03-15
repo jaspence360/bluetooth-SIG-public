@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D82
+    name: 'VELCO'
+
   - value: 0x0D81
     name: 'Beyerdynamic GmbH & Co. KG'
 
