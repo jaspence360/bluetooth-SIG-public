@@ -1284,3 +1284,5 @@ uuids:
    name: Bose Corporation
  - uuid: 0xFC8E
    name: "Blue Iris Labs, Inc."
+ - uuid: 0xFC8D
+   name: Caire Inc.
