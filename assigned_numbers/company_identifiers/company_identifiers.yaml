@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D84
+    name: 'Testo SE & Co. KGaA'
+
+  - value: 0x0D83
+    name: 'ATLANTIC SOCIETE FRANCAISE DE DEVELOPPEMENT THERMIQUE'
+
   - value: 0x0D82
     name: 'VELCO'
 
