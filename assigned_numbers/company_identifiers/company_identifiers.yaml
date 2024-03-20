@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D86
+    name: 'ROCKWELL AUTOMATION, INC.'
+
+  - value: 0x0D85
+    name: 'SEW-EURODRIVE GmbH & Co KG'
+
   - value: 0x0D84
     name: 'Testo SE & Co. KGaA'
 
