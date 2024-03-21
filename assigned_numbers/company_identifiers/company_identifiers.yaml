@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D88
+    name: 'Geocene Inc.'
+
+  - value: 0x0D87
+    name: 'Geocene Inc.'
+
   - value: 0x0D86
     name: 'ROCKWELL AUTOMATION, INC.'
 
