@@ -1,10 +1,16 @@
 company_identifiers:
 
+  - value: 0x0D8A
+    name: 'Simply Embedded Inc.'
+
+  - value: 0x0D89
+    name: 'Nanohex Corp'
+
   - value: 0x0D88
     name: 'Geocene Inc.'
 
   - value: 0x0D87
-    name: 'Geocene Inc.'
+    name: 'Quectel Wireless Solutions Co., Ltd.'
 
   - value: 0x0D86
     name: 'ROCKWELL AUTOMATION, INC.'
