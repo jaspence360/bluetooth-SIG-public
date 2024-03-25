@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D8B
+    name: 'Software Development, LLC'
+
   - value: 0x0D8A
     name: 'Simply Embedded Inc.'
 
