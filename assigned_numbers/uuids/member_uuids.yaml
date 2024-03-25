@@ -1286,3 +1286,5 @@ uuids:
    name: "Blue Iris Labs, Inc."
  - uuid: 0xFC8D
    name: Caire Inc.
+ - uuid: 0xFC8C
+   name: SES-Imagotag
