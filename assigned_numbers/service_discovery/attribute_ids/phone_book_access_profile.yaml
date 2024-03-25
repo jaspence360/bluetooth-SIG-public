@@ -34,7 +34,7 @@
 attribute_ids:
  - name: GoepL2capPsm (PBAP v1.2 and later)
    value: 0x0200
- - name: SupportedRepositories
+ - name: Supported Repositories
    value: 0x0314
  - name: PbapSupportedFeatures (PBAP v1.2 and later)
    value: 0x0317

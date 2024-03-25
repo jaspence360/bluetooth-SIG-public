@@ -32,9 +32,9 @@
 # property of their respective owners.
 
 attribute_ids:
- - name: SupportFeaturesList
+ - name: Supported Features
    value: 0x0200
- - name: DataExchangeSpecification
+ - name: Data Exchange Specification
    value: 0x0301
  - name: MCAP Supported Procedures
    value: 0x0302

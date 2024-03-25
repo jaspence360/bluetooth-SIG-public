@@ -32,7 +32,7 @@
 # property of their respective owners.
 
 attribute_ids:
- - name: CASInstanceID
+ - name: CTN InstanceID
    value: 0x0315
- - name: CTNSupportedFeatures
+ - name: CTN Supported Features
    value: 0x0317

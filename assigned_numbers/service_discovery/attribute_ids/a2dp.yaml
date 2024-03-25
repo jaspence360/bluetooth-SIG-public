@@ -32,5 +32,5 @@
 # property of their respective owners.
 
 attribute_ids:
- - name: SupportedFeatures
+ - name: Supported Features
    value: 0x0311

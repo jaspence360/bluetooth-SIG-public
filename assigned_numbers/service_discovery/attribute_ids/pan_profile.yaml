@@ -34,11 +34,11 @@
 attribute_ids:
  - name: IpSubnet (Not used in PAN v1.0)
    value: 0x0200
- - name: SecurityDescription
+ - name: Security Description
    value: 0x030A
  - name: NetAccessType
    value: 0x030B
- - name: MaxNetAccessrate
+ - name: MaxNetAccessRate
    value: 0x030C
  - name: IPv4Subnet
    value: 0x030D

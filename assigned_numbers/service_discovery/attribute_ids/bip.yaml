@@ -34,11 +34,11 @@
 attribute_ids:
  - name: GoepL2capPsm (BIP v1.1 and later)
    value: 0x0200
- - name: SupportedCapabilities
+ - name: Supported Capabilities
    value: 0x0310
- - name: SupportedFeatures
+ - name: Supported Features
    value: 0x0311
- - name: SupportedFunctions
+ - name: Supported Functions
    value: 0x0312
- - name: TotalImagingDataCapacity
+ - name: Total Imaging Data Capacity
    value: 0x0313

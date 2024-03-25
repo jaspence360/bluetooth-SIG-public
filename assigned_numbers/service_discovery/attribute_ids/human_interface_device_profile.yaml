@@ -32,7 +32,7 @@
 # property of their respective owners.
 
 attribute_ids:
- - name: HIDDeviceReleaseNumber (Deprecated)
+ - name: HIDDeviceReleaseNumber (Deprecated in HID 1.1)
    value: 0x0200
  - name: HIDParserVersion
    value: 0x0201
@@ -48,7 +48,7 @@ attribute_ids:
    value: 0x0206
  - name: HIDLANGIDBaseList
    value: 0x0207
- - name: HIDSDPDisable (Deprecated)
+ - name: HIDSDPDisable (Deprecated in HID 1.1)
    value: 0x0208
  - name: HIDBatteryPower
    value: 0x0209

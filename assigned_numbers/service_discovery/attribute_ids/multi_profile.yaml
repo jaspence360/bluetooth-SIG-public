@@ -32,9 +32,9 @@
 # property of their respective owners.
 
 attribute_ids:
- - name: MPSD Scenarios
+ - name: Supported Scenarios MPSD
    value: 0x0200
- - name: MPMD Scenarios
+ - name: Supported Scenarios MPMD
    value: 0x0201
- - name: "Supported Profiles & Protocols"
+ - name: Supported Profile and Protocol Dependecies
    value: 0x0202
