@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D8D
+    name: 'RF Electronics Limited'
+
+  - value: 0x0D8C
+    name: 'GuangDong Substanbo Technology Co.,Ltd.'
+
   - value: 0x0D8B
     name: 'Software Development, LLC'
 
