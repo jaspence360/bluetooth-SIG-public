@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D8E
+    name: 'Optivolt Labs, Inc.'
+
   - value: 0x0D8D
     name: 'RF Electronics Limited'
 
