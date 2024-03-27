@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D91
+    name: 'Beamex Oy Ab'
+
+  - value: 0x0D90
+    name: 'LAAS ApS'
+
   - value: 0x0D8F
     name: 'Canon Electronics Inc.'
 
