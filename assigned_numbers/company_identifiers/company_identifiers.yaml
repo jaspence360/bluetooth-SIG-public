@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D93
+    name: 'HagerEnergy GmbH'
+
   - value: 0x0D92
     name: 'TACHIKAWA CORPORATION'
 
