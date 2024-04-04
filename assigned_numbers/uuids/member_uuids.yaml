@@ -1294,3 +1294,5 @@ uuids:
    name: Intel Corporation
  - uuid: 0xFC89
    name: Intel Corporation
+ - uuid: 0xFC88
+   name: CCC del Uruguay
