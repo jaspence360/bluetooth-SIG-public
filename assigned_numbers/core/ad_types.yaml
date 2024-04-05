@@ -73,10 +73,10 @@ ad_types:
    reference: Core Specification Supplement, Part A, Section 1.6
  - value: 0x10
    name: Device ID
-   reference: Device ID Profile
+   reference: Device ID Profile (when used in EIR data)
  - value: 0x10
    name: Security Manager TK Value
-   reference: Core Specification Supplement, Part A, Section 1.8
+   reference: Core Specification Supplement, Part A, Section 1.8 (when used in OOB data blocks)
  - value: 0x11
    name: Security Manager Out of Band Flags
    reference: Core Specification Supplement, Part A, Section 1.7
