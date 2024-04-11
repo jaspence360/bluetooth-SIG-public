@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0D9C
+    name: 'Skytech Creations Limited'
+
+  - value: 0x0D9B
+    name: 'Boxyz, Inc.'
+
+  - value: 0x0D9A
+    name: 'Yeasound (Xiamen) Hearing Technology Co., Ltd'
+
   - value: 0x0D99
     name: 'Caire Inc.'
 
