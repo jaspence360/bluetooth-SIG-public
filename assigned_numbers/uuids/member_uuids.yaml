@@ -1296,3 +1296,7 @@ uuids:
    name: Intel Corporation
  - uuid: 0xFC88
    name: CCC del Uruguay
+ - uuid: 0xFC87
+   name: "Samsara Networks, Inc"
+ - uuid: 0xFC86
+   name: "Samsara Networks, Inc"
