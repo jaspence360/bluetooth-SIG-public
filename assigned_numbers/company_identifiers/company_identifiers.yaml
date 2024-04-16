@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0D9F
+    name: 'MML US, Inc'
+
   - value: 0x0D9E
     name: 'Impulse Wellness LLC'
 
