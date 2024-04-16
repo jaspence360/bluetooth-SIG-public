@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0D9E
+    name: 'Impulse Wellness LLC'
+
+  - value: 0x0D9D
+    name: 'Cear, Inc.'
+
   - value: 0x0D9C
     name: 'Skytech Creations Limited'
 
