@@ -857,9 +857,9 @@ uuids:
  - uuid: 0xFD64
    name: INRIA
  - uuid: 0xFD63
-   name: "Fitbit, Inc."
+   name: Google LLC
  - uuid: 0xFD62
-   name: "Fitbit, Inc."
+   name: Google LLC
  - uuid: 0xFD61
    name: Arendi AG
  - uuid: 0xFD60
