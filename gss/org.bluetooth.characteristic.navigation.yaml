@@ -48,14 +48,14 @@ characteristic:
       description: |-
         Base Unit: org.bluetooth.unit.plane_angle.degree
         Represented values: M = 1, d = -2, b = 0
-        Unit is 1*10-2 degrees
+        Unit is 1*10\textsuperscript{-2} degrees
     - field: Heading
       type: uint16
       size: "2"
       description: |-
         Base Unit: org.bluetooth.unit.plane_angle.degree
         Represented values: M = 1, d = -2, b = 0
-        Unit is 1*10-2 degrees
+        Unit is 1*10\textsuperscript{-2} degrees
     - field: Remaining Distance
       type: uint24
       size: 0 or 3
