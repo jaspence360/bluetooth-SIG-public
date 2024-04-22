@@ -58,3 +58,5 @@ uuids:
    name: FiRa Consortium
  - uuid: 0xFFF2
    name: Aliro
+ - uuid: 0xFFF1
+   name: ICCE Digital Key
