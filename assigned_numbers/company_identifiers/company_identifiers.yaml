@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DA3
+    name: 'Airgraft Inc.'
+
+  - value: 0x0DA2
+    name: 'KIWI.KI GmbH'
+
   - value: 0x0DA1
     name: 'Fen Systems Ltd.'
 
