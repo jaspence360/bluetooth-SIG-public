@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0DA8
+    name: 'Airwallet ApS'
+
+  - value: 0x0DA7
+    name: 'Novoferm tormatic GmbH'
+
+  - value: 0x0DA6
+    name: 'Generac Corporation'
+
+  - value: 0x0DA5
+    name: 'PIXELA CORPORATION'
+
+  - value: 0x0DA4
+    name: 'HP Tuners'
+
   - value: 0x0DA3
     name: 'Airgraft Inc.'
 
