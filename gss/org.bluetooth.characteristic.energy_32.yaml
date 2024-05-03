@@ -44,9 +44,8 @@ characteristic:
       description: |-
         Unit is kilowatt-hour with a resolution of 1 Watt–hour.
         Minimum: 0
-        Maximum:0xFFFFFFFF
+        Maximum: 4294967.293
         Represented values: M = 1, d = -3, b = 0
         Unit: org.bluetooth.unit.energy.kilowatt_hour
-        Allowed represented range is 0.000 to 4294967.293.
-        A value of 0xFFFFFFFE represents ’value is not valid’.
+        A value of 0xFFFFFFFE represents ‘value is not valid’.
         A value of 0xFFFFFFFF represents ‘value is not known’.
