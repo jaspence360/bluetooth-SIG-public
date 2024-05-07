@@ -388,5 +388,7 @@ propertyids:
   propertyid: '0x00B6'
 - identifier: org.bluetooth.property.output_current_percent
   propertyid: '0x00B7'
+- identifier: org.bluetooth.property.motion_threshold_steps
+  propertyid: '0x00B8'  
 - identifier: org.bluetooth.property.reserved_for_future_use
   propertyid: 'All other values'
