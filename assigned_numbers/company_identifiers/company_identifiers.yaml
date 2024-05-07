@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DAB
+    name: 'Efento'
+
   - value: 0x0DAA
     name: 'Shenzhen EBELONG Technology Co., Ltd.'
 
