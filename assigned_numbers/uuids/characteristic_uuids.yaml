@@ -1382,3 +1382,6 @@ uuids:
  - uuid: 0x2C04
    name: BGR Features
    id: org.bluetooth.characteristic.bgr_features
+ - uuid: 0x2C05
+   name: Percentage 8 Steps
+   id: org.bluetooth.characteristic.percentage_8_steps
