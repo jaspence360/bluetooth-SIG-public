@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DAC
+    name: 'ITALTRACTOR ITM S.P.A.'
+
   - value: 0x0DAB
     name: 'Efento'
 
