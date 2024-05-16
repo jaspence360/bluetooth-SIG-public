@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DB0
+    name: 'Invisalert Solutions, Inc.'
+
+  - value: 0x0DAF
+    name: 'Hexagon Aura Reality AG'
+
   - value: 0x0DAE
     name: 'TITUM AUDIO, INC.'
 
