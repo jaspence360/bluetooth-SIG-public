@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DAE
+    name: 'TITUM AUDIO, INC.'
+
+  - value: 0x0DAD
+    name: 'linktop'
+
   - value: 0x0DAC
     name: 'ITALTRACTOR ITM S.P.A.'
 
