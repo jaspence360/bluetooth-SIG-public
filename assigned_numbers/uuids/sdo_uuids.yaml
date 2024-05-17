@@ -60,3 +60,5 @@ uuids:
    name: Aliro
  - uuid: 0xFFF1
    name: ICCE Digital Key
+ - uuid: 0xFFF0
+   name: Public Key Open Credential (PKOC)
