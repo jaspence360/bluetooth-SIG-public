@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DB3
+    name: 'SHENZHEN REFLYING ELECTRONIC CO., LTD'
+
   - value: 0x0DB2
     name: 'Whirlpool'
 
