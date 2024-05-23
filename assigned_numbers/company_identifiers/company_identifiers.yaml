@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DB6
+    name: 'SAFEGUARD EQUIPMENT, INC.'
+
+  - value: 0x0DB5
+    name: 'Djup AB'
+
   - value: 0x0DB4
     name: 'Franklin Control Systems'
 
