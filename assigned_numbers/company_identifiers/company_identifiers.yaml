@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0DBA
+    name: 'Veo Technologies ApS'
+
+  - value: 0x0DB9
+    name: 'CompanyDeep Ltd'
+
+  - value: 0x0DB8
+    name: 'Shenzhen Chuangyuan Digital Technology Co., Ltd'
+
   - value: 0x0DB7
     name: 'Morningstar Corporation'
 
