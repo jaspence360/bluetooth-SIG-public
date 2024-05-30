@@ -62,5 +62,7 @@ uuids:
    name: ICCE Digital Key
  - uuid: 0xFFF0
    name: Public Key Open Credential (PKOC)
+ - uuid: 0xFFEF
+   name: Wi-Fi Direct Specification
  - uuid: 0xFCCC
    name: Wi-Fi Easy Connect Specification
