@@ -1310,3 +1310,5 @@ uuids:
    name: "Zwift, Inc."
  - uuid: 0xFC81
    name: "Axon Enterprise, Inc."
+ - uuid: 0xFC80
+   name: TELE System Communications Pte. Ltd.
