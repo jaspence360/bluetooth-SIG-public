@@ -1314,3 +1314,5 @@ uuids:
    name: Southco
  - uuid: 0xFC7E
    name: Harman International
+ - uuid: 0xFC7D
+   name: "MML US, Inc"
