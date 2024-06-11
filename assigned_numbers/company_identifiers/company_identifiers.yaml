@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0DC4
+    name: 'Hangzhou NationalChip Science & Technology Co.,Ltd'
+
+  - value: 0x0DC3
+    name: 'GEARBAC TECHNOLOGIES INC.'
+
+  - value: 0x0DC2
+    name: 'Cirrus Research plc'
+
   - value: 0x0DC1
     name: 'NACHI-FUJIKOSHI CORP.'
 
