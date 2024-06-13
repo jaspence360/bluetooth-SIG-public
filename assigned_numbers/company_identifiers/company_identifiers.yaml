@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0DC8
+    name: 'ETO GRUPPE TECHNOLOGIES GmbH'
+
+  - value: 0x0DC7
+    name: 'MORNINGSTAR FX PTE. LTD.'
+
+  - value: 0x0DC6
+    name: 'Levita'
+
+  - value: 0x0DC5
+    name: 'DHL'
+
   - value: 0x0DC4
     name: 'Hangzhou NationalChip Science & Technology Co.,Ltd'
 
