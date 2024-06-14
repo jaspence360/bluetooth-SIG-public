@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DCA
+    name: 'Aptener Mechatronics Private Limited'
+
+  - value: 0x0DC9
+    name: 'farmunited GmbH'
+
   - value: 0x0DC8
     name: 'ETO GRUPPE TECHNOLOGIES GmbH'
 
