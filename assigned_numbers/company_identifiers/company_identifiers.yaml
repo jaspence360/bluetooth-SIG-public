@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DCB
+    name: 'GEOPH, LLC'
+
   - value: 0x0DCA
     name: 'Aptener Mechatronics Private Limited'
 
