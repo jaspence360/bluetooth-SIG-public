@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DCC
+    name: 'Trotec GmbH'
+
   - value: 0x0DCB
     name: 'GEOPH, LLC'
 
