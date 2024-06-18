@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0DCF
+    name: 'KUBU SMART LIMITED'
+
+  - value: 0x0DCE
+    name: 'NOVAFON - Electromedical devices limited liability company'
+
+  - value: 0x0DCD
+    name: 'Astra LED AG'
+
   - value: 0x0DCC
     name: 'Trotec GmbH'
 
