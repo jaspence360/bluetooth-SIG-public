@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0DD2
+    name: 'Sitecom Europe B.V.'
+
+  - value: 0x0DD1
+    name: 'OrangeMicro Limited'
+
+  - value: 0x0DD0
+    name: 'ESNAH'
+
   - value: 0x0DCF
     name: 'KUBU SMART LIMITED'
 
