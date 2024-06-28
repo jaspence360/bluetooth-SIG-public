@@ -1316,3 +1316,5 @@ uuids:
    name: Harman International
  - uuid: 0xFC7D
    name: "MML US, Inc"
+ - uuid: 0xFC7C
+   name: "Motorola Mobility, LLC"
