@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0DD7
+    name: 'Xiant Technologies, Inc.'
+
+  - value: 0x0DD6
+    name: 'MODULAR MEDICAL, INC.'
+
+  - value: 0x0DD5
+    name: 'BEEPINGS'
+
   - value: 0x0DD4
     name: 'KOQOON GmbH & Co.KG'
 
