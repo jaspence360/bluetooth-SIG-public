@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DD9
+    name: 'SCHELL GmbH & Co. KG'
+
+  - value: 0x0DD8
+    name: 'Granchip IoT Technology (Guangzhou) Co.,Ltd'
+
   - value: 0x0DD7
     name: 'Xiant Technologies, Inc.'
 
