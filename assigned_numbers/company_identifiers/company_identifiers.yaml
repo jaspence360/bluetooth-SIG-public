@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DDA
+    name: 'Minebea Intec GmbH'
+
   - value: 0x0DD9
     name: 'SCHELL GmbH & Co. KG'
 
