@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0DDC
+    name: 'AUTHOR-ALARM, razvoj in prodaja avtomobilskih sistemov proti kraji, d.o.o.'
+
+  - value: 0x0DDB
+    name: 'KAGA FEI Co., Ltd.'
+
   - value: 0x0DDA
     name: 'Minebea Intec GmbH'
 
