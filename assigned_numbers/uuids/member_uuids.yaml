@@ -1318,3 +1318,5 @@ uuids:
    name: "MML US, Inc"
  - uuid: 0xFC7C
    name: "Motorola Mobility, LLC"
+ - uuid: 0xFC7B
+   name: "Testo SE & Co. KGaA"
