@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DDD
+    name: 'Tozoa LLC'
+
   - value: 0x0DDC
     name: 'AUTHOR-ALARM, razvoj in prodaja avtomobilskih sistemov proti kraji, d.o.o.'
 
