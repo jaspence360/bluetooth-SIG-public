@@ -1320,3 +1320,5 @@ uuids:
    name: "Motorola Mobility, LLC"
  - uuid: 0xFC7B
    name: "Testo SE & Co. KGaA"
+ - uuid: 0xFC7A
+   name: Outshiny India Private Limited
