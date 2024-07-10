@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DDF
+    name: 'KNOG PTY. LTD.'
+
   - value: 0x0DDE
     name: 'SHENZHEN DNS INDUSTRIES CO., LTD.'
 
