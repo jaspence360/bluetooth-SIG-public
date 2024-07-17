@@ -1,5 +1,32 @@
 company_identifiers:
 
+  - value: 0x0DE8
+    name: 'Vivint, Inc.'
+
+  - value: 0x0DE7
+    name: 'Dendro Technologies, Inc.'
+
+  - value: 0x0DE6
+    name: 'DEXATEK Technology LTD'
+
+  - value: 0x0DE5
+    name: 'Ehong Technology Co.,Ltd'
+
+  - value: 0x0DE4
+    name: 'EMBEINT INC'
+
+  - value: 0x0DE3
+    name: 'Shenzhen MODSEMI Co., Ltd'
+
+  - value: 0x0DE2
+    name: 'TAMADIC Co., Ltd.'
+
+  - value: 0x0DE1
+    name: 'Outshiny India Private Limited'
+
+  - value: 0x0DE0
+    name: 'KNOG PTY. LTD.'
+
   - value: 0x0DDF
     name: 'Shenzhen Lunci Technology Co., Ltd'
 
