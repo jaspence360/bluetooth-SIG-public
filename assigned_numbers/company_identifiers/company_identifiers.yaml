@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0DEC
+    name: 'ATEGENOS PHARMACEUTICALS INC'
+
+  - value: 0x0DEB
+    name: 'Fitz Inc.'
+
+  - value: 0x0DEA
+    name: 'Kathrein Solutions GmbH'
+
+  - value: 0x0DE9
+    name: 'General Laser GmbH'
+
   - value: 0x0DE8
     name: 'Vivint, Inc.'
 
