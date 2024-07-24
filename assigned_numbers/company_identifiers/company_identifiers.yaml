@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DED
+    name: 'Flextronic GmbH'
+
   - value: 0x0DEC
     name: 'ATEGENOS PHARMACEUTICALS INC'
 
