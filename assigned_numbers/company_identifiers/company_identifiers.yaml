@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DEE
+    name: 'Safety Swim LLC'
+
   - value: 0x0DED
     name: 'Flextronic GmbH'
 
