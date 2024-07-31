@@ -1326,3 +1326,5 @@ uuids:
    name: LG Electronics Inc.
  - uuid: 0xFC78
    name: DHL
+ - uuid: 0xFC75
+   name: Xiaomi Inc.
