@@ -47,5 +47,5 @@ characteristic:
         Maximum: 100
         Represented values: M = 1, d = 0, b = -1
         Unit: org.bluetooth.unit.percentage
-        A value of 0xFF represents ’value is not known’.
+        A value of 0xFF represents "value is not known".
         All other values are Prohibited.

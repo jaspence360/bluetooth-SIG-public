@@ -47,4 +47,4 @@ characteristic:
         Maximum: 4294967294
         Represented values: M = 1, d = 0, b = 0
         Unit: org.bluetooth.unit.time.second
-        A value of 0xFFFFFFFF represents “Value is not known”.
+        A value of 0xFFFFFFFF represents "value is not known".

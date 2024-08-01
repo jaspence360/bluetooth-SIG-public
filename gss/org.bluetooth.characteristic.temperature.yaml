@@ -46,5 +46,5 @@ characteristic:
         Represented values: M = 1, d = -2, b = 0
         Unit is degrees Celsius with a resolution of 0.01 degrees Celsius.
         Allowed range is: -273.15 to 327.67.
-        A value of 0x8000 represents ‘value is not known’.
+        A value of 0x8000 represents "value is not known".
         All other values are prohibited.

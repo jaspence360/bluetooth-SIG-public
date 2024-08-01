@@ -46,4 +46,4 @@ characteristic:
         Minimum: 0
         Maximum: 65534
         Unit: org.bluetooth.unit.time.second
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".

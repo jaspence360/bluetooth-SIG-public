@@ -47,5 +47,5 @@ characteristic:
         Maximum: 167772.14
         Represented values: M = 1, d = -2, b = 0
         Unit: org.bluetooth.unit.illuminance.lux
-        A value of 0xFFFFFF represents ’value is not known’.
+        A value of 0xFFFFFF represents "value is not known".
         All other values are Prohibited.

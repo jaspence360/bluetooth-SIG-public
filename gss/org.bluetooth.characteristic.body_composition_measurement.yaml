@@ -157,7 +157,7 @@ characteristic:
         - bit: 13–15
           description: Reserved for Future Use
     - name: User ID
-      description: The special value of 0xFF for User ID represents “unknown user”.
+      description: The special value of 0xFF for User ID represents "unknown user".
     - name: Muscle Mass
       description: This field is in kilograms with resolution 0.005 if the bit 0 of the Flag field is 0 or in pounds with a resolution of 0.01 if the bit 0 of the Flag field is 1.
     - name: Fat Free Mass

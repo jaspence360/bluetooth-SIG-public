@@ -47,4 +47,4 @@ characteristic:
         Maximum: 655.34
         Represented values: M = 1, d = -2, b = 0
         Unit: org.bluetooth.unit.electric_current.ampere
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".

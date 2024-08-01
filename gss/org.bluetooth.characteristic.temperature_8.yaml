@@ -47,4 +47,4 @@ characteristic:
         Maximum: 63.0
         Represented values: M = 1, d = 0, b = -1
         Unit: org.bluetooth.unit.thermodynamic_temperature.degree_celsius
-        A value of 0x7F represents ’value is not known’
+        A value of 0x7F represents "value is not known".

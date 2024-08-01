@@ -46,4 +46,4 @@ characteristic:
         Minimum: 0
         Maximum: 4095
         Represented values: M = 1, d = 0, b = 0
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".

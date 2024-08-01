@@ -46,4 +46,4 @@ characteristic:
         Unit: org.bluetooth.unit.sound_pressure.decibel_spl
         Allowed range is: 0 to 253.
         A value of 0xFE represents ‘value is 254 or greater’.
-        A value of 0xFF represents ‘value is not known’.
+        A value of 0xFF represents "value is not known".

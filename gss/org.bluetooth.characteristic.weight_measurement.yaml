@@ -56,7 +56,7 @@ characteristic:
       type: uint8
       size: 0 or 1
       description: |-
-        The special value of 0xFF for User ID represents “unknown user”.
+        The special value of 0xFF for User ID represents "unknown user".
         Present if bit 2 of Flags field is set to 1
     - field: BMI
       type: uint16

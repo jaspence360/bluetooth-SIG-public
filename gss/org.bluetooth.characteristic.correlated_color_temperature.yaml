@@ -46,4 +46,4 @@ characteristic:
         Minimum: 800
         Maximum: 65534
         Unit: org.bluetooth.unit.thermodynamic_temperature.kelvin
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".

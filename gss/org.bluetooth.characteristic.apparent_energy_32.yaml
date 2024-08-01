@@ -47,5 +47,5 @@ characteristic:
         Maximum: 4294967.293
         Represented values: M = 1, d = -3, b = 0
         Unit: org.bluetooth.unit. electrical_apparent_energy.kilovolt_ampere_hour
-        A value of 0xFFFFFFFE represents “Value is not valid”.
-        A value of 0xFFFFFFFF represents “Value is not known”.
+        A value of 0xFFFFFFFE represents "value is not valid".
+        A value of 0xFFFFFFFF represents "value is not known".

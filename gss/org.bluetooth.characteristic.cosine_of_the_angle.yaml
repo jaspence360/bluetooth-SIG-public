@@ -47,5 +47,5 @@ characteristic:
         Minimum: -100
         Maximum: 100
         Represented values: M = 1, d = -2, b = 0
-        A raw value of 0x7F represents ’value is not known’.
+        A raw value of 0x7F represents "value is not known".
         All other values are prohibited.

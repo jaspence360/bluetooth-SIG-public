@@ -72,7 +72,7 @@ characteristic:
           description: |-
             Time is a tick counter
             0 = Time Value reports a time of day
-            1 = Time Value reports a counter (also known as “relative time”)
+            1 = Time Value reports a counter (also known as "relative time")
         - bit: "1"
           description: |-
             Time is UTC

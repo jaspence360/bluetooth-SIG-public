@@ -47,5 +47,5 @@ characteristic:
         Maximum: 1022.0
         Represented values: M = 1, d = 0, b = -6
         Unit: org.bluetooth.unit.electric_potential_difference.volt
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".
         The minimum representable value represents the minimum value or lower, the maximum representable value represents the maximum value or higher.

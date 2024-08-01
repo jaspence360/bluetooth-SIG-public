@@ -121,7 +121,7 @@ characteristic:
         - value: 0x0000–0xFFFF
           description: Time offset in minutes since the Session Start Time (see \autoref{sec:org.bluetooth.characteristic.cgm_session_start_time})
     - name: Sensor Status Annunciation
-      description: 'The Sensor Status Annunciation field is composed of up to three octets: one for Status, one for Cal/Temp and one for Warning. An octet is only present if one or more bits are set to “1”. The presence of each annunciation octet is indicated by the corresponding Flags field (see \autoref{sec:org.bluetooth.characteristic.cgm_measurement/field/flags}). The Sensor Status Annunciation field is present for every CGM Measurement Record to which the status applies.'
+      description: 'The Sensor Status Annunciation field is composed of up to three octets: one for Status, one for Cal/Temp and one for Warning. An octet is only present if one or more bits are set to "1". The presence of each annunciation octet is indicated by the corresponding Flags field (see \autoref{sec:org.bluetooth.characteristic.cgm_measurement/field/flags}). The Sensor Status Annunciation field is present for every CGM Measurement Record to which the status applies.'
       values:
         - field: Status
           data_type: boolean[8]

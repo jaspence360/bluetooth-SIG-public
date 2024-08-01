@@ -48,5 +48,5 @@ characteristic:
         Represented values: M = 1, d = 0, b = 0
         Unit: org.bluetooth.unit.hertz
         A value of 0 represents DC power supply.
-        A value of 0xFFFE represents “Value is not valid”.
-        A value of 0xFFFF represents “Value is not known”.
+        A value of 0xFFFE represents "value is not valid".
+        A value of 0xFFFF represents "value is not known".

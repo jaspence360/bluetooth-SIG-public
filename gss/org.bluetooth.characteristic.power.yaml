@@ -47,4 +47,4 @@ characteristic:
         Maximum: 1677721.4
         Represented values: M = 1, d = -1, b = 0
         Unit: org.bluetooth.unit.power.watt
-        A value of 0xFFFFFF represents ’value is not known’.
+        A value of 0xFFFFFF represents "value is not known".

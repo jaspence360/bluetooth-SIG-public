@@ -46,6 +46,6 @@ characteristic:
         Minimum: 0.0
         Maximum: 66560641
         Unit: org.bluetooth.unit.time.second
-        A raw value of 0x00 represents 0 seconds
-        A raw value of 0xFE represents the total life of the device
-        A raw value of 0xFF represents ‘value is not known’
+        A raw value of 0x00 represents 0 seconds.
+        A raw value of 0xFE represents the total life of the device.
+        A raw value of 0xFF represents "value is not known".

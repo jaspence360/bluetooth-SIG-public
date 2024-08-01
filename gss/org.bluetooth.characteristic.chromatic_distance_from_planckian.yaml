@@ -47,6 +47,6 @@ characteristic:
         Minimum: -0.05
         Maximum: 0.05
         Represented values: M = 1, d = -5, b = 0
-        A value of 0x7FFF represents ”Value is not valid”.
-        A value of 0x7FFE represents ”Value is not known”.
+        A value of 0x7FFF represents "value is not valid".
+        A value of 0x7FFE represents "value is not known".
         All other values are prohibited.

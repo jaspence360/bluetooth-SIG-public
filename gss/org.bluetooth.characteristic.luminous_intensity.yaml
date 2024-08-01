@@ -47,5 +47,5 @@ characteristic:
         Maximum: 65534
         Represented values: M = 1, d = 0, b = 0
         Unit: org.bluetooth.unit.luminous_intensity.candela
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".
         All other values are Prohibited.

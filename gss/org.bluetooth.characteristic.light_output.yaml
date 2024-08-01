@@ -47,5 +47,5 @@ characteristic:
         Maximum 16777213
         Represented values: M = 1, d = 0, b = 0
         Unit: org.bluetooth.unit.illuminance.lumen
-        A value of 0xFFFFFE represents “Value is not valid”.
-        A value of 0xFFFFFF represents “Value is not known”.
+        A value of 0xFFFFFE represents "value is not valid".
+        A value of 0xFFFFFF represents "value is not known".

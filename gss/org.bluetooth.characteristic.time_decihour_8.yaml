@@ -47,5 +47,5 @@ characteristic:
         Maximum: 23.9
         Represented values: M = 1, d = -1, b = 0
         Unit: org.bluetooth.unit.time.hour
-        A value of 0xFF represents ’value is not known’.
+        A value of 0xFF represents "value is not known".
         All other values are Prohibited.

@@ -47,5 +47,5 @@ characteristic:
         Maximum: 1800
         Represented values: M = 1, d = -1, b = 0
         Unit: org.bluetooth.unit.luminous_efficacy.lumen_per_watt
-        A value of 0xFFFF represents ’value is not known’.
+        A value of 0xFFFF represents "value is not known".
         All other values are Prohibited.
