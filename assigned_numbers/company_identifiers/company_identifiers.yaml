@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0DF2
+    name: 'Weber-Stephen Products LLC'
+
+  - value: 0x0DF1
+    name: 'iFLYTEK (Suzhou) Technology Co., Ltd.'
+
+  - value: 0x0DF0
+    name: 'Woncan (Hong Kong) Limited'
+
+  - value: 0x0DEF
+    name: 'SING SUN TECHNOLOGY (INTERNATIONAL) LIMITED'
+
   - value: 0x0DEE
     name: 'Safety Swim LLC'
 
