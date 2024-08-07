@@ -1326,5 +1326,9 @@ uuids:
    name: LG Electronics Inc.
  - uuid: 0xFC78
    name: DHL
+ - uuid: 0xFC77
+   name: SING SUN TECHNOLOGY (INTERNATIONAL) LIMITED
+ - uuid: 0xFC76
+   name: Weber-Stephen Products LLC
  - uuid: 0xFC75
    name: Xiaomi Inc.
