@@ -1,5 +1,29 @@
 company_identifiers:
 
+  - value: 0x0DFA
+    name: 'Shenzhen Matches IoT Technology Co., Ltd.'
+
+  - value: 0x0DF9
+    name: 'Belusun Technology Ltd.'
+
+  - value: 0x0DF8
+    name: 'Chengdu CSCT Microelectronics'
+
+  - value: 0x0DF7
+    name: 'Hangzhou Zhaotong Microelectronics Co., Ltd.'
+
+  - value: 0x0DF6
+    name: 'Mutrack Co., Ltd'
+
+  - value: 0x0DF5
+    name: 'Delta Faucet Company'
+
+  - value: 0x0DF4
+    name: 'REEKON TOOLS INC.'
+
+  - value: 0x0DF3
+    name: 'hDrop Technologies Inc.'
+
   - value: 0x0DF2
     name: 'Weber-Stephen Products LLC'
 
