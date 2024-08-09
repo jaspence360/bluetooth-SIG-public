@@ -187,7 +187,7 @@ cod_device_class:
     - value: 8
       name: "Handheld Scanner (e.g., barcodes, RFID)"
     - value: 9
-      name: "Handheld Gestural Input Device (e.g., “wand” form factor)"
+      name: "Handheld Gestural Input Device (e.g., \"wand\" form factor)"
  - major: 6
    name: "Imaging (printer, scanner, camera, display, ...)"
    subsplit: 4
