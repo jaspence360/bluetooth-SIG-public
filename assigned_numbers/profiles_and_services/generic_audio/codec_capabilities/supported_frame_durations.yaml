@@ -49,7 +49,7 @@ supported_ltv_structure:
       description: 0b1 = supported, 0b0 = not supported
     - key: Bit 4
       definition: 7.5 ms preferred
-      description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not be set to 0b1 if bit 5 is set to 0b1.
+      description: Valid only when 7.5 ms is supported and 10 ms is supported.
     - key: Bit 5
       definition: 10 ms preferred
-      description: Valid only when 7.5 ms is supported and 10 ms is supported. Shall not be set to 0b1 if bit 4 is set to 0b1.
+      description: Valid only when 7.5 ms is supported and 10 ms is supported.
