@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0DFB
+    name: 'Beidou Intelligent Connected Vehicle Technology Co., Ltd.'
+
   - value: 0x0DFA
     name: 'Shenzhen Matches IoT Technology Co., Ltd.'
 
