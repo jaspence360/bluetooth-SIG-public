@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0E00
+    name: 'SHENZHEN SOUNDSOUL INFORMATION TECHNOLOGY CO.,LTD'
+
+  - value: 0x0DFF
+    name: 'WaveRF, Corp.'
+
+  - value: 0x0DFE
+    name: 'Haptech, Inc.'
+
+  - value: 0x0DFD
+    name: 'BH Technologies'
+
   - value: 0x0DFC
     name: 'SOJI ELECTRONICS JOINT STOCK COMPANY'
 
