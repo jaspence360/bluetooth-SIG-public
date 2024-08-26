@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0E01
+    name: 'Wuhu Mengbo Technology Co., Ltd.'
+
   - value: 0x0E00
     name: 'SHENZHEN SOUNDSOUL INFORMATION TECHNOLOGY CO.,LTD'
 
