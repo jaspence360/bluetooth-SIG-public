@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E03
+    name: 'Shenzhen eMeet technology Co.,Ltd'
+
+  - value: 0x0E02
+    name: 'PROSYS DEV LIMITED'
+
   - value: 0x0E01
     name: 'Wuhu Mengbo Technology Co., Ltd.'
 
