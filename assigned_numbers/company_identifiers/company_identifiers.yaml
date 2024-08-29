@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E05
+    name: 'SUREPULSE MEDICAL LIMITED'
+
+  - value: 0x0E04
+    name: 'Doro AB'
+
   - value: 0x0E03
     name: 'Shenzhen eMeet technology Co.,Ltd'
 
