@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E07
+    name: 'Pinpoint GmbH'
+
+  - value: 0x0E06
+    name: 'iodyne, LLC'
+
   - value: 0x0E05
     name: 'SUREPULSE MEDICAL LIMITED'
 
