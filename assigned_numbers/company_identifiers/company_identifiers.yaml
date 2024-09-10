@@ -1,5 +1,32 @@
 company_identifiers:
 
+  - value: 0x0E10
+    name: 'Eko Health, Inc.'
+
+  - value: 0x0E0F
+    name: 'SenseWorks Tecnologia Ltda.'
+
+  - value: 0x0E0E
+    name: 'ALOGIC CORPORATION PTY LTD'
+
+  - value: 0x0E0D
+    name: 'FrontAct Co., Ltd.'
+
+  - value: 0x0E0C
+    name: 'Yuanfeng Technology Co., Ltd.'
+
+  - value: 0x0E0B
+    name: 'Sounding Audio Industrial Ltd.'
+
+  - value: 0x0E0A
+    name: 'PRINT INTERNATIONAL LIMITED'
+
+  - value: 0x0E09
+    name: 'Evolutive Systems SL'
+
+  - value: 0x0E08
+    name: 'Heinrich Kopp GmbH'
+
   - value: 0x0E07
     name: 'Pinpoint GmbH'
 
