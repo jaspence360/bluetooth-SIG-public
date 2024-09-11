@@ -1,5 +1,26 @@
 company_identifiers:
 
+  - value: 0x0E17
+    name: 'Ad Hoc Electronics, llc.'
+
+  - value: 0x0E16
+    name: 'Xiamen RUI YI Da Electronic Technology Co.,Ltd'
+
+  - value: 0x0E15
+    name: 'Eastern Partner Limited'
+
+  - value: 0x0E14
+    name: 'Heilongjiang Tianyouwei Electronics Co.,Ltd.'
+
+  - value: 0x0E13
+    name: 'ASYSTOM'
+
+  - value: 0x0E12
+    name: 'CLEVER LOGGER TECHNOLOGIES PTY LIMITED'
+
+  - value: 0x0E11
+    name: 'Wanzl GmbH & Co. KGaA'
+
   - value: 0x0E10
     name: 'Eko Health, Inc.'
 
