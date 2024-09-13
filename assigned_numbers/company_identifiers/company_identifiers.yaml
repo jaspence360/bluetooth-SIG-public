@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0E1A
+    name: 'Sensovo GmbH'
+
+  - value: 0x0E19
+    name: 'Hive-Zox International SA'
+
+  - value: 0x0E18
+    name: 'Hangzhou Microimage Software Co.,Ltd.'
+
   - value: 0x0E17
     name: 'Ad Hoc Electronics, llc.'
 
