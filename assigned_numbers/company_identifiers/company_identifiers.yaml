@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0E1E
+    name: '9512-5837 QUEBEC INC.'
+
+  - value: 0x0E1D
+    name: 'Capte B.V.'
+
+  - value: 0x0E1C
+    name: 'SHENZHEN DIGITECH CO., LTD'
+
+  - value: 0x0E1B
+    name: 'Time Location Systems AS'
+
   - value: 0x0E1A
     name: 'Sensovo GmbH'
 
