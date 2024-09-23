@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E22
+    name: 'HITO INC'
+
+  - value: 0x0E21
+    name: 'FOGO'
+
   - value: 0x0E20
     name: 'CFLAB TEKNOLOJI TICARET LIMITED SIRKETI'
 
