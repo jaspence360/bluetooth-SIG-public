@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0E23
+    name: 'MS kajak7 UG (limited liability)'
+
   - value: 0x0E22
     name: 'HITO INC'
 
