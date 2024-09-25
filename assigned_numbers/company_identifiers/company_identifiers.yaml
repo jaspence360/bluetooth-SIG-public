@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E26
+    name: 'LIHJOEN SPEED METER CO., LTD.'
+
+  - value: 0x0E25
+    name: 'Hangzhou Hikvision Digital Technology Co., Ltd.'
+
   - value: 0x0E24
     name: 'MS kajak7 UG (limited liability)'
 
