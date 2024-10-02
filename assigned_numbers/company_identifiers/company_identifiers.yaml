@@ -1,5 +1,35 @@
 company_identifiers:
 
+  - value: 0x0E30
+    name: 'Primax Electronics Ltd.'
+
+  - value: 0x0E2F
+    name: 'ONWI'
+
+  - value: 0x0E2E
+    name: 'NIHON KOHDEN CORPORATION'
+
+  - value: 0x0E2D
+    name: 'ECARX (Hubei) Tech Co.,Ltd.'
+
+  - value: 0x0E2C
+    name: '9313-7263 Quebec inc.'
+
+  - value: 0x0E2B
+    name: 'JE electronic a/s'
+
+  - value: 0x0E2A
+    name: 'Huizhou Foryou General Electronics Co., Ltd.'
+
+  - value: 0x0E29
+    name: 'Flipper Devices Inc.'
+
+  - value: 0x0E28
+    name: 'PatchRx, Inc.'
+
+  - value: 0x0E27
+    name: 'NextSense, Inc.'
+
   - value: 0x0E26
     name: 'LIHJOEN SPEED METER CO., LTD.'
 
