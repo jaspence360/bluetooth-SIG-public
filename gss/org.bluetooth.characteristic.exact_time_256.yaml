@@ -41,7 +41,7 @@ characteristic:
     - field: Day Date Time
       type: struct
       size: "8"
-      description: Refer to the Day Date Time characteristic in \autoref{sec:org.bluetooth.characteristic.date_utc}.
+      description: Refer to the Day Date Time characteristic in \autoref{sec:org.bluetooth.characteristic.day_date_time}.
     - field: Fractions256
       type: uint8
       size: "1"
