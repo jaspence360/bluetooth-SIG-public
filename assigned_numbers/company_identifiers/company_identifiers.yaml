@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0E34
+    name: 'Vermis, software solutions llc'
+
+  - value: 0x0E33
+    name: 'Crescent NV'
+
+  - value: 0x0E32
+    name: 'PACIFIC INDUSTRIAL CO., LTD.'
+
+  - value: 0x0E31
+    name: 'AlphaTheta Corporation'
+
   - value: 0x0E30
     name: 'Primax Electronics Ltd.'
 
