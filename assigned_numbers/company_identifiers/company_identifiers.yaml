@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E37
+    name: 'CESYS Gesellschaft für angewandte Mikroelektronik mbH'
+
+  - value: 0x0E36
+    name: 'Cousins and Sears LLC'
+
   - value: 0x0E35
     name: 'SNAPPWISH LLC'
 
