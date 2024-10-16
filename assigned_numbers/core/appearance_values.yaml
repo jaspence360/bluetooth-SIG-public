@@ -672,3 +672,39 @@ appearance_values:
       name: Location Pod
     - value: 0x04
       name: Location and Navigation Pod
+ - category: 0x052
+   name: Industrial Measurement Device
+   subcategory:
+    - value: 0x01
+      name: Torque Testing Device
+    - value: 0x02
+      name: Caliper
+    - value: 0x03
+      name: Dial Indicator
+    - value: 0x04
+      name: Micrometer
+    - value: 0x05
+      name: Height Gauge
+    - value: 0x06
+      name: Force Gauge
+ - category: 0x053
+   name: Industrial Tools
+   subcategory:
+    - value: 0x01
+      name: Machine Tool Holder
+    - value: 0x02
+      name: Generic Clamping Device
+    - value: 0x03
+      name: Clamping Jaws/Jaw Chuck
+    - value: 0x04
+      name: Clamping (Collet) Chuck
+    - value: 0x05
+      name: Clamping Mandrel
+    - value: 0x06
+      name: Vise
+    - value: 0x07
+      name: Zero-Point Clamping System
+    - value: 0x08
+      name: Torque Wrench
+    - value: 0x09
+      name: Torque Screwdriver
