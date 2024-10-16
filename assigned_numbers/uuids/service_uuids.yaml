@@ -239,3 +239,6 @@ uuids:
  - uuid: 0x1859
    name: Mesh Proxy Solicitation
    id: org.bluetooth.service.mesh_proxy_solicitation
+ - uuid: 0x185A
+   name: Industrial Measurement Device
+   id: org.bluetooth.service.industrial_measurement_device

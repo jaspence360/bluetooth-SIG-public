@@ -86,3 +86,15 @@ uuids:
  - uuid: 0x2911
    name: Valid Range and Accuracy
    id: org.bluetooth.descriptor.valid_range_accuracy
+ - uuid: 0x2912
+   name: Measurement Description
+   id: org.bluetooth.descriptor.measurement_description
+ - uuid: 0x2913
+   name: Manufacturer Limits
+   id: org.bluetooth.descriptor.manufacturer_limits
+ - uuid: 0x2914
+   name: Process Tolerances
+   id: org.bluetooth.descriptor.process_tolerances
+ - uuid: 0x2915
+   name: IMD Trigger Setting
+   id: org.bluetooth.descriptor.imd_trigger_setting

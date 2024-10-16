@@ -1385,3 +1385,45 @@ uuids:
  - uuid: 0x2C05
    name: Percentage 8 Steps
    id: org.bluetooth.characteristic.percentage_8_steps
+ - uuid: 0x2C06
+   name: Acceleration
+   id: org.bluetooth.characteristic.acceleration
+ - uuid: 0x2C07
+   name: Force
+   id: org.bluetooth.characteristic.force
+ - uuid: 0x2C08
+   name: Linear Position
+   id: org.bluetooth.characteristic.linear_position
+ - uuid: 0x2C09
+   name: Rotational Speed
+   id: org.bluetooth.characteristic.rotational_speed
+ - uuid: 0x2C0A
+   name: Length
+   id: org.bluetooth.characteristic.length
+ - uuid: 0x2C0B
+   name: Torque
+   id: org.bluetooth.characteristic.torque
+ - uuid: 0x2C0C
+   name: IMD Status
+   id: org.bluetooth.characteristic.imd_status
+ - uuid: 0x2C0D
+   name: IMDS Descriptor Value Changed
+   id: org.bluetooth.characteristic.imds_descriptor_value_changed
+ - uuid: 0x2C0E
+   name: First Use Date
+   id: org.bluetooth.characteristic.first_use_date
+ - uuid: 0x2C0F
+   name: Life Cycle Data
+   id: org.bluetooth.characteristic.life_cycle_data
+ - uuid: 0x2C10
+   name: Work Cycle Data
+   id: org.bluetooth.characteristic.work_cycle_data
+ - uuid: 0x2C11
+   name: Service Cycle Data
+   id: org.bluetooth.characteristic.service_cycle_data
+ - uuid: 0x2C12
+   name: IMD Control
+   id: org.bluetooth.characteristic.imd_control
+ - uuid: 0x2C13
+   name: IMD Historical Data
+   id: org.bluetooth.characteristic.imd_historical_data
