@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0E3C
+    name: 'Viselabs'
+
+  - value: 0x0E3B
+    name: 'Swift IOT Tech (Shenzhen) Co., LTD.'
+
+  - value: 0x0E3A
+    name: 'OFIVE LIMITED'
+
+  - value: 0x0E39
+    name: 'IRES Infrarot Energie Systeme GmbH'
+
+  - value: 0x0E38
+    name: 'SLOC GmbH'
+
   - value: 0x0E37
     name: 'CESYS Gesellschaft für angewandte Mikroelektronik mbH'
 
