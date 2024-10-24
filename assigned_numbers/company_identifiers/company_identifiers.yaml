@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0E40
+    name: 'WKD Labs Ltd'
+
+  - value: 0x0E3F
+    name: 'Wiser Devices, LLC'
+
+  - value: 0x0E3E
+    name: 'VANBOX'
+
+  - value: 0x0E3D
+    name: 'Walmart Inc.'
+
   - value: 0x0E3C
     name: 'Viselabs'
 
