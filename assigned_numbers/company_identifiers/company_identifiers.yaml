@@ -1,10 +1,10 @@
 company_identifiers:
 
   - value: 0x0E42
-    name: 'Asustek Computer Inc.'
+    name: 'Z-ONE Technology Co., Ltd.'
 
   - value: 0x0E41
-    name: 'Z-ONE Technology Co., Ltd.'
+    name: 'Asustek Computer Inc.'
 
   - value: 0x0E40
     name: 'WKD Labs Ltd'
