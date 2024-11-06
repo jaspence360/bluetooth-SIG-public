@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E45
+    name: 'Filo Srl'
+
+  - value: 0x0E44
+    name: 'QUANTATEC'
+
   - value: 0x0E43
     name: 'InnoVision Medical Technologies, LLC'
 
