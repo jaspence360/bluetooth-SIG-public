@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0E4A
+    name: 'Nitto Denko Corporation'
+
+  - value: 0x0E49
+    name: 'Deone (Shanghai) Communication & Technology Co., Ltd'
+
+  - value: 0x0E48
+    name: 'KARLUNA MUHENDISLIK SANAYI VE TICARET ANONIM SIRKETI'
+
+  - value: 0x0E47
+    name: 'Hosiden Besson Limited'
+
+  - value: 0x0E46
+    name: 'SOUNDUCT'
+
   - value: 0x0E45
     name: 'Filo Srl'
 
