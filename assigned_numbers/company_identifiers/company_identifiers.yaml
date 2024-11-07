@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0E4B
+    name: 'PUDSEY DIAMOND ENGINEERING LIMITED'
+
   - value: 0x0E4A
     name: 'Nitto Denko Corporation'
 
