@@ -1342,3 +1342,9 @@ uuids:
    name: Hive-Zox International SA
  - uuid: 0xFC70
    name: "MOTIVE TECHNOLOGIES, INC."
+ - uuid: 0xFC6F
+   name: "NextSense, Inc."
+ - uuid: 0xFC6E
+   name: stryker
+ - uuid: 0xFC6D
+   name: "MOTIVE TECHNOLOGIES, INC."
