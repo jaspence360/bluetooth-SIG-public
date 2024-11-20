@@ -1427,3 +1427,21 @@ uuids:
  - uuid: 0x2C13
    name: IMD Historical Data
    id: org.bluetooth.characteristic.imd_historical_data
+ - uuid: 0x2C14
+   name: RAS Features
+   id: org.bluetooth.characteristic.ras_features
+ - uuid: 0x2C15
+   name: Real-time Ranging Data
+   id: org.bluetooth.characteristic.real-time_ranging_data
+ - uuid: 0x2C16
+   name: On-demand Ranging Data
+   id: org.bluetooth.characteristic.on-demand_ranging_data
+ - uuid: 0x2C17
+   name: RAS Control Point
+   id: org.bluetooth.characteristic.ras_control_point
+ - uuid: 0x2C18
+   name: Ranging Data Ready
+   id: org.bluetooth.characteristic.ranging_data_ready
+ - uuid: 0x2C19
+   name: Ranging Data Overwritten
+   id: org.bluetooth.characteristic.ranging_data_overwritten
