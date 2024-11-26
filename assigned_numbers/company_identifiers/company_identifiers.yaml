@@ -1,5 +1,38 @@
 company_identifiers:
 
+  - value: 0x0E5C
+    name: 'Amimon Ltd.'
+
+  - value: 0x0E5B
+    name: 'Wuhu Hongjing Electronic Co.,Ltd'
+
+  - value: 0x0E5A
+    name: 'OmniWave Microelectronics Shanghai Co., Ltd'
+
+  - value: 0x0E59
+    name: 'Loewe Technology GmbH'
+
+  - value: 0x0E58
+    name: 'Urban Armor Gear, LLC'
+
+  - value: 0x0E57
+    name: 'Altina Inc.'
+
+  - value: 0x0E56
+    name: 'INEPRO Metering B.V.'
+
+  - value: 0x0E55
+    name: 'New Cosmos Electric Co., Ltd.'
+
+  - value: 0x0E54
+    name: 'Relief Technologies AS'
+
+  - value: 0x0E53
+    name: 'MINIRIG'
+
+  - value: 0x0E52
+    name: 'Aquana, LLC'
+
   - value: 0x0E51
     name: 'Dyaco International Inc.'
 
