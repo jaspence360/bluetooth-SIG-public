@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x0E62
+    name: 'GOKI PTY LTD'
+
+  - value: 0x0E61
+    name: 'Queclink Wireless Solutions Co., Ltd.'
+
+  - value: 0x0E60
+    name: 'Ant Group Co., Ltd.'
+
+  - value: 0x0E5F
+    name: 'Ruptela'
+
+  - value: 0x0E5E
+    name: 'SHAPER TOOLS, INC.'
+
+  - value: 0x0E5D
+    name: 'L.T.H. Electronics Limited'
+
   - value: 0x0E5C
     name: 'Amimon Ltd.'
 
