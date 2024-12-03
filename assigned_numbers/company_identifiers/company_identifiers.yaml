@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0E67
+    name: 'NEXT DEVICES LTDA'
+
+  - value: 0x0E66
+    name: 'Shenzhen Baseus Technology Co., Ltd.'
+
+  - value: 0x0E65
+    name: 'Daikin Industries, LTD'
+
+  - value: 0x0E64
+    name: 'HuiTong intelligence Company Limited'
+
+  - value: 0x0E63
+    name: 'LAST LOCK INC.'
+
   - value: 0x0E62
     name: 'GOKI PTY LTD'
 
