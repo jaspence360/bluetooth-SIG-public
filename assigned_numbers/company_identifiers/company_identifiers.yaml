@@ -1,5 +1,38 @@
 company_identifiers:
 
+  - value: 0x0E72
+    name: 'TOR.AI LIMITED'
+
+  - value: 0x0E71
+    name: 'ENABLEWEAR LLC'
+
+  - value: 0x0E70
+    name: 'Powerstick.com'
+
+  - value: 0x0E6F
+    name: 'OpConnect, Inc.'
+
+  - value: 0x0E6E
+    name: 'I.M.LAB Inc'
+
+  - value: 0x0E6D
+    name: 'FEVOS LIMITED'
+
+  - value: 0x0E6C
+    name: 'RIGH, INC.'
+
+  - value: 0x0E6B
+    name: 'Shenzhen Goodocom Information Technology Co., Ltd.'
+
+  - value: 0x0E6A
+    name: 'Hyena Inc.'
+
+  - value: 0x0E69
+    name: 'Megatronix (Beijing) Technology Co., Ltd'
+
+  - value: 0x0E68
+    name: 'EarTex Ltd'
+
   - value: 0x0E67
     name: 'NEXT DEVICES LTDA'
 
