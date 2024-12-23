@@ -1,5 +1,35 @@
 company_identifiers:
 
+  - value: 0x0E7C
+    name: 'final Inc.'
+
+  - value: 0x0E7B
+    name: 'Circular'
+
+  - value: 0x0E7A
+    name: 'Vivago Oy'
+
+  - value: 0x0E79
+    name: 'Neptune First OU'
+
+  - value: 0x0E78
+    name: 'HONG KONG COMMUNICATIONS COMPANY LIMITED'
+
+  - value: 0x0E77
+    name: 'MOBILE TECH, INC.'
+
+  - value: 0x0E76
+    name: 'Guangdong Nanguang Photo&Video Systems Co., Ltd.'
+
+  - value: 0x0E75
+    name: 'Le Touch (Shenzhen) Electronics Co., Ltd.'
+
+  - value: 0x0E74
+    name: 'Rocky Radios LLC'
+
+  - value: 0x0E73
+    name: 'Adventures of the Persistently Impaired (and other tales) Limited'
+
   - value: 0x0E72
     name: 'TOR.AI LIMITED'
 
