@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E7E
+    name: 'Archon Controls LLC'
+
+  - value: 0x0E7D
+    name: 'Jiangsu XinTongda Electric Technology Co.,Ltd.'
+
   - value: 0x0E7C
     name: 'final Inc.'
 
