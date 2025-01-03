@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0E7F
+    name: 'SZR-Dev UG'
+
   - value: 0x0E7E
     name: 'Archon Controls LLC'
 
