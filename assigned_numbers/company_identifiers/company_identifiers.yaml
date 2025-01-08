@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0E80
+    name: 'IQNEXXT Solutions GmbH'
+
   - value: 0x0E7F
     name: 'SZR-Dev UG'
 
