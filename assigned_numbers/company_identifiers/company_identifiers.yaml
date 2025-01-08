@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0E83
+    name: 'SPRiNTUS GmbH'
+
+  - value: 0x0E82
+    name: 'CHEVALIER TECH LIMITED'
+
+  - value: 0x0E81
+    name: 'Guangdong Hengqin Xingtong Technology Co.,ltd.'
+
   - value: 0x0E80
     name: 'IQNEXXT Solutions GmbH'
 
