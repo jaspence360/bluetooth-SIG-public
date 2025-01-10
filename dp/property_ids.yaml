@@ -27,7 +27,7 @@
 # 
 # This document is subject to change without notice.
 # 
-# Copyright © 2020–2024 by Bluetooth SIG, Inc. The Bluetooth word mark and logos
+# Copyright © 2020–2025 by Bluetooth SIG, Inc. The Bluetooth word mark and logos
 # are owned by Bluetooth SIG, Inc. Other third-party brands and names are the
 # property of their respective owners.
 
@@ -390,5 +390,15 @@ propertyids:
   propertyid: '0x00B7'
 - identifier: org.bluetooth.property.motion_threshold_steps
   propertyid: '0x00B8'  
+- identifier: org.bluetooth.property.building_floor
+  propertyid: '0x00B9'  
+- identifier: org.bluetooth.property.local_asset_identifier
+  propertyid: '0x00BA'  
+- identifier: org.bluetooth.property.local_asset_name
+  propertyid: '0x00BB'  
+- identifier: org.bluetooth.property.spatial_unit_category
+  propertyid: '0x00BC'  
+- identifier: org.bluetooth.property.spatial_unit_name
+  propertyid: '0x00BD'  
 - identifier: org.bluetooth.property.reserved_for_future_use
   propertyid: 'All other values'
