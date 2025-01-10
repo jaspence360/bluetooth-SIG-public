@@ -27,7 +27,7 @@
 # 
 # This document is subject to change without notice.
 # 
-# Copyright © 2020–2024 by Bluetooth SIG, Inc. The Bluetooth word mark and logos
+# Copyright © 2020–2025 by Bluetooth SIG, Inc. The Bluetooth word mark and logos
 # are owned by Bluetooth SIG, Inc. Other third-party brands and names are the
 # property of their respective owners.
 
@@ -87,8 +87,8 @@ characteristic:
       size: 0 or 2
       description: |-
         Base Unit: org.bluetooth.unit.plane_angle.degree
-        Represented values: M = 1, d = -7, b = 0
-        Unit is 1*10\textsuperscript{-7} degrees
+        Represented values: M = 1, d = -2, b = 0
+        Unit is 1*10\textsuperscript{-2} degrees
         Present if bit 4 of Flags field is set to 1
     - field: Rolling Time
       type: uint8
