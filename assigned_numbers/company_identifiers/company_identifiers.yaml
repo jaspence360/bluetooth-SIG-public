@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0E87
+    name: 'OpenTech Alliance, Inc.'
+
+  - value: 0x0E86
+    name: 'Mercury Marine, a division of Brunswick Corporation'
+
+  - value: 0x0E85
+    name: 'TigerLight, Inc.'
+
+  - value: 0x0E84
+    name: 'Tymphany HK Ltd'
+
   - value: 0x0E83
     name: 'SPRiNTUS GmbH'
 
