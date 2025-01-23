@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E8B
+    name: 'Allgon AB'
+
+  - value: 0x0E8A
+    name: 'Tele-Radio i Lysekil AB'
+
   - value: 0x0E89
     name: 'Brudden'
 
