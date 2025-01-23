@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E89
+    name: 'Brudden'
+
+  - value: 0x0E88
+    name: 'Skewered Fencing, LLC'
+
   - value: 0x0E87
     name: 'OpenTech Alliance, Inc.'
 
