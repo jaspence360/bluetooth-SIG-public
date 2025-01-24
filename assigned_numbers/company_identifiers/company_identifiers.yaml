@@ -1,5 +1,26 @@
 company_identifiers:
 
+  - value: 0x0E92
+    name: 'Glutz AG'
+
+  - value: 0x0E91
+    name: 'Identita Inc.'
+
+  - value: 0x0E90
+    name: 'RainMaker Solutions, Inc.'
+
+  - value: 0x0E8F
+    name: 'Avetos Design LLC'
+
+  - value: 0x0E8E
+    name: 'Nobest Inc'
+
+  - value: 0x0E8D
+    name: 'Celebrities Management Private Limited'
+
+  - value: 0x0E8C
+    name: 'Gopod Group Holding Limited'
+
   - value: 0x0E8B
     name: 'Allgon AB'
 
