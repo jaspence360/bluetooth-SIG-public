@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0E94
+    name: 'Tactrix'
+
+  - value: 0x0E93
+    name: 'MIV ELECTRONICS, LTD'
+
   - value: 0x0E92
     name: 'Glutz AG'
 
