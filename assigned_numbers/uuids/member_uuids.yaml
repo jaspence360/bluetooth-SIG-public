@@ -1364,5 +1364,9 @@ uuids:
    name: Xiaomi Inc.
  - uuid: 0xFC65
    name: Robor Electronics B.V.
+ - uuid: 0xFC64
+   name: Volvo Technology AB
+ - uuid: 0xFC63
+   name: Volvo Technology AB
  - uuid: 0xFC62
    name: SPRiNTUS GmbH
