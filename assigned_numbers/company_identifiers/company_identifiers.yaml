@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0EA0
+    name: 'ENLESS WIRELESS'
+
+  - value: 0x0E9F
+    name: 'Owlet Baby Care Inc.'
+
+  - value: 0x0E9E
+    name: 'Travelxp India Private Limited'
+
   - value: 0x0E9D
     name: 'Audinor ApS'
 
