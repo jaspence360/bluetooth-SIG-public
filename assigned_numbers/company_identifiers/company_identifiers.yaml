@@ -1,5 +1,32 @@
 company_identifiers:
 
+  - value: 0x0E9D
+    name: 'Audinor ApS'
+
+  - value: 0x0E9C
+    name: 'Andrews & Arnold Ltd'
+
+  - value: 0x0E9B
+    name: 'Panasonic Automotive Systems Co., Ltd.'
+
+  - value: 0x0E9A
+    name: 'Scanbro OU'
+
+  - value: 0x0E99
+    name: 'Medibound, Inc.'
+
+  - value: 0x0E98
+    name: 'Chromatic Inc.'
+
+  - value: 0x0E97
+    name: 'kokoromil Inc.'
+
+  - value: 0x0E96
+    name: 'Skeed,co,Ltd.'
+
+  - value: 0x0E95
+    name: 'Viaanix, Inc.'
+
   - value: 0x0E94
     name: 'Tactrix'
 
