@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0EA2
+    name: 'QIKCONNEX LLC'
+
+  - value: 0x0EA1
+    name: 'Culligan International Company'
+
   - value: 0x0EA0
     name: 'ENLESS WIRELESS'
 
