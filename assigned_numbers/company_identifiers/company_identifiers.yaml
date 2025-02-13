@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0EA5
+    name: 'EasyReach Solutions Private Limited'
+
+  - value: 0x0EA4
+    name: 'BiTECH Automotive (Wuhu) Co.,Ltd'
+
+  - value: 0x0EA3
+    name: 'OLIS ELECTRONICS, LLC'
+
   - value: 0x0EA2
     name: 'QIKCONNEX LLC'
 
