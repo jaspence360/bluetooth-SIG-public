@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x0EAB
+    name: 'STEYR Sport GmbH'
+
+  - value: 0x0EAA
+    name: 'Hive Soundz inc.'
+
+  - value: 0x0EA9
+    name: 'Makichie co., ltd.'
+
+  - value: 0x0EA8
+    name: 'Dongguan Trangjan Industrial Co., Ltd'
+
+  - value: 0x0EA7
+    name: 'BrickXter GmbH'
+
+  - value: 0x0EA6
+    name: 'AMG Lab LLC'
+
   - value: 0x0EA5
     name: 'EasyReach Solutions Private Limited'
 
