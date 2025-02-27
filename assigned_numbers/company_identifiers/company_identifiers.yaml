@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0EAD
+    name: 'OPTRON Co., Ltd.'
+
+  - value: 0x0EAC
+    name: 'Dynetrex Solutions Inc.'
+
   - value: 0x0EAB
     name: 'STEYR Sport GmbH'
 
