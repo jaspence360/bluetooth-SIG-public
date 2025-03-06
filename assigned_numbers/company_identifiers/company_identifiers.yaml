@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0EB2
+    name: 'PRADCO Outdoor Brands'
+
+  - value: 0x0EB1
+    name: 'WearNex Limited'
+
+  - value: 0x0EB0
+    name: 'FactorySense'
+
   - value: 0x0EAF
     name: 'Unfolded Circle ApS'
 
