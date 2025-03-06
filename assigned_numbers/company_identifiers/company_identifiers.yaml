@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0EAF
+    name: 'Unfolded Circle ApS'
+
+  - value: 0x0EAE
+    name: 'BHClears Microelectronics (Shanghai) Co., Ltd.'
+
   - value: 0x0EAD
     name: 'OPTRON Co., Ltd.'
 
