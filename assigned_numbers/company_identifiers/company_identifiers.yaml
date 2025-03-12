@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0EB3
+    name: 'Zucchetti Axess'
+
   - value: 0x0EB2
     name: 'PRADCO Outdoor Brands'
 
