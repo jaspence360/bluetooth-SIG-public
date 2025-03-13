@@ -1,5 +1,29 @@
 company_identifiers:
 
+  - value: 0x0EBB
+    name: 'Asahi Denso Co.,Ltd.'
+
+  - value: 0x0EBA
+    name: 'THERMY LTD'
+
+  - value: 0x0EB9
+    name: 'egojin co,.ltd'
+
+  - value: 0x0EB8
+    name: 'PARAGON ID'
+
+  - value: 0x0EB7
+    name: 'Embedded Solutions LLC'
+
+  - value: 0x0EB6
+    name: 'Server Products, Inc.'
+
+  - value: 0x0EB5
+    name: 'Preseed Japan Corporation'
+
+  - value: 0x0EB4
+    name: 'BLUEFIN DATA, LLC'
+
   - value: 0x0EB3
     name: 'Zucchetti Axess'
 
