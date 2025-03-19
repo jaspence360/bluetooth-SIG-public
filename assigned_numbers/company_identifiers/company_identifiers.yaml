@@ -1,5 +1,35 @@
 company_identifiers:
 
+  - value: 0x0EC5
+    name: 'Alibaba (China) Co., Ltd.'
+
+  - value: 0x0EC4
+    name: 'PACIFIC MARINE BATTERIES PTY. LIMITED'
+
+  - value: 0x0EC3
+    name: 'Herschel Infrared Ltd'
+
+  - value: 0x0EC2
+    name: 'High Entropy, LLC'
+
+  - value: 0x0EC1
+    name: 'Crossdoor'
+
+  - value: 0x0EC0
+    name: 'WEST inx Ltd.'
+
+  - value: 0x0EBF
+    name: 'Schulte-Schlagbaum AG'
+
+  - value: 0x0EBE
+    name: 'Deity Acoustic Technology Co.'
+
+  - value: 0x0EBD
+    name: 'Tongfang Health Technology (Beijing) Co., Ltd.'
+
+  - value: 0x0EBC
+    name: 'GP Acoustics International Limited'
+
   - value: 0x0EBB
     name: 'Asahi Denso Co.,Ltd.'
 
