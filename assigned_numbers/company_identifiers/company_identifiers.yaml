@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0EC6
+    name: 'AuthGate B.V.'
+
   - value: 0x0EC5
     name: 'Alibaba (China) Co., Ltd.'
 
