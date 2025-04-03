@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0ECA
+    name: 'NexRev LLC'
+
+  - value: 0x0EC9
+    name: 'NeuroPace Inc'
+
   - value: 0x0EC8
     name: 'Codie LLC'
 
