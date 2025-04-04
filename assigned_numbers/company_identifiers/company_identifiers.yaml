@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0ECC
+    name: 'Shenzhen NEOECO Technology Co., Ltd.'
+
+  - value: 0x0ECB
+    name: 'Zhong Shan City Richsound Electronic Industrial Ltd.'
+
   - value: 0x0ECA
     name: 'NexRev LLC'
 
