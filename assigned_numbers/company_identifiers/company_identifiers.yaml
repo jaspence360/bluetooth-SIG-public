@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0ED1
+    name: 'VINYL MATT MEDIA LIMITED'
+
+  - value: 0x0ED0
+    name: 'Gibson, Inc.'
+
+  - value: 0x0ECF
+    name: 'GGEC America, Inc.'
+
+  - value: 0x0ECD
+    name: 'Nature Inc.'
+
   - value: 0x0ECC
     name: 'Shenzhen NEOECO Technology Co., Ltd.'
 
