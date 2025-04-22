@@ -1386,3 +1386,5 @@ uuids:
    name: Time Location Systems AS
  - uuid: 0xFC5A
    name: LAST LOCK INC.
+ - uuid: 0xFC59
+   name: "Ant Group Co., Ltd."
