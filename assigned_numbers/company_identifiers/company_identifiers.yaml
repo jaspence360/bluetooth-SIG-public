@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0ED3
+    name: 'Lichens Innovation inc.'
+
+  - value: 0x0ED2
+    name: 'SHENZHEN BESTWAY ELECTRONICS CO.,LTD'
+
   - value: 0x0ED1
     name: 'VINYL MATT MEDIA LIMITED'
 
@@ -8,6 +14,9 @@ company_identifiers:
 
   - value: 0x0ECF
     name: 'GGEC America, Inc.'
+
+  - value: 0x0ECE
+    name: 'Guangzhou Honor Microelectronic Co.,Ltd.'
 
   - value: 0x0ECD
     name: 'Nature Inc.'
