@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x0ED9
+    name: 'Overhead Door Corporation'
+
+  - value: 0x0ED8
+    name: 'DORAN MFG. LLC'
+
+  - value: 0x0ED7
+    name: 'CS INSTRUMENTS GmbH & Co.KG'
+
+  - value: 0x0ED6
+    name: 'Quintessential Design, Inc.'
+
+  - value: 0x0ED5
+    name: 'Relish Technologies Limited'
+
+  - value: 0x0ED4
+    name: 'Goerdyna Group Co., Ltd'
+
   - value: 0x0ED3
     name: 'Lichens Innovation inc.'
 
