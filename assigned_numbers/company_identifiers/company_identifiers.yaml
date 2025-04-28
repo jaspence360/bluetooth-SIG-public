@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0EDD
+    name: 'Ceridwen Limited'
+
+  - value: 0x0EDC
+    name: 'Shenzhen Zoqin Technology Co., Ltd.'
+
+  - value: 0x0EDB
+    name: 'ShenZhen BoYiChuangXin'
+
   - value: 0x0EDA
     name: 'Kodira GmbH'
 
