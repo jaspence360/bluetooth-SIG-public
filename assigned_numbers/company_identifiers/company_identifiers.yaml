@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0EDF
+    name: 'Dynaudio A/S'
+
+  - value: 0x0EDE
+    name: 'Sony Honda Mobility Inc.'
+
   - value: 0x0EDD
     name: 'Ceridwen Limited'
 
