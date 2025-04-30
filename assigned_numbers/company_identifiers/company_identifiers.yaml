@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0EE0
+    name: 'MAERSK CONTAINER INDUSTRY A/S'
+
   - value: 0x0EDF
     name: 'Dynaudio A/S'
 
