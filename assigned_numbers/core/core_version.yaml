@@ -62,3 +62,5 @@ core_version:
    name: Bluetooth® Core Specification 5.4
  - value: 0x0E
    name: Bluetooth® Core Specification 6.0
+ - value: 0x0F
+   name: Bluetooth® Core Specification 6.1
