@@ -1,5 +1,26 @@
 company_identifiers:
 
+  - value: 0x0EF1
+    name: 'Wuxi Does IOT Co., Ltd'
+
+  - value: 0x0EF0
+    name: 'Seaward Electronic'
+
+  - value: 0x0EEF
+    name: 'Q42 Internet B.V.'
+
+  - value: 0x0EEE
+    name: 'ELLEA INGEGNERIA SRL UNIPERSONALE'
+
+  - value: 0x0EED
+    name: 'BBC Bircher AG'
+
+  - value: 0x0EEC
+    name: 'Willow Laboratories, Inc.'
+
+  - value: 0x0EEB
+    name: 'Fujita Electric Works, Ltd'
+
   - value: 0x0EEA
     name: 'Core Devices LLC'
 
