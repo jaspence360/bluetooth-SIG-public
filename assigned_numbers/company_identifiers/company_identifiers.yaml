@@ -1,5 +1,26 @@
 company_identifiers:
 
+  - value: 0x0EF8
+    name: 'IoT Solutions Malta Limited'
+
+  - value: 0x0EF7
+    name: 'Trackonomy Systems, Inc.'
+
+  - value: 0x0EF6
+    name: 'Shenzhen Cyber Innovation Technology Co., Ltd.'
+
+  - value: 0x0EF5
+    name: 'LS ELECTRIC Co., Ltd.'
+
+  - value: 0x0EF4
+    name: 'SEMINOLE ELECTRONICS PRIVATE LIMITED'
+
+  - value: 0x0EF3
+    name: 'Monil AS'
+
+  - value: 0x0EF2
+    name: 'CAPTAIN BLINK'
+
   - value: 0x0EF1
     name: 'Wuxi Does IOT Co., Ltd'
 
