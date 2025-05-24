@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0EFC
+    name: 'Jano Life Inc.'
+
+  - value: 0x0EFB
+    name: 'BLUEPROVIDERZ LLC'
+
+  - value: 0x0EFA
+    name: 'Sensear Pty Ltd'
+
+  - value: 0x0EF9
+    name: 'Aseptico, Inc.'
+
   - value: 0x0EF8
     name: 'IoT Solutions Malta Limited'
 
