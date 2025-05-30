@@ -1396,3 +1396,5 @@ uuids:
    name: Google LLC
  - uuid: 0xFC55
    name: BYD Company Limited
+ - uuid: 0xFC54
+   name: "Shenzhen Yinwang Intelligent Technologies Co., Ltd."
