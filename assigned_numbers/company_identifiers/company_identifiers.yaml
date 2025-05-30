@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0EFE
+    name: 'Teledyne Instruments, Inc.'
+
+  - value: 0x0EFD
+    name: 'PRIMES GmbH'
+
   - value: 0x0EFC
     name: 'Jano Life Inc.'
 
