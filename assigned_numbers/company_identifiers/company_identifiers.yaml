@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0F02
+    name: 'GE HEALTHCARE TECHNOLOGIES INC.'
+
+  - value: 0x0F01
+    name: 'HAPPLABS SOFTWARE PRIVATE LIMITED'
+
+  - value: 0x0F00
+    name: 'TRACERCO LIMITED'
+
+  - value: 0x0EFF
+    name: 'Healthcare Technology Limited'
+
   - value: 0x0EFE
     name: 'Teledyne Instruments, Inc.'
 
