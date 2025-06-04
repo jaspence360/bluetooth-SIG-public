@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0F06
+    name: 'SHENZHEN POWEROAK NEWENER CO., LTD'
+
+  - value: 0x0F05
+    name: 'SHENZHEN GWSTAI TECHNOLOGY CO.,LTD'
+
+  - value: 0x0F04
+    name: 'Lumen Labs (HK) Ltd'
+
+  - value: 0x0F03
+    name: 'Olibra LLC'
+
   - value: 0x0F02
     name: 'GE HEALTHCARE TECHNOLOGIES INC.'
 
