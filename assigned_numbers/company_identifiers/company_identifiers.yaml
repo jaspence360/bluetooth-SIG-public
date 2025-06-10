@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0F08
+    name: 'Lezyne USA Inc.'
+
+  - value: 0x0F07
+    name: 'Tech OVN Private Limited'
+
   - value: 0x0F06
     name: 'SHENZHEN POWEROAK NEWENER CO., LTD'
 
