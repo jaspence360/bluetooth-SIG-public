@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0F0A
+    name: 'LION GROUP, INC.'
+
+  - value: 0x0F09
+    name: 'ANC CHINA LIMITED'
+
   - value: 0x0F08
     name: 'Lezyne USA Inc.'
 
