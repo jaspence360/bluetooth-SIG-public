@@ -1,5 +1,32 @@
 company_identifiers:
 
+  - value: 0x0F13
+    name: 'Freshape SA'
+
+  - value: 0x0F12
+    name: 'Endur ID, Inc.'
+
+  - value: 0x0F11
+    name: 'Deep and Steep LLC'
+
+  - value: 0x0F10
+    name: 'ShenZhen Doctors of Intelligence & Technology Co.,Ltd'
+
+  - value: 0x0F0F
+    name: 'caive Inc.'
+
+  - value: 0x0F0E
+    name: 'IDEATRONIK Limited Liability Company'
+
+  - value: 0x0F0D
+    name: 'Maennl Elektronik GmbH'
+
+  - value: 0x0F0C
+    name: 'Hitachi Industrial Equipment Systems Co.,Ltd.'
+
+  - value: 0x0F0B
+    name: 'Brightway Innovation Intelligent Technology (Suzhou) Co., Ltd.'
+
   - value: 0x0F0A
     name: 'LION GROUP, INC.'
 
