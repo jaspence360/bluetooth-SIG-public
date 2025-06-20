@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0F17
+    name: 'RORENTECH Co., Ltd.'
+
+  - value: 0x0F16
+    name: 'ADHD Friendly co.Ltd'
+
+  - value: 0x0F15
+    name: 'Oval Corporation'
+
+  - value: 0x0F14
+    name: 'PreEvnt, LLC'
+
   - value: 0x0F13
     name: 'Freshape SA'
 
