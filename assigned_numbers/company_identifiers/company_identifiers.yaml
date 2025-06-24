@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0F1B
+    name: 'PalatiumCare LLC'
+
+  - value: 0x0F1A
+    name: 'FLO SCIENCES, LLC'
+
+  - value: 0x0F19
+    name: 'Shenzhen SuperSound Technology Co.,Ltd'
+
+  - value: 0x0F18
+    name: 'iKeyless, LLC'
+
   - value: 0x0F17
     name: 'RORENTECH Co., Ltd.'
 
