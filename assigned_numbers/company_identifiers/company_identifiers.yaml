@@ -1,5 +1,29 @@
 company_identifiers:
 
+  - value: 0x0F23
+    name: 'Yuquan Semiconductor (Xiamen) Co., Ltd.'
+
+  - value: 0x0F22
+    name: 'ONESPACE TECHNOLOGIES (PTY) LTD'
+
+  - value: 0x0F21
+    name: 'Rokk Limited'
+
+  - value: 0x0F20
+    name: 'Beijing Spring Creation Technology Co., Ltd.'
+
+  - value: 0x0F1F
+    name: 'Ninebot (Changzhou) Tech Co., Ltd.'
+
+  - value: 0x0F1E
+    name: 'Yolni Inc.'
+
+  - value: 0x0F1D
+    name: 'ZIMMERMANN PV-Steel Group GmbH & Co. KG'
+
+  - value: 0x0F1C
+    name: 'Edge Semiconductors Inc.'
+
   - value: 0x0F1B
     name: 'PalatiumCare LLC'
 
