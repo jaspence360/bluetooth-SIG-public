@@ -1400,3 +1400,5 @@ uuids:
    name: "Shenzhen Yinwang Intelligent Technologies Co., Ltd."
  - uuid: 0xFC53
    name: LEGIC Identsystems AG
+ - uuid: 0xFC52
+   name: LG Electronics Inc.
