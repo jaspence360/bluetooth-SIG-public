@@ -1,5 +1,20 @@
 company_identifiers:
 
+  - value: 0x0F2B
+    name: 'ElitEngineering LLC'
+
+  - value: 0x0F2A
+    name: 'KELLER Druckmesstechnik AG'
+
+  - value: 0x0F29
+    name: 'Trezor Company s.r.o.'
+
+  - value: 0x0F28
+    name: 'Amp Fit Israel LTD'
+
+  - value: 0x0F27
+    name: 'Global Link Distribution Corp.'
+
   - value: 0x0F26
     name: 'Centromere Holding B.V.'
 
