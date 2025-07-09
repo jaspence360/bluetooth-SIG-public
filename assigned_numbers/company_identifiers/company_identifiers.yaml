@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0F26
+    name: 'Centromere Holding B.V.'
+
   - value: 0x0F25
     name: 'Sichuan Changhong Neonet Technologies Co.,Ltd.'
 
