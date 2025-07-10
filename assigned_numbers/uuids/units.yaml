@@ -410,3 +410,6 @@ uuids:
  - uuid: 0x27C8
    name: Electrical Apparent Power (volt ampere)
    id: org.bluetooth.unit.power.volt_ampere
+ - uuid: 0x27C9
+   name: "Gravity (g\\textsubscript{n})"
+   id: org.bluetooth.unit.power.gravity_gn

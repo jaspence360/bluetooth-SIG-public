@@ -1445,3 +1445,27 @@ uuids:
  - uuid: 0x2C19
    name: Ranging Data Overwritten
    id: org.bluetooth.characteristic.ranging_data_overwritten
+ - uuid: 0x2C1B
+   name: Humidity 8
+   id: org.bluetooth.characteristic.humidity_8
+ - uuid: 0x2C1C
+   name: Illuminance 16
+   id: org.bluetooth.characteristic.illuminance_16
+ - uuid: 0x2C1D
+   name: Acceleration 3D
+   id: org.bluetooth.characteristic.acceleration_3d
+ - uuid: 0x2C1E
+   name: Precise Acceleration 3D
+   id: org.bluetooth.characteristic.precise_acceleration_3d
+ - uuid: 0x2C1F
+   name: Acceleration Detection Status
+   id: org.bluetooth.characteristic.acceleration_detection_status
+ - uuid: 0x2C20
+   name: Door/Window Status
+   id: org.bluetooth.characteristic.door_window_status
+ - uuid: 0x2C21
+   name: Pushbutton Status 8
+   id: org.bluetooth.characteristic.pushbutton_status_8
+ - uuid: 0x2C22
+   name: Contact Status 8
+   id: org.bluetooth.characteristic.contact_status_8
