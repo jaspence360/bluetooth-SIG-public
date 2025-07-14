@@ -46,3 +46,5 @@ characteristic:
         Minimum: -128
         Maximum: 100
         Represented values: M = 1, d = 0, b = 0
+        A value of 127 represents ”value is not known”
+        All other values are prohibited
