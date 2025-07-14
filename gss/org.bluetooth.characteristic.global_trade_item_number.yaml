@@ -41,6 +41,4 @@ characteristic:
     - field: Global Trade Item Number
       type: uint48
       size: "6"
-      description:  |-
-        An identifier for trade items, defined by GS1 \RefRef{gs1}.
-        A value of 0x000000000000 represents ”value is not known”
+      description: An identifier for trade items, defined by GS1 \RefRef{gs1}.
