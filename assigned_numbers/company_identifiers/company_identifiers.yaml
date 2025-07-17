@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0F2F
+    name: 'ThingCo Limited'
+
+  - value: 0x0F2E
+    name: 'BRITZ INTERNATIONAL CO.,LTD'
+
+  - value: 0x0F2D
+    name: 'ClipsClips LLC'
+
   - value: 0x0F2C
     name: 'Vision Group Inc.'
 
