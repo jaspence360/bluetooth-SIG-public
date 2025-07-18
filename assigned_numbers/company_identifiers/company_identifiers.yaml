@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x0F35
+    name: 'Audeze LLC'
+
+  - value: 0x0F34
+    name: 'NINGBO SHARKWARD ELECTRONICS CO.,LTD'
+
+  - value: 0x0F33
+    name: 'TETNET'
+
+  - value: 0x0F32
+    name: 'FLINTEC UK LIMITED'
+
+  - value: 0x0F31
+    name: 'TECHNOLOGIES FOR FREERIDE s.r.o'
+
+  - value: 0x0F30
+    name: 'Opal Camera, Inc.'
+
   - value: 0x0F2F
     name: 'ThingCo Limited'
 
