@@ -64,7 +64,7 @@ groups:
 - identifier: org.bluetooth.property_group.general_device_information
   name: General Device Information
   description: |-
-    This category contains property definitions related to general device information such as device appearance, manufacturing data, identification, and spatial location.
+    This category contains property definitions related to general device information such as device appearance, manufacturing data, and total runtime.
 
 - identifier: org.bluetooth.property_group.light_control
   name: Light Control

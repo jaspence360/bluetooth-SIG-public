@@ -53,6 +53,6 @@ property:
         characteristic: Percentage 8
       - property: Weight 4
         characteristic: Percentage 8
-   description: |-
-    The Steps field represents the number of steps available when configuring the Weight N fields.
-    Each Weight N field represents a weight used by the sensor when calculating the weighted output value. Weights do not need to add up to 100%.
+    additional_description: |-
+      The Steps field represents the number of steps available when configuring the Weight N fields.
+      Each Weight N field represents a weight used by the sensor when calculating the weighted output value. Weights do not need to add up to 100%.
