@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0F37
+    name: 'Schueco International KG'
+
+  - value: 0x0F36
+    name: 'NODER Joint Stock Company'
+
   - value: 0x0F35
     name: 'Audeze LLC'
 
