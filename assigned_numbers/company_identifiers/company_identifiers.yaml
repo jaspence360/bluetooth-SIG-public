@@ -1,5 +1,11 @@
 company_identifiers:
 
+  - value: 0x0F39
+    name: 'Seitron Spa'
+
+  - value: 0x0F38
+    name: 'GILL INSTRUMENTS LIMITED'
+
   - value: 0x0F37
     name: 'Schueco International KG'
 
