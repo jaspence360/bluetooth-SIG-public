@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x0F3C
+    name: 'Mobile Technology Solutions LLC'
+
+  - value: 0x0F3B
+    name: 'SANWA NEWTEC CO.,LTD.'
+
+  - value: 0x0F3A
+    name: 'Southern Audio Services, Inc'
+
   - value: 0x0F39
     name: 'Seitron Spa'
 
