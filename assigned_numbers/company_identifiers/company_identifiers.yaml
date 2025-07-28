@@ -1,5 +1,8 @@
 company_identifiers:
 
+  - value: 0x0F3D
+    name: 'Vitio Medical S.L.'
+
   - value: 0x0F3C
     name: 'Mobile Technology Solutions LLC'
 
