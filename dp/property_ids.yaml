@@ -389,7 +389,7 @@ propertyids:
 - identifier: org.bluetooth.property.output_current_percent
   propertyid: '0x00B7'
 - identifier: org.bluetooth.property.motion_threshold_steps
-  propertyid: '0x00B8'  
+  propertyid: '0x00B8'
 - identifier: org.bluetooth.property.building_floor
   propertyid: '0x00B9'  
 - identifier: org.bluetooth.property.local_asset_identifier
@@ -400,31 +400,31 @@ propertyids:
   propertyid: '0x00BC'  
 - identifier: org.bluetooth.property.spatial_unit_name
   propertyid: '0x00BD'  
-- identifier: org.bluetooth.property.coarse_ambient_relative_humidity.yaml
+- identifier: org.bluetooth.property.coarse_ambient_relative_humidity
   propertyid: '0x00BE'  
-- identifier: org.bluetooth.property.coarse_present_ambient_light_level.yaml
+- identifier: org.bluetooth.property.coarse_present_ambient_light_level
   propertyid: '0x00BF'  
-- identifier: org.bluetooth.property.hvac_occupancy_minimum_run_time.yaml
+- identifier: org.bluetooth.property.hvac_occupancy_minimum_run_time
   propertyid: '0x00C0'  
-- identifier: org.bluetooth.property.hvac_occupancy_threshold_time.yaml
+- identifier: org.bluetooth.property.hvac_occupancy_threshold_time
   propertyid: '0x00C1'  
-- identifier: org.bluetooth.property.present_ambient_temperature_and_coarse_ambient_relative_humidity.yaml
+- identifier: org.bluetooth.property.present_ambient_temperature_and_coarse_ambient_relative_humidity
   propertyid: '0x00C2'  
-- identifier: org.bluetooth.property.present_precise_ambient_temperature_and_relative_humidity.yaml
+- identifier: org.bluetooth.property.present_precise_ambient_temperature_and_relative_humidity
   propertyid: '0x00C3'  
-- identifier: org.bluetooth.property.subsensor_weights_2.yaml
+- identifier: org.bluetooth.property.subsensor_weights_2
   propertyid: '0x00C4'  
-- identifier: org.bluetooth.property.subsensor_weights_3.yaml
+- identifier: org.bluetooth.property.subsensor_weights_3
   propertyid: '0x00C5'  
-- identifier: org.bluetooth.property.subsensor_weights_4.yaml
+- identifier: org.bluetooth.property.subsensor_weights_4
   propertyid: '0x00C6'  
-- identifier: org.bluetooth.property.subsensor_weights_5.yaml
+- identifier: org.bluetooth.property.subsensor_weights_5
   propertyid: '0x00C7'  
-- identifier: org.bluetooth.property.subsensor_weights_6.yaml
+- identifier: org.bluetooth.property.subsensor_weights_6
   propertyid: '0x00C8'  
-- identifier: org.bluetooth.property.subsensor_weights_7.yaml
+- identifier: org.bluetooth.property.subsensor_weights_7
   propertyid: '0x00C9'  
-- identifier: org.bluetooth.property.subsensor_weights_8.yaml
+- identifier: org.bluetooth.property.subsensor_weights_8
   propertyid: '0x00CA'  
 - identifier: org.bluetooth.property.reserved_for_future_use
   propertyid: 'All other values'
