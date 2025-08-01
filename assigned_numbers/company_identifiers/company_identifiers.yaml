@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x0F41
+    name: 'BONX INC.'
+
+  - value: 0x0F40
+    name: 'Health Data Insight C.I.C.'
+
+  - value: 0x0F3F
+    name: 'Landig + Lava GmbH & Co. KG'
+
+  - value: 0x0F3E
+    name: 'Salyx Medical Inc.'
+
   - value: 0x0F3D
     name: 'Vitio Medical S.L.'
 
