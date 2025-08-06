@@ -1,5 +1,29 @@
 company_identifiers:
 
+  - value: 0x0F49
+    name: 'IYO INC.'
+
+  - value: 0x0F48
+    name: 'Shenzhen Xinfeiyi Technology Co., Ltd.'
+
+  - value: 0x0F47
+    name: 'Lodestar Technology Inc.'
+
+  - value: 0x0F46
+    name: 'Huizhou Meicanxin Electronics Technology Co.,Ltd'
+
+  - value: 0x0F45
+    name: 'Tactica Defense LLC'
+
+  - value: 0x0F44
+    name: 'MAVERICK ENERGY SOLUTIONS INTERNATIONAL,INC'
+
+  - value: 0x0F43
+    name: '12mm Health Technology (Hainan) Co., Ltd.'
+
+  - value: 0x0F42
+    name: 'LINKEDCHIP TECHNOLOGY INC'
+
   - value: 0x0F41
     name: 'BONX INC.'
 
@@ -3622,7 +3646,7 @@ company_identifiers:
     name: 'HAINBUCH GMBH SPANNENDE TECHNIK'
 
   - value: 0x0A89
-    name: 'SES-Imagotag'
+    name: 'VusionGroup'
 
   - value: 0x0A88
     name: 'PSA Peugeot Citroen'
