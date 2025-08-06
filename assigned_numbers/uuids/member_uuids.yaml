@@ -1402,3 +1402,11 @@ uuids:
    name: LEGIC Identsystems AG
  - uuid: 0xFC52
    name: LG Electronics Inc.
+ - uuid: 0xFC51
+   name: "Ant Group Co., Ltd."
+ - uuid: 0xFC50
+   name: "Ant Group Co., Ltd."
+ - uuid: 0xFC4F
+   name: "WaveRF, Corp."
+ - uuid: 0xFC4E
+   name: Lodestar Technology Inc.
