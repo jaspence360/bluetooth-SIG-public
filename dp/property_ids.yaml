@@ -426,5 +426,7 @@ propertyids:
   propertyid: '0x00C9'  
 - identifier: org.bluetooth.property.subsensor_weights_8
   propertyid: '0x00CA'  
+- identifier: org.bluetooth.property.hvac_vacancy_threshold_time
+  propertyid: '0x00CB'  
 - identifier: org.bluetooth.property.reserved_for_future_use
   propertyid: 'All other values'
